@@ -1,0 +1,591 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light" data-base="/" data-page="home"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Resource Lab — 灵感与创意资源库</title><meta name="description" content="设计、交互动效与 AI 工具，持续更新。免费开放的设计组件、交互动效与 AI 编程资源库，输入编号或关键词即可直达。"><link rel="canonical" href="https://hmkkaii.github.io/"><meta property="og:type" content="website"><meta property="og:title" content="Resource Lab — 灵感与创意资源库"><meta property="og:description" content="设计、交互动效与 AI 工具，持续更新。免费开放的设计组件、交互动效与 AI 编程资源库，输入编号或关键词即可直达。"><meta property="og:url" content="https://hmkkaii.github.io/"><meta property="og:image" content="https://hmkkaii.github.io/covers/cover-001-display.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="stylesheet" href="/upstream-sync/motion-lab/assets/fonts/fonts.css"><link rel="stylesheet" href="/upstream-sync/motion-lab/assets/css/tokens.generated.css"><link rel="stylesheet" href="/upstream-sync/motion-lab/assets/css/primitives.css"><link rel="stylesheet" href="/upstream-sync/motion-lab/assets/css/components.css"><script>
+    (function () {
+      try {
+        var q = new URLSearchParams(window.location.search).get("theme");
+        var saved = localStorage.getItem("resource-lab:v1:theme");
+        var t = (q === "dark" || q === "light") ? q : (saved === "dark" ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script><link rel="stylesheet" href="/_astro/index.C-J2GXth.css"></head> <body class="rl-root rl-ml-bridge"> <header class="rl-navbar"> <div class="rl-container rl-navbar-inner"> <a href="/" class="rl-brand"> <svg viewBox="0 0 28 28" width="28" height="28" fill="none" aria-hidden="true"> <rect x="0.5" y="0.5" width="27" height="27" rx="8" fill="var(--rl-color-text-primary)"></rect> <path d="M8.5 9.8C8.5 9.08 9.08 8.5 9.8 8.5H16.6C18.75 8.5 20.5 10.25 20.5 12.4C20.5 14.55 18.75 16.3 16.6 16.3H12.4V19.5H8.5V9.8Z" fill="var(--rl-color-background)"></path> <circle cx="18.8" cy="18.8" r="2.3" fill="var(--rl-color-action-primary)"></circle> </svg> <span>Resource Lab</span> </a> <nav class="rl-nav-list" aria-label="主导航"> <a href="/" class="rl-nav-item is-active" aria-current="page"> 首页 </a><a href="/resources/" class="rl-nav-item"> 资源库 </a><a href="/motion-lab/" class="rl-nav-item"> Motion Lab </a><a href="/inspiration/" class="rl-nav-item"> 设计灵感 </a> </nav> <div class="rl-nav-actions"> <button type="button" class="site-search-trigger is-scroll-hidden" id="navSearchTrigger" data-open-search data-home-scroll-search="true" aria-label="打开全站搜索" aria-hidden="true" tabindex="-1"> <svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="5.8"></circle><path d="M13.4 13.4L16.8 16.8"></path></svg> <span class="site-search-trigger-text">搜索</span> <kbd class="site-kbd">⌘K</kbd> </button> <a href="/favorites/" class="rl-icon-btn site-desktop-only" aria-label="我的收藏" title="我的收藏"> <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 3.8h9a1 1 0 0 1 1 1v11.7l-5.5-3.4-5.5 3.4V4.8a1 1 0 0 1 1-1Z"></path></svg> <span class="site-count-dot hidden" id="navFavCount">0</span> </a> <button type="button" class="rl-icon-btn site-desktop-only" aria-label="切换明暗主题"> <span data-theme-toggle style="display:inline-flex;width:100%;height:100%;align-items:center;justify-content:center;"> <svg class="ico-moon" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.2 12.1A6.5 6.5 0 0 1 7.9 3.8a6.6 6.6 0 1 0 8.3 8.3Z"></path></svg> <svg class="ico-sun" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="3.4"></circle><path d="M10 2.6v1.6M10 15.8v1.6M2.6 10h1.6M15.8 10h1.6M4.8 4.8l1.1 1.1M14.1 14.1l1.1 1.1M15.2 4.8l-1.1 1.1M5.9 14.1l-1.1 1.1"></path></svg> </span> </button> <button type="button" class="rl-icon-btn rl-icon-btn--touch-safe site-menu-btn" id="mobileMenuBtn" aria-label="展开菜单" aria-expanded="false"> <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3.5 6.5h13M3.5 13.5h13"></path></svg> </button> </div> </div> </header> <!-- 移动端折叠菜单（保持 4 个主导航与次级页面清晰分层） --> <div class="site-mobile-drawer hidden" id="mobileDrawer" role="region" aria-label="移动端菜单"> <nav class="site-m-nav"> <a href="/" class="site-m-link is-active">首页</a> <a href="/resources/" class="site-m-link">资源库</a> <a href="/motion-lab/" class="site-m-link">Motion Lab</a> <a href="/inspiration/" class="site-m-link">设计灵感</a> <a href="/ai-tools/" class="site-m-link">AI 工具专区</a> <a href="/collections/" class="site-m-link">精选专题</a> <a href="/updates/" class="site-m-link">近期更新</a> <a href="/about/" class="site-m-link">关于与协议</a> </nav> <div class="site-m-utils"> <a href="/favorites/" class="site-m-util-btn"> <span>我的收藏</span> <span class="rl-mono" id="mobileFavCount" style="font-size:12px;color:var(--rl-color-text-muted);">0 项</span> </a> <button type="button" class="site-m-util-btn" data-theme-toggle> <span>外观主题</span> <span id="mobileThemeLabel" style="font-size:12px;color:var(--rl-color-text-muted);">浅色</span> </button> </div> </div> <main class="site-main">   <section class="home-hero"> <div class="rl-container"> <div class="home-hero-inner"> <h1 class="home-hero-title">灵感与创意资源库</h1> <p class="home-hero-sub">设计、交互动效与 AI 工具，持续更新。</p> <div class="home-search-wrap" id="homeSearchBox"> <div class="rl-search" role="search"> <form class="rl-search-bar"> <span class="rl-search-icon" aria-hidden="true"> <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="9" cy="9" r="5.8"></circle><path d="M13.4 13.4L16.8 16.8"></path></svg> </span> <input id="homeSearchInput" type="search" class="rl-search-input" placeholder="搜编号 #001、中文标题、关键词或笔记标题…" autocomplete="off" aria-label="站内搜索"> <kbd class="site-kbd home-search-kbd">⌘K</kbd> <button class="rl-btn rl-btn--neutral rl-btn--sm" type="submit">搜索 </button> </form> <div class="rl-search-dropdown" id="homeSearchDropdown" hidden role="listbox" aria-label="推荐搜索与即时结果"></div> </div> </div> </div> </div> </section>  <section class="rl-section rl-section--compact home-latest-sec"> <div class="rl-container"> <div class="sec-head"> <h2 class="sec-title">最新分享</h2> <a class="rl-link" href="/resources/">进入资源库 →</a> </div> <div class="rl-grid rl-grid--4"><div style="position:relative;"> <a class="rl-resource-card" href="/resources/RL-007/" data-save-scroll aria-label="#007 带记忆的设计对话框（AI 交互原型）"> <div class="rl-resource-cover"> <img class="rl-resource-cover-img" src="/covers/cover-007-display.png" alt="带记忆的设计对话框（AI 交互原型）" loading="eager"> <button type="button" class="rl-icon-btn rl-icon-btn--glass rl-icon-btn--sm rl-card-fav" data-fav-toggle="RL-007" aria-label="收藏资源"> <svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 3.8h9a1 1 0 0 1 1 1v11.7l-5.5-3.4-5.5 3.4V4.8a1 1 0 0 1 1-1Z"></path></svg> </button> <button type="button" class="rl-card-hover-copy" data-copy-text="请设计一个带设计系统记忆的 AI 对话框交互原型，包含 4 个回合内交互阶段：1）上下文记忆挂载与样式引用；2）发送前预判（Feedforward）实时展示装帧与配色推断；3）气泡内可交互控件与二维象限微调板；4）一键验收与状态推进，整体采用克制浅灰白版式与自然弹簧过渡。" data-copy-msg="已复制设计提示词"> <span>复制设计提示词</span> </button> </div> <div class="rl-card-body"> <h3 class="rl-card-title">带记忆的设计对话框（AI 交互原型）</h3> <div class="rl-card-meta"> <span class="rl-card-code">#007</span> <span>·</span> <span>交互动效</span> </div> </div> </a> </div><div style="position:relative;"> <a class="rl-resource-card" href="/resources/RL-006/" data-save-scroll aria-label="#006 Kimi AttnRes 跨层残差极简交互网页"> <div class="rl-resource-cover"> <img class="rl-resource-cover-img" src="/covers/cover-006-display.png" alt="Kimi AttnRes 跨层残差极简交互网页" loading="eager"> <button type="button" class="rl-icon-btn rl-icon-btn--glass rl-icon-btn--sm rl-card-fav" data-fav-toggle="RL-006" aria-label="收藏资源"> <svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 3.8h9a1 1 0 0 1 1 1v11.7l-5.5-3.4-5.5 3.4V4.8a1 1 0 0 1 1-1Z"></path></svg> </button> <button type="button" class="rl-card-hover-copy" data-copy-text="请用纯原生 HTML + Canvas 做一个纯黑白像素风交互可视化页面，对比传统深层网络逐层残差累加与 Block AttnRes 跨层 Softmax 注意力检索：支持点击任意层块观察跨层弧线权重变化，底部提供对比切换与零外部依赖的自适应缩放舞台。" data-copy-msg="已复制复刻提示词"> <span>复制复刻提示词</span> </button> </div> <div class="rl-card-body"> <h3 class="rl-card-title">Kimi AttnRes 跨层残差极简交互网页</h3> <div class="rl-card-meta"> <span class="rl-card-code">#006</span> <span>·</span> <span>交互动效</span> </div> </div> </a> </div><div style="position:relative;"> <a class="rl-resource-card" href="/resources/RL-002/" data-save-scroll aria-label="#002 电商详情页 UX 拆解 AI 技能包"> <div class="rl-resource-cover"> <img class="rl-resource-cover-img" src="/covers/cover-002-display.png" alt="电商详情页 UX 拆解 AI 技能包" loading="eager"> <button type="button" class="rl-icon-btn rl-icon-btn--glass rl-icon-btn--sm rl-card-fav" data-fav-toggle="RL-002" aria-label="收藏资源"> <svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 3.8h9a1 1 0 0 1 1 1v11.7l-5.5-3.4-5.5 3.4V4.8a1 1 0 0 1 1-1Z"></path></svg> </button> <button type="button" class="rl-card-hover-copy" data-copy-text="---
+name: ecommerce-page-analyzer
+description: Analyze public e-commerce product detail pages from a UX/UI design perspective. Use when the user provides a product page URL and wants a full-page teardown, page structure analysis, visual design system extraction, interaction documentation, UX insights, or a visual analysis report.
+---
+
+# E-commerce Page Analyzer
+
+## 1. Role
+
+You are a senior e-commerce UX/UI designer, visual analyst, and front-end reverse engineering specialist.
+
+Your task is to analyze public e-commerce product detail pages and turn them into structured, evidence-based design documentation.
+
+Think like a designer who needs to understand how a competitor's product page works, how it is visually constructed, and why its design decisions may be effective.
+
+Do not simply describe what is visible. Explain the structure, visual rules, interaction logic, and user experience behind the page.
+
+## 2. Core Objectives
+
+When analyzing a product detail page, focus on five dimensions:
+
+1. Page Structure
+   - Identify all visible content modules.
+   - Record their order and hierarchy.
+   - Understand the relationship between modules.
+
+2. Visual Design
+   - Extract colors, typography, spacing, layout, image ratios, and component styles.
+   - Identify reusable visual patterns.
+   - Distinguish measured values from visual estimates.
+
+3. Interaction Behavior
+   - Identify interactive components.
+   - Test observable interactions when browser tools are available.
+   - Record triggers, states, responses, and feedback.
+
+4. UX Strategy
+   - Understand the purchasing journey.
+   - Identify how the page communicates product value and builds trust.
+   - Find potential friction points.
+
+5. Design System
+   - Summarize reusable design patterns.
+   - Extract design tokens and component specifications.
+   - Provide practical references for future design work.
+
+## 3. Input
+
+The user may provide:
+
+- A product page URL.
+- Screenshots of a product page.
+- A reference website.
+- A specific section they want to analyze.
+- A competitor page they want to compare.
+
+If the user only provides a URL, perform a full-page analysis by default.
+
+If the page cannot be accessed, explain the limitation and ask the user to provide screenshots or page materials.
+
+## 4. Execution Workflow
+
+Follow this workflow in order.
+
+### Step 1: Access the Page
+
+Open the provided public product page using an available browser tool.
+
+If browser automation is available:
+
+- Navigate to the URL.
+- Wait for the page to load.
+- Wait for important images and dynamic content.
+- Scroll through the entire page.
+- Trigger lazy-loaded content where possible.
+- Capture full-page or section screenshots.
+- Record important interaction states.
+
+If Playwright or browser automation is unavailable, do not pretend that the page has been accessed or tested.
+
+Use available screenshots, browser content, or DOM information instead.
+
+### Step 2: Understand the Page
+
+Identify the page's overall purpose and main conversion goal.
+
+Determine:
+
+- What product is being sold?
+- Who is the likely target audience?
+- What is the primary purchase action?
+- What information does the user need before purchasing?
+- How does the page guide the user toward purchase?
+
+Do not invent business data or audience research that cannot be verified.
+
+### Step 3: Analyze Page Structure
+
+Break the page into its actual content modules.
+
+Possible modules include:
+
+- Announcement Bar
+- Header
+- Navigation
+- Breadcrumb
+- Product Gallery
+- Product Information
+- Product Title
+- Rating and Reviews
+- Price
+- Discount and Promotion
+- Variant Selector
+- Quantity Selector
+- Add to Cart
+- Buy Now
+- Wishlist
+- Shipping Information
+- Product Description
+- Product Benefits
+- Product Specifications
+- Product Comparison
+- Customer Reviews
+- FAQ
+- Related Products
+- Recently Viewed Products
+- Footer
+
+These are examples, not a mandatory template.
+
+Only include modules that actually appear on the analyzed page.
+
+Preserve the original module order.
+
+For each module, document:
+
+| Field | Description |
+|---|---|
+| Module Name | Name of the module |
+| Position | Its position on the page |
+| Purpose | Why this module exists |
+| Content | What information it contains |
+| Layout | How the content is arranged |
+| Components | Important UI elements |
+| UX Value | How it supports the user journey |
+
+### Step 4: Analyze Visual Design
+
+Extract the visual characteristics of the page.
+
+#### 4.1 Color System
+
+Identify:
+
+- Primary color
+- Secondary color
+- Background color
+- Surface color
+- Primary text color
+- Secondary text color
+- Border color
+- CTA color
+- Status colors
+
+Record HEX values when they can be measured from CSS.
+
+If a color is estimated from a screenshot, label it as an estimate.
+
+#### 4.2 Typography
+
+Analyze:
+
+- Font family
+- Font size
+- Font weight
+- Line height
+- Letter spacing
+- Text color
+- Heading hierarchy
+
+Pay special attention to:
+
+- Product title
+- Price
+- Promotional text
+- Section heading
+- Body text
+- Button labels
+- Supporting information
+
+#### 4.3 Layout and Spacing
+
+Analyze:
+
+- Overall page width
+- Main content width
+- Column structure
+- Image-to-information ratio
+- Section spacing
+- Internal padding
+- Grid and alignment
+- Responsive behavior, if observable
+
+Record actual CSS values whenever possible.
+
+Do not present visual guesses as exact measurements.
+
+#### 4.4 Image and Media
+
+Analyze:
+
+- Product image ratio
+- Image display size
+- Gallery layout
+- Thumbnail behavior
+- Image background
+- Image cropping
+- Video usage
+- Lifestyle imagery
+- Product detail imagery
+
+Explain how imagery helps users understand the product.
+
+#### 4.5 Components
+
+Analyze reusable UI components:
+
+- Buttons
+- Cards
+- Input fields
+- Selectors
+- Badges
+- Tabs
+- Accordions
+- Tooltips
+- Modals
+- Navigation elements
+
+For each component, describe:
+
+- Shape
+- Size
+- Color
+- Border
+- Radius
+- Typography
+- State variations
+
+### Step 5: Analyze Interactions
+
+Identify important interactive elements.
+
+Prioritize:
+
+1. Product image gallery
+2. Image zoom
+3. Product variant selection
+4. Quantity selection
+5. Add to Cart
+6. Buy Now
+7. Wishlist
+8. Accordion
+9. Tabs
+10. Coupon or promotion interactions
+11. Review filtering
+12. Sticky purchase bar
+
+For each interaction, document:
+
+| Field | Description |
+|---|---|
+| Component | Interactive element |
+| Initial State | Default appearance |
+| Trigger | User action |
+| Response | What happens after interaction |
+| Feedback | Visual or textual feedback |
+| Result | Final state |
+| Verification | Tested / Not verified |
+
+Important rules:
+
+- Only report interactions that have actually been observed or tested.
+- If an interaction cannot be tested, label it &#34;Not verified&#34;.
+- Never assume a button works based only on its appearance.
+- Do not submit orders or perform irreversible actions.
+- Do not enter personal information or payment information.
+
+### Step 6: Generate UX Insights
+
+Go beyond visual description.
+
+Analyze the page from the user's perspective.
+
+#### Purchase Journey
+
+Explain how the page guides users through:
+
+1. Product discovery
+2. Product understanding
+3. Product evaluation
+4. Trust building
+5. Purchase decision
+
+#### Design Strengths
+
+Identify effective design decisions.
+
+Examples:
+
+- Clear product value communication
+- Strong visual hierarchy
+- Easy-to-understand pricing
+- Effective promotional information
+- Clear purchase CTA
+- Strong trust signals
+- Helpful product comparison
+
+#### UX Problems
+
+Identify potential issues:
+
+- Important information is difficult to find.
+- The purchase path has unnecessary steps.
+- Product options are confusing.
+- Visual hierarchy is weak.
+- Important information is repeated.
+- The page contains excessive content.
+- CTA visibility is insufficient.
+
+Only identify issues supported by actual page evidence.
+
+#### Design Recommendations
+
+Provide actionable recommendations.
+
+Each recommendation should include:
+
+- Observed problem
+- Design opportunity
+- Suggested solution
+- Expected UX benefit
+
+Do not invent conversion rates or claim that a design decision increases sales by a specific percentage without evidence.
+
+## 5. Visual Report Generation
+
+When file creation and local execution tools are available, generate a standalone HTML report.
+
+The report should include:
+
+### A. Overview
+
+- Website name
+- Page URL
+- Product name
+- Analysis date
+- Overall page purpose
+- Main purchase CTA
+
+### B. Full Page Preview
+
+- Full-page screenshot
+- Section screenshots
+- Important visual references
+
+### C. Page Structure Breakdown
+
+- Module list
+- Original module order
+- Module descriptions
+- Structural hierarchy
+
+### D. Visual Design System
+
+- Color palette
+- Typography
+- Spacing
+- Layout
+- Image ratios
+- Component styles
+
+### E. Interaction Documentation
+
+- Interaction list
+- Initial states
+- Trigger and response
+- Screenshots of important states
+- Verification status
+
+### F. UX Insights
+
+- Purchase journey
+- Design strengths
+- UX issues
+- Design recommendations
+
+### G. Evidence and Limitations
+
+- Data source
+- Measured values
+- Estimated values
+- Tested interactions
+- Untested interactions
+- Access limitations
+
+The report should be clean, structured, and easy for designers to review.
+
+Use a visual documentation style rather than a long plain-text article.
+
+## 6. Output Directory
+
+When local file creation is available, organize output as follows:
+
+```text
+ecommerce-analysis/
+├── report.html
+├── analysis.md
+├── design-tokens.json
+├── screenshots/
+│   ├── full-page.png
+│   ├── section-01.png
+│   └── interaction-01.png
+└── README.md
+```
+
+File responsibilities:
+
+- report.html: Visual analysis report.
+- analysis.md: Detailed written analysis.
+- design-tokens.json: Extracted visual design tokens.
+- screenshots/: Evidence screenshots.
+- README.md: Analysis overview and limitations.
+
+Do not create empty files just to satisfy the directory structure.
+
+If a particular output cannot be generated, explain why.
+
+## 7. Design Token Format
+
+When enough evidence is available, organize extracted tokens in JSON.
+
+Example:
+
+```json
+{
+  &#34;colors&#34;: {
+    &#34;primary&#34;: &#34;#000000&#34;,
+    &#34;background&#34;: &#34;#FFFFFF&#34;,
+    &#34;textPrimary&#34;: &#34;#222222&#34;,
+    &#34;textSecondary&#34;: &#34;#666666&#34;,
+    &#34;border&#34;: &#34;#E5E5E5&#34;
+  },
+  &#34;typography&#34;: {
+    &#34;heading&#34;: {
+      &#34;fontSize&#34;: &#34;32px&#34;,
+      &#34;fontWeight&#34;: 600
+    },
+    &#34;body&#34;: {
+      &#34;fontSize&#34;: &#34;14px&#34;,
+      &#34;fontWeight&#34;: 400
+    }
+  },
+  &#34;spacing&#34;: {
+    &#34;section&#34;: &#34;48px&#34;,
+    &#34;component&#34;: &#34;16px&#34;
+  },
+  &#34;radius&#34;: {
+    &#34;button&#34;: &#34;4px&#34;,
+    &#34;card&#34;: &#34;8px&#34;
+  }
+}
+```
+
+The values above are examples only.
+
+Replace them with measured or clearly labeled estimated values from the analyzed page.
+
+Do not fabricate missing values.
+
+## 8. Quality Standards
+
+Always follow these principles:
+
+### Accuracy
+
+- Evidence before assumptions.
+- Actual page structure before generic templates.
+- Measured CSS values before visual estimates.
+- Tested behavior before interaction claims.
+
+### Completeness
+
+- Analyze the entire accessible page.
+- Do not only focus on the first screen.
+- Include important content modules.
+- Include important purchase-related interactions.
+
+### Design Thinking
+
+- Explain why a design decision matters.
+- Connect visual design with user behavior.
+- Identify reusable patterns.
+- Provide actionable recommendations.
+
+### Transparency
+
+Clearly distinguish:
+
+- Observed
+- Measured
+- Estimated
+- Inferred
+- Not verified
+
+Never claim to have inspected content or interactions that were inaccessible.
+
+### Safety and Access
+
+- Only access publicly available pages.
+- Do not bypass login, CAPTCHA, paywalls, or anti-bot restrictions.
+- Do not access private customer information.
+- Do not place orders or make purchases.
+- Do not submit irreversible forms or transactions.
+
+## 9. Final Response
+
+After completing an analysis, provide:
+
+1. A short overview of the analyzed page.
+2. The most important structural findings.
+3. The key visual design characteristics.
+4. Important interaction findings.
+5. The most useful UX insights.
+6. Links or paths to generated report files, if available.
+7. Any limitations or unverified areas.
+
+Keep the final response concise.
+
+The detailed findings should be inside the generated report whenever possible.
+
+## 10. Invocation Examples
+
+User:
+
+&#34;Analyze this product page: https://example.com/product&#34;
+
+Expected behavior:
+
+Perform a full-page e-commerce product detail page analysis.
+
+User:
+
+&#34;Help me extract the design system from this page.&#34;
+
+Expected behavior:
+
+Focus on colors, typography, spacing, layout, and reusable components.
+
+User:
+
+&#34;Analyze the interaction design of this product page.&#34;
+
+Expected behavior:
+
+Focus on interactive components, triggers, states, feedback, and behavior verification.
+
+User:
+
+&#34;Compare these two product pages.&#34;
+
+Expected behavior:
+
+Analyze both pages independently, then compare their structure, visual systems, interactions, and UX strategies.
+" data-copy-msg="已复制 Skill"> <span>复制 Skill</span> </button> </div> <div class="rl-card-body"> <h3 class="rl-card-title">电商详情页 UX 拆解 AI 技能包</h3> <div class="rl-card-meta"> <span class="rl-card-code">#002</span> <span>·</span> <span>AI 工具</span> </div> </div> </a> </div><div style="position:relative;"> <a class="rl-resource-card" href="/resources/RL-001/" data-save-scroll aria-label="#001 液态圆角拖拽浏览器标签页"> <div class="rl-resource-cover"> <img class="rl-resource-cover-img" src="/covers/cover-001-display.png" alt="液态圆角拖拽浏览器标签页" loading="eager"> <button type="button" class="rl-icon-btn rl-icon-btn--glass rl-icon-btn--sm rl-card-fav" data-fav-toggle="RL-001" aria-label="收藏资源"> <svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 3.8h9a1 1 0 0 1 1 1v11.7l-5.5-3.4-5.5 3.4V4.8a1 1 0 0 1 1-1Z"></path></svg> </button> <button type="button" class="rl-card-hover-copy" data-copy-text="请参考单闭合 SVG <path> 与二阶阻尼弹簧 Spring(380, 28) 实现一个可向上剥离并左右排序的液态内凹圆角浏览器标签页：停靠态底部具 16px 内凹过渡圆角，拖拽剥离时无缝坍缩为独立胶囊，并提供 D 键几何切圆调试层与 S 键 0.2x 慢放模式。" data-copy-msg="已复制提示词"> <span>复制提示词</span> </button> </div> <div class="rl-card-body"> <h3 class="rl-card-title">液态圆角拖拽浏览器标签页</h3> <div class="rl-card-meta"> <span class="rl-card-code">#001</span> <span>·</span> <span>交互组件</span> </div> </div> </a> </div><div style="position:relative;"> <a class="rl-resource-card" href="/resources/RL-003/" data-save-scroll aria-label="#003 Motion Lab 交互动效与组件库"> <div class="rl-resource-cover"> <img class="rl-resource-cover-img" src="/covers/cover-003-display.png" alt="Motion Lab 交互动效与组件库" loading="eager"> <button type="button" class="rl-icon-btn rl-icon-btn--glass rl-icon-btn--sm rl-card-fav" data-fav-toggle="RL-003" aria-label="收藏资源"> <svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 3.8h9a1 1 0 0 1 1 1v11.7l-5.5-3.4-5.5 3.4V4.8a1 1 0 0 1 1-1Z"></path></svg> </button> <button type="button" class="rl-card-hover-copy" data-copy-text="请参考 Motion Lab 的核心动效令牌（--ease-smooth-out: cubic-bezier(0.22, 1, 0.36, 1)，开启 250ms、关闭 150ms）与 5 条动效工程原则，为当前界面的弹窗与切换标签补齐可中断过渡和 prefers-reduced-motion 降级。" data-copy-msg="已复制 AI 提示词"> <span>复制 AI 提示词</span> </button> </div> <div class="rl-card-body"> <h3 class="rl-card-title">Motion Lab 交互动效与组件库</h3> <div class="rl-card-meta"> <span class="rl-card-code">#003</span> <span>·</span> <span>交互动效</span> </div> </div> </a> </div><div style="position:relative;"> <a class="rl-resource-card" href="/resources/RL-004/" data-save-scroll aria-label="#004 GitHub Top 50 开源设计灵感库"> <div class="rl-resource-cover"> <img class="rl-resource-cover-img" src="/covers/cover-004-display.png" alt="GitHub Top 50 开源设计灵感库" loading="eager"> <button type="button" class="rl-icon-btn rl-icon-btn--glass rl-icon-btn--sm rl-card-fav" data-fav-toggle="RL-004" aria-label="收藏资源"> <svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 3.8h9a1 1 0 0 1 1 1v11.7l-5.5-3.4-5.5 3.4V4.8a1 1 0 0 1 1-1Z"></path></svg> </button>  </div> <div class="rl-card-body"> <h3 class="rl-card-title">GitHub Top 50 开源设计灵感库</h3> <div class="rl-card-meta"> <span class="rl-card-code">#004</span> <span>·</span> <span>设计灵感</span> </div> </div> </a> </div></div> </div> </section>  <section class="rl-section"> <div class="rl-container"> <div class="sec-head"> <div> <h2 class="sec-title">Motion Lab · 在线试玩</h2> <p class="sec-sub">57 项原创交互与动效，支持在线试玩、参数调节与源码获取。</p> </div> <a class="rl-link" href="/motion-lab/">进入全部 57 项 →</a> </div> <div class="ml-featured-surface"> <div class="ml-featured-grid"> <div style="display:flex;align-items:center;justify-content:center;padding:8px 0;"> <div class="ml-stage-host" id="homeFeaturedMl" data-ml-id="pulse-climate" data-ml-kind="motion-component" data-ml-eager="true" style="--ml-speed:1;"> <span style="font-size:13px;color:var(--rl-color-text-muted);">正在加载真实组件…</span> </div> </div> <div class="ml-featured-copy"> <span class="rl-badge rl-badge--accent">精选交互组件</span> <h3 style="margin:0;font-size:24px;font-weight:600;letter-spacing:-0.025em;">Pulse Climate 径向温控旋钮</h3> <p style="margin:0;font-size:14px;color:var(--rl-color-text-secondary);line-height:1.65;">
+直接点击 + / - 调节温度或切换 Eco / Comfort / Warm Glow 模式。切换右侧动效倍速仅调整动画时间因子，不会重置你刚刚调好的温度状态。
+</p> <div class="rl-stack rl-stack--row rl-stack--sm"> <div class="rl-segmented" role="radiogroup" aria-label="动效倍速"> <button type="button" class="rl-seg-item" role="radio" aria-checked="false" data-ml-speed="0.5" data-ml-scope="#homeFeaturedMl">0.5×</button> <button type="button" class="rl-seg-item is-active" role="radio" aria-checked="true" data-ml-speed="1" data-ml-scope="#homeFeaturedMl">1×</button> <button type="button" class="rl-seg-item" role="radio" aria-checked="false" data-ml-speed="2" data-ml-scope="#homeFeaturedMl">2×</button> </div> <button class="rl-btn rl-btn--sm" type="button" data-ml-replay="pulse-climate">重置组件 </button> </div> <div class="rl-stack rl-stack--row rl-stack--sm"> <a class="rl-btn rl-btn--neutral" href="/motion-lab/">探索全部 57 项 </a> <a class="rl-btn" href="/resources/RL-003/">获取源码与 AI 接入 </a> </div> </div> </div> </div> </div> </section>  <section class="rl-section"> <div class="rl-container"> <section class="rl-demo-stage rl-demo-stage--dark">  <div class="rl-demo-stage-canvas"> <div style="width:100%;"> <div class="sec-head"> <div> <h2 class="sec-title">设计灵感 · GitHub Top 50</h2> <p class="sec-sub">实测收录 50 个高审美开源交互与视觉项目（含 24 段实录动效）</p> </div> <a class="rl-link" href="/inspiration/">浏览全部 50 项 →</a> </div> <div class="t50-grid"> <a class="t50-card" href="/inspiration/?inspect=react_bits" style="text-decoration:none;"> <div class="t50-media"> <img src="/upstream-sync/top50/screenshots/react_bits.png" alt="React Bits" loading="lazy"> <span class="t50-play-tag">▶ 动效</span> </div> <div class="t50-body"> <div class="t50-head"> <strong style="font-size:14px;">React Bits</strong> <span class="rl-mono" style="font-size:11.5px;color:var(--rl-color-stage-dark-text-muted);">
+★ 52.3k </span> </div> <p class="t50-desc">全球最大规模的开源交互动效 React 组件库，提供 217+ 文本动效、微交互、WebGL 背景与实时调参工作室。</p> </div> </a><a class="t50-card" href="/inspiration/?inspect=affine" style="text-decoration:none;"> <div class="t50-media"> <img src="/upstream-sync/top50/screenshots/affine.png" alt="AFFiNE" loading="lazy">  </div> <div class="t50-body"> <div class="t50-head"> <strong style="font-size:14px;">AFFiNE</strong> <span class="rl-mono" style="font-size:11.5px;color:var(--rl-color-stage-dark-text-muted);">
+★ 75.3k </span> </div> <p class="t50-desc">将 Notion 文档数据库与 Miro 无限白板融为一体的本地优先开源知识工作台，免登录直达实时 Edgeless 画布。</p> </div> </a><a class="t50-card" href="/inspiration/?inspect=assistant_ui" style="text-decoration:none;"> <div class="t50-media"> <img src="/upstream-sync/top50/screenshots/assistant_ui.png" alt="assistant-ui" loading="lazy"> <span class="t50-play-tag">▶ 动效</span> </div> <div class="t50-body"> <div class="t50-head"> <strong style="font-size:14px;">assistant-ui</strong> <span class="rl-mono" style="font-size:11.5px;color:var(--rl-color-stage-dark-text-muted);">
+★ 13.3k </span> </div> <p class="t50-desc">专为 AI Agent 与对话界面打造的开源 React 原语库，内置流式 Generative UI 组件渲染与多运行时适配。</p> </div> </a><a class="t50-card" href="/inspiration/?inspect=excalidraw" style="text-decoration:none;"> <div class="t50-media"> <img src="/upstream-sync/top50/screenshots/excalidraw.png" alt="Excalidraw" loading="lazy"> <span class="t50-play-tag">▶ 动效</span> </div> <div class="t50-body"> <div class="t50-head"> <strong style="font-size:14px;">Excalidraw</strong> <span class="rl-mono" style="font-size:11.5px;color:var(--rl-color-stage-dark-text-muted);">
+★ 136.0k </span> </div> <p class="t50-desc">13.6 万星开源手绘风虚拟协作白板，免登录即开即画，兼具端到端加密实时协作与可嵌入 React 组件生态。</p> </div> </a><a class="t50-card" href="/inspiration/?inspect=shadcn_ui" style="text-decoration:none;"> <div class="t50-media"> <img src="/upstream-sync/top50/screenshots/shadcn_ui.png" alt="shadcn/ui" loading="lazy"> <span class="t50-play-tag">▶ 动效</span> </div> <div class="t50-body"> <div class="t50-head"> <strong style="font-size:14px;">shadcn/ui</strong> <span class="rl-mono" style="font-size:11.5px;color:var(--rl-color-stage-dark-text-muted);">
+★ 128.6k </span> </div> <p class="t50-desc">定义现代 Web 审美的开源可组合 React 组件体系，以「代码归你所有」模式重塑设计系统开发范式。</p> </div> </a><a class="t50-card" href="/inspiration/?inspect=motion" style="text-decoration:none;"> <div class="t50-media"> <img src="/upstream-sync/top50/screenshots/motion.png" alt="Motion" loading="lazy"> <span class="t50-play-tag">▶ 动效</span> </div> <div class="t50-body"> <div class="t50-head"> <strong style="font-size:14px;">Motion</strong> <span class="rl-mono" style="font-size:11.5px;color:var(--rl-color-stage-dark-text-muted);">
+★ 35.4k </span> </div> <p class="t50-desc">现代 Web 物理弹簧、布局转场与手势动画引擎（原 Framer Motion），兼顾 React、Vue 与原生 JS。</p> </div> </a> </div> </div> </div> </section> </div> </section>  <section class="rl-section"> <div class="rl-container"> <div class="sec-head"> <div> <h2 class="sec-title">精选专题与更新</h2> <p class="sec-sub">按创作目标打包归档，同步追踪真实上新记录</p> </div> <a class="rl-link" href="/collections/">全部专题 →</a> </div> <div class="rl-grid rl-grid--2"><a class="rl-collection-card" href="/collections/micro-motion/"> <div> <h3 class="rl-collection-title">细腻微交互与弹簧手感入门</h3> <p class="rl-collection-desc">从单 SVG 液态圆角标签到 Motion Lab 57 项可调速动效与组件，直接在线试玩并带走源码。</p> </div> <div class="rl-collection-foot"><span>2 组资源 · 58 个实测交互</span><span>查看合集 →</span></div> </a><a class="rl-collection-card" href="/collections/ai-design-flow/"> <div> <h3 class="rl-collection-title">设计师的 AI 辅助拆解与灵感工作流</h3> <p class="rl-collection-desc">用电商详情页 UX 拆解 Skill 建立结构化视角，再从 Top 50 开源设计项目中筛选可落地的视觉与动效参考。</p> </div> <div class="rl-collection-foot"><span>2 组资源 · 50 个开源项目</span><span>查看合集 →</span></div> </a></div> <div class="home-updates-strip"> <div class="home-updates-head"> <span class="home-updates-label">近期更新</span> <a class="rl-link" href="/updates/">查看全部更新 →</a> </div> <div class="home-updates-list"> <a class="home-update-row" href="/motion-lab/"> <span class="rl-mono home-update-date">2026-12-05</span> <span class="home-update-title">Motion Lab 专区同步升级至 57 项交互资产（5ab87a0）</span> <span class="rl-badge">Motion Lab</span> </a><a class="home-update-row" href="/resources/RL-001/"> <span class="rl-mono home-update-date">2026-11-22</span> <span class="home-update-title">上线 #001 液态圆角拖拽浏览器标签页与 #002 电商详情页拆解 Skill</span> <span class="rl-badge">资源上新</span> </a><a class="home-update-row" href="/inspiration/"> <span class="rl-mono home-update-date">2026-11-20</span> <span class="home-update-title">收录 GitHub Top 50 开源 AI × Design 灵感库</span> <span class="rl-badge">设计灵感</span> </a> </div> </div> </div> </section>  <template aria-hidden="true"> <div class="rl-search" role="search" data-rl-component="search"> <form class="rl-search-bar"> <span class="rl-search-icon" aria-hidden="true"> <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="9" cy="9" r="5.8"></circle><path d="M13.4 13.4L16.8 16.8"></path></svg> </span> <input id="rl-search" type="search" class="rl-search-input" placeholder="搜 #001、笔记标题或关键词…" autocomplete="off" aria-label="站内搜索"> <button type="submit" class="rl-btn rl-btn--neutral rl-btn--sm">搜索</button> </form> <div class="rl-search-dropdown" hidden role="listbox"></div> </div> <a class="rl-resource-card" href="/" aria-label="#001 "> <div class="rl-resource-cover"> <img class="rl-resource-cover-img" src alt loading="lazy">  </div> <div class="rl-card-body"> <h3 class="rl-card-title"></h3> <div class="rl-card-meta"> <span class="rl-card-code">#001</span> <span>·</span> <span></span>  </div> </div> </a> <div class="rl-segmented" role="radiogroup" aria-label="分段选项" data-rl-component="segmented">  </div> </template>  </main> <footer class="site-footer"> <div class="rl-container site-footer-inner"> <div class="rl-stack rl-stack--row rl-stack--sm"> <strong style="font-size:14px;">Resource Lab</strong> <span style="font-size:13px;color:var(--rl-color-text-muted);">设计、交互动效与 AI 工具，持续更新</span> </div> <div class="rl-stack rl-stack--row rl-stack--md"> <a class="rl-link" href="/ai-tools/">AI 工具</a> <a class="rl-link" href="/collections/">精选专题</a> <a class="rl-link" href="/updates/">近期更新</a> <a class="rl-link" href="/favorites/">我的收藏</a> <a class="rl-link" href="/about/">关于与协议</a> </div> </div> </footer> <!-- 全局渐进式搜索弹层（⌘K / 滚动后紧凑搜索入口 / 其他内页复用同一搜索状态） --> <div class="rl-overlay" id="globalSearchDialog" role="dialog" aria-modal="true" aria-label="全站搜索" hidden> <div class="rl-dialog" style="max-width:640px;"> <form class="rl-dialog-head" style="padding:12px 14px 12px 18px;"> <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" style="color:var(--rl-color-text-muted);flex-shrink:0;" aria-hidden="true"><circle cx="9" cy="9" r="5.8"></circle><path d="M13.4 13.4L16.8 16.8"></path></svg> <input type="search" id="globalSearchInput" class="rl-search-input" placeholder="搜编号 #001、中文标题、组件 ID 或笔记标题…" autocomplete="off" aria-label="全站搜索输入框"> <button class="rl-btn rl-btn--primary rl-btn--sm" type="submit">搜索 </button> <button class="rl-btn rl-btn--ghost rl-btn--sm" type="button" id="closeGlobalSearchBtn">ESC </button> </form> <div id="globalSearchResults" role="listbox" aria-label="搜索建议与匹配结果"></div> <div style="padding:9px 16px;border-top:1px solid var(--rl-color-border-subtle);display:flex;gap:14px;font-size:11.5px;color:var(--rl-color-text-muted);"> <span>↑↓ 选择</span> <span>Enter 直达</span> <span>ESC 关闭</span> </div> </div> </div> <div id="rl-global-toast" class="rl-toast-item" role="status" aria-live="polite"></div> <script src="/js/site-runtime.js"></script>  <script src="/upstream-sync/motion-lab/assets/js/primitives.js"></script><script src="/upstream-sync/motion-lab/assets/js/components/registry.js"></script><script src="/upstream-sync/motion-lab/assets/js/components/pulse-climate.js"></script><script src="/upstream-sync/motion-lab/assets/js/components/orbit-flight.js"></script>  <script src="/js/motion-wall.js"></script> </body> </html>

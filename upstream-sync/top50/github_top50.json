@@ -1,0 +1,4191 @@
+{
+  "metadata": {
+    "title": "GitHub Top 50 开源 AI × Design 灵感库（视觉灵感优先版）",
+    "verification_date": "2026-11-20",
+    "candidate_pool_size": 561,
+    "deep_verified_github_repos": 240,
+    "browser_tested_candidates": 81,
+    "browser_passed_candidates": 75,
+    "browser_failed_or_discontinued": 6,
+    "scoring_model": {
+      "ui_ux_design": 25,
+      "interaction_innovation": 20,
+      "demo_completeness": 15,
+      "ai_product_innovation": 15,
+      "github_popularity": 10,
+      "clone_learning_value": 8,
+      "recent_activity": 7
+    },
+    "designated_seeds_audited": [
+      {
+        "name": "React Bits",
+        "repo": "DavidHDev/react-bits",
+        "expanded": 17,
+        "status": "Admitted"
+      },
+      {
+        "name": "Magic UI",
+        "repo": "magicuidesign/magicui",
+        "expanded": 23,
+        "status": "Admitted"
+      },
+      {
+        "name": "Bolt.new",
+        "repo": "stackblitz/bolt.new",
+        "expanded": 40,
+        "status": "Admitted (Noted repo last push 2024-12-17 & auth/token gate)"
+      },
+      {
+        "name": "LobeChat / LobeHub",
+        "repo": "lobehub/lobe-chat -> lobehub/lobehub",
+        "expanded": 15,
+        "status": "Admitted (Noted rename & LobeHub Community License)"
+      }
+    ],
+    "category_quotas": {
+      "AI 产品与应用": 15,
+      "UI/UX 与交互设计": 12,
+      "Vibe Coding / AI Coding": 8,
+      "创意编程与 3D": 8,
+      "完整开源产品": 7
+    },
+    "notes": "已按视觉设计(25)+交互动效(20)+Demo完整度(15)=60% 权重重构评分模型，并整合 4 大种子项目及每种子 ≥10 个扩展候选取精。Star 与 Fork 仅反映社区关注热度，不等同实际用户数。",
+    "exported_at": "2026-11-20T06:46:46.000360+00:00",
+    "total_projects": 50
+  },
+  "projects": [
+    {
+      "rank": 1,
+      "name": "React Bits",
+      "full_name": "DavidHDev/react-bits",
+      "github_url": "https://github.com/DavidHDev/react-bits",
+      "stars": 52339,
+      "forks": 2644,
+      "last_updated": "2026-11-19T23:05:03Z",
+      "category": "UI/UX 与交互设计",
+      "seed_origin": "Seed: React Bits",
+      "is_designated_seed": true,
+      "discovery_source": "Designated Seed #1: DavidHDev/react-bits (Direct Audit)",
+      "one_liner": "全球最大规模的开源交互动效 React 组件库，提供 217+ 文本动效、微交互、WebGL 背景与实时调参工作室。",
+      "core_features": [
+        "涵盖 Text Animations、Components、Micro、Animations 与 WebGL Backgrounds 等 217+ 开源组件",
+        "每个组件页自带 20+ 实时参数滑块、预设切换、URL 状态同步与 Copy for AI 提示词导出",
+        "支持通过 shadcn CLI 或 jsrepo 按需一键拉取 TS/JS + Tailwind/CSS 源码"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "GSAP",
+        "WebGL / GLSL",
+        "Framer Motion / Motion",
+        "Three.js"
+      ],
+      "live_demo_url": "https://reactbits.dev/",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/react_bits.png",
+      "ui_highlights": "深邃黑曜石 `#0a0a0c` 创意开发者暗黑美学，搭配高饱和全息金属马赛克（Holo Mosaic）与流畅流体渐变，视觉张力与设计感拉满。",
+      "interaction_highlights": "实测进入 Holo Mosaic 组件页切换 Chrome → Prism 预设，WebGL 全息波纹瞬间由冷银转为虹彩光谱并自动同步 8 项 URL 参数。",
+      "ai_capabilities": "原生内置「Copy for AI」一键导出结构化提示词与组件代码，专为 Vibe Coding 与设计工程师加速集成打造。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "npx shadcn@latest add @react-bits/SplitText-TS-TW  # 或克隆仓库本地启动文档站",
+      "license": "MIT",
+      "clone_difficulty": 2,
+      "design_value_score": 10,
+      "innovation_value_score": 9,
+      "popularity_score": 9,
+      "overall_score": 96,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "全部 217+ 开源免费组件预览、实时参数调试与源码复制均免登录无限制；仅 React Bits Pro 扩展包需会员。",
+      "verified_interactions": "实测由首页进入组件目录，打开 Backgrounds → Holo Mosaic 实时 WebGL 预览，将 Preset 由 Chrome 切换至 Prism 验证全息材质与 URL 查询串同步更新。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 25,
+          "reason": "创意前端与微动效视觉美学顶流，217+ 组件辨识度极高"
+        },
+        "interaction_innovation": {
+          "score": 20,
+          "reason": "全参数实时调优 + URL 状态持久化 + WebGL 背景无缝融入 React"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "每个组件均为免登录实时可调参的交互沙盒"
+        },
+        "ai_product_innovation": {
+          "score": 12,
+          "reason": "原生提供 Copy for AI 与 shadcn Registry 集成，极大赋能 AI 建站"
+        },
+        "github_popularity": {
+          "score": 9,
+          "reason": "GitHub ★52,339 / ⑂2,644（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "MIT 协议，单组件即拿即用，动效与 Shader 实现堪称教科书"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-19（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🧊 3D / WebGL",
+        "🧩 可复用组件",
+        "👀 在线体验",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 60
+    },
+    {
+      "rank": 2,
+      "name": "AFFiNE",
+      "full_name": "toeverything/AFFiNE",
+      "github_url": "https://github.com/toeverything/AFFiNE",
+      "stars": 75272,
+      "forks": 5569,
+      "last_updated": "2026-11-19T21:28:03Z",
+      "category": "完整开源产品",
+      "seed_origin": "Organic Discovery",
+      "is_designated_seed": false,
+      "discovery_source": "Step 1 Query: open source alternative notion (p1)",
+      "one_liner": "将 Notion 文档数据库与 Miro 无限白板融为一体的本地优先开源知识工作台，免登录直达实时 Edgeless 画布。",
+      "core_features": [
+        "一键在结构化 Page 文档模式与无限点阵 Edgeless 白板模式间无损切换同一份内容",
+        "内置表格/看板视图、思维导图、手绘涂鸦、双向链接与本地优先 CRDT 存储引擎",
+        "集成 AFFiNE AI 写作、行内润色、思维导图与一键生成演示文稿"
+      ],
+      "tech_stack": [
+        "TypeScript",
+        "React",
+        "Vite",
+        "Rust",
+        "Electron",
+        "BlockSuite",
+        "Electron / Tauri"
+      ],
+      "live_demo_url": "https://app.affine.pro/",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/affine.png",
+      "ui_highlights": "清新柔和的现代知识工具界面，Edgeless 无限点阵画布中结构化文档卡片、手绘涂鸦与彩色思维导图和谐共存，底部悬浮白板工具栏精致紧凑。",
+      "interaction_highlights": "实测打开 app.affine.pro 无需登录即自动进入完整 Demo Workspace，点击顶部 Edgeless 模式切换键，当前文档瞬间在无损状态下变形为无限交互白板与思维导图画布！",
+      "ai_capabilities": "深度整合行内 AI 写作/改写、基于画布内容的 AI 对话、自动生成思维导图与演示文稿。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/toeverything/AFFiNE.git && cd AFFiNE && yarn install && yarn dev",
+      "license": "MIT",
+      "clone_difficulty": 5,
+      "design_value_score": 9.5,
+      "innovation_value_score": 9.5,
+      "popularity_score": 9,
+      "overall_score": 96,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "app.affine.pro 完全免登录即可在浏览器本地使用完整 Demo Workspace（Docs + Edgeless 白板 + 思维导图）；仅开启云同步与分享链接需注册账号。",
+      "verified_interactions": "实测浏览 affine.pro 与 /whiteboard 后直达 app.affine.pro 自动进入 Demo Workspace，点击顶部 switch-edgeless-mode-button 实时切换至 ?mode=edgeless 无限白板并关闭提示条。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 24,
+          "reason": "文档与无限白板双模合一的界面衔接极其优雅，视觉克制舒适"
+        },
+        "interaction_innovation": {
+          "score": 20,
+          "reason": "同一数据底座秒切结构化文档与无限白板画布，交互范式领先"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "免登录直达浏览器完整运行的 Docs + Edgeless 双模工作台"
+        },
+        "ai_product_innovation": {
+          "score": 14,
+          "reason": "BlockSuite 块引擎 + 本地优先 + 多模态 AI 工作台架构极具野心"
+        },
+        "github_popularity": {
+          "score": 9,
+          "reason": "GitHub ★75,272 / ⑂5,569（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 7,
+          "reason": "MIT 协议，开源块编辑器与双模画布架构学习的顶级参考对象"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-19（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🌐 完整网站",
+        "👀 在线体验",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 59
+    },
+    {
+      "rank": 3,
+      "name": "assistant-ui",
+      "full_name": "assistant-ui/assistant-ui",
+      "github_url": "https://github.com/assistant-ui/assistant-ui",
+      "stars": 13345,
+      "forks": 1351,
+      "last_updated": "2026-11-20T04:36:37Z",
+      "category": "UI/UX 与交互设计",
+      "seed_origin": "Seed: Magic UI",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: Magic UI · shadcn AI Chat Primitives (Step 1 topic:shadcn)",
+      "one_liner": "专为 AI Agent 与对话界面打造的开源 React 原语库，内置流式 Generative UI 组件渲染与多运行时适配。",
+      "core_features": [
+        "高度可组合的 `<ThreadPrimitive>` 与 `<ComposerPrimitive>` AI 对话组件原语",
+        "无缝对接 Vercel AI SDK、LangGraph、LangChain、Mastra 与自定义后端",
+        "支持对话分支、自动命名线程、上下文 Token 计量条与流式交互式图表/卡片输出"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "Vercel AI SDK",
+        "LangChain / LangGraph"
+      ],
+      "live_demo_url": "https://www.assistant-ui.com/",
+      "video_demo_url": "https://youtu.be/ZW56UHlqTCQ",
+      "screenshot_path": "dashboard/screenshots/assistant_ui.png",
+      "ui_highlights": "极简干净的开发者产品设计语言，对话线程侧边栏、底部 Token 进度指示与对话内流式渲染的交互式销售仪表盘融为一体。",
+      "interaction_highlights": "实测免登录点击首页嵌入 AI 对话框中的「Show a sales dashboard」，真实流式生成完整带图表的销售仪表盘组件，并可直接点击切换仪表盘内的 Online ↔ Wholesale 数据标签！",
+      "ai_capabilities": "专注 AI 交互界面层：流式 Markdown、工具调用 UI、Human-in-the-loop 确认交互、语音输入与动态生成式 UI 组件。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "npx assistant-ui@latest create  # 或 npx assistant-ui@latest init",
+      "license": "MIT",
+      "clone_difficulty": 2,
+      "design_value_score": 9.5,
+      "innovation_value_score": 9.5,
+      "popularity_score": 7,
+      "overall_score": 96,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "无限制（首页内置完整实时 AI Generative UI 沙盒，免登录即可触发真实流式组件生成并交互操作）。",
+      "verified_interactions": "实测在首页嵌入式 AI 对话框点击「Show a sales dashboard」真实生成带柱状图与表格的 Q3 销售仪表盘并自动命名线程，随后点击生成的仪表盘内 Wholesale 标签页实时切换数据视图。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 24,
+          "reason": "AI 对话原语与流式生成式 UI 卡片融合得极为自然精致"
+        },
+        "interaction_innovation": {
+          "score": 20,
+          "reason": "实测对话内直接流式吐出可点击切换的交互式仪表盘，体验震撼"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "免登录首页即提供真实联网的 Generative UI 流式对话实测环境"
+        },
+        "ai_product_innovation": {
+          "score": 15,
+          "reason": "专注 AI 前端交互层的稀缺开源基础设施，兼容全主流 Agent 框架"
+        },
+        "github_popularity": {
+          "score": 7,
+          "reason": "GitHub ★13,345 / ⑂1,351（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "MIT 协议 + CLI 一键初始化，打造专业 AI Chat/Agent 前端首选"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-20（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🧩 可复用组件",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 59
+    },
+    {
+      "rank": 4,
+      "name": "Excalidraw",
+      "full_name": "excalidraw/excalidraw",
+      "github_url": "https://github.com/excalidraw/excalidraw",
+      "stars": 135993,
+      "forks": 16246,
+      "last_updated": "2026-11-19T19:01:22Z",
+      "category": "完整开源产品",
+      "seed_origin": "Organic Discovery",
+      "is_designated_seed": false,
+      "discovery_source": "Step 1 Benchmark: Open-Source Virtual Whiteboard",
+      "one_liner": "13.6 万星开源手绘风虚拟协作白板，免登录即开即画，兼具端到端加密实时协作与可嵌入 React 组件生态。",
+      "core_features": [
+        "标志性手绘抖动算法（Rough.js）绘制架构图、流程图与线框草图，本地浏览器自动保存",
+        "完整顶部工具坞、动态左侧样式栏（描边/填充/手绘度/圆角/图层）与社区素材库",
+        "支持端到端加密实时多人协作、命令面板、小地图与一键 npm 嵌入自有应用"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "HTML5 Canvas",
+        "Rough.js"
+      ],
+      "live_demo_url": "https://excalidraw.com/",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/excalidraw.png",
+      "ui_highlights": "极致克制且充满温度的手绘极简白板美学：零干扰悬浮工具栏、选中图形才渐显的左侧属性面板，深色模式下浅色手绘笔触干净通透。",
+      "interaction_highlights": "实测免登录直接选中矩形工具在画布绘制手绘圆角矩形（自动唤出左侧属性栏与激活撤销键），并打开菜单一键切换深色模式验证全画布与工具栏实时反色。",
+      "ai_capabilities": "官方集成 Text-to-Diagram / Mermaid 转手绘架构图能力，也常被 AI Coding / 知识工具作为可视化画布底座。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/excalidraw/excalidraw.git && cd excalidraw && yarn && yarn start  # 或 npm i @excalidraw/excalidraw",
+      "license": "MIT",
+      "clone_difficulty": 3,
+      "design_value_score": 9.5,
+      "innovation_value_score": 9.5,
+      "popularity_score": 10,
+      "overall_score": 96,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "无限制（核心画板绘图、样式编辑、素材库、本地存储、深色模式与实时加密协作房间全部免登录免费开放）。",
+      "verified_interactions": "实测在 excalidraw.com 选中顶部矩形工具（R）拖拽绘出真实手绘矩形并唤起左侧属性面板，随后打开菜单勾选深色模式并按 Esc 收起菜单核验暗色画布。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 24,
+          "reason": "手绘美学与零噪音悬浮工具栏设计堪称开源生产力软件典范"
+        },
+        "interaction_innovation": {
+          "score": 19,
+          "reason": "手绘感实时渲染、渐进式属性面板与免登录即开即画体验满分"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "免登录直达完整生产级白板应用，所有绘图与主题交互实测丝滑"
+        },
+        "ai_product_innovation": {
+          "score": 13,
+          "reason": "不仅是顶级开源白板，更以组件包形式赋能无数 AI 绘图/笔记产品"
+        },
+        "github_popularity": {
+          "score": 10,
+          "reason": "GitHub ★135,993 / ⑂16,246（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "MIT 协议，Canvas 图形引擎与产品交互细节均极值得精研与直接嵌入"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-19（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🌐 完整网站",
+        "🧩 可复用组件",
+        "👀 在线体验",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 58
+    },
+    {
+      "rank": 5,
+      "name": "shadcn/ui",
+      "full_name": "shadcn-ui/ui",
+      "github_url": "https://github.com/shadcn-ui/ui",
+      "stars": 128598,
+      "forks": 11422,
+      "last_updated": "2026-11-19T16:44:27Z",
+      "category": "UI/UX 与交互设计",
+      "seed_origin": "Seed: Magic UI",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: Magic UI · Core Foundation (topic:shadcn p1)",
+      "one_liner": "定义现代 Web 审美的开源可组合 React 组件体系，以「代码归你所有」模式重塑设计系统开发范式。",
+      "core_features": [
+        "基于 Radix UI / Base UI 与 Tailwind CSS 的高无障碍组件、Blocks、Charts 与模板",
+        "CLI 一键将组件源码注入项目，彻底摆脱黑盒 npm 依赖束缚",
+        "首页内置交互式三栏 Bento 真实组件沙盒（表单、图表、金融卡片与 AI 对话框）"
+      ],
+      "tech_stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Radix UI",
+        "Framer Motion / Motion",
+        "shadcn/ui"
+      ],
+      "live_demo_url": "https://ui.shadcn.com/",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/shadcn_ui.png",
+      "ui_highlights": "极简高对比黑白中性设计语言、精准的 1px 边框与圆角体系、克制的排版节奏，已成为当代 AI 产品与 SaaS 界面的事实审美标准。",
+      "interaction_highlights": "全站免登录实时交互：支持一键明暗切换，首页 Bento 展板内嵌的所有表单、单选框、开关、图表与弹窗均真实可点可测。",
+      "ai_capabilities": "组件源码结构极其规整且拥有统一 Registry 规范，是目前所有 AI Coding / Vibe Coding 工具生成率最高、审美最稳定的目标 UI 库。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "npx shadcn@latest init  # 或 git clone https://github.com/shadcn-ui/ui.git && pnpm install && pnpm dev",
+      "license": "MIT",
+      "clone_difficulty": 1,
+      "design_value_score": 10,
+      "innovation_value_score": 9.5,
+      "popularity_score": 10,
+      "overall_score": 96,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "无限制（免登录直接交互体验全站组件、图表、Blocks 与主题切换）。",
+      "verified_interactions": "实测点击顶部主题按钮由浅色无缝切至深色模式，并在首页组件展板中实际勾选 Banana 单选框、关闭通知开关，核验真实 DOM 状态变化。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 25,
+          "reason": "当代 Web 与 AI 产品设计系统的最高审美基准，细节无可挑剔"
+        },
+        "interaction_innovation": {
+          "score": 17,
+          "reason": "Copy-paste / CLI Registry 范式与高无障碍微交互定义行业标准"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "全站所有组件、图表与模板均免登录实时可交互"
+        },
+        "ai_product_innovation": {
+          "score": 14,
+          "reason": "成为 AI 代码生成生态的通用 UI 语言，极大提升 Vibe Coding 成品率"
+        },
+        "github_popularity": {
+          "score": 10,
+          "reason": "GitHub ★128,598 / ⑂11,422（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "MIT 协议，任意前端与 AI 产品的头号必学和直接复用基座"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-19（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🧩 可复用组件",
+        "👀 在线体验",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 57
+    },
+    {
+      "rank": 6,
+      "name": "Motion",
+      "full_name": "motiondivision/motion",
+      "github_url": "https://github.com/motiondivision/motion",
+      "stars": 35378,
+      "forks": 1578,
+      "last_updated": "2026-11-19T18:08:40Z",
+      "category": "UI/UX 与交互设计",
+      "seed_origin": "Seed: React Bits",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: React Bits · Core Animation Engine (Motion/Framer Motion)",
+      "one_liner": "现代 Web 物理弹簧、布局转场与手势动画引擎（原 Framer Motion），兼顾 React、Vue 与原生 JS。",
+      "core_features": [
+        "物理弹簧动画、共享元素 Layout 自动补间、滚动驱动与手势拖拽",
+        "混合 WAAPI 硬件加速与 JS 物理引擎，实现 120fps 级细腻转场",
+        "官网提供实时弹簧参数滑块与 3D Helix/Sphere 透视画廊交互演示"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "Vue",
+        "Web Animations API",
+        "GSAP"
+      ],
+      "live_demo_url": "https://motion.dev/",
+      "video_demo_url": "https://github.com/user-attachments/assets/00d6d1c3-72c4-4c2f-a664-69da13182ffc",
+      "screenshot_path": "dashboard/screenshots/motion.png",
+      "ui_highlights": "极简深黑画布配金色 3D 粒子球体主视觉与强对比几何大标题，互动式物理参数面板与 3D 透视卡片画廊极具高级感。",
+      "interaction_highlights": "实测弹簧实验室切换 React → JavaScript 实时更新代码、拉动 Stiffness 滑块（200→400）同步改变物理回弹与代码参数，并在 3D 展廊一键由 Helix 变形为 Sphere 球面排列。",
+      "ai_capabilities": "无直接 AI 功能，是 AI 产品流式入场、卡片变形与高质感微动效的首选底层动画引擎。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "npm install motion  # React/JS 通用",
+      "license": "MIT",
+      "clone_difficulty": 2,
+      "design_value_score": 10,
+      "innovation_value_score": 9.5,
+      "popularity_score": 8,
+      "overall_score": 95,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "官网全部交互动效实验室、物理参数滑块与 3D 展廊均免登录可体验；仅 Motion+ 付费扩展组件需订阅。",
+      "verified_interactions": "实测在 Spring 实验室将代码标签切至 JavaScript 并将 Stiffness 由 200 调至 400 验证代码同步，再于 3D 展廊点击 Sphere 观察卡片队列立体变形。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 25,
+          "reason": "深色动态排版与 3D 透视交互展廊堪称动效产品官网典范"
+        },
+        "interaction_innovation": {
+          "score": 20,
+          "reason": "物理弹簧实时调参、Layout 布局变形与 3D 空间队列转场极其流畅"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "全站核心动效实验室免登录即可直接操作验证"
+        },
+        "ai_product_innovation": {
+          "score": 12,
+          "reason": "现代 React/Web 顶级微交互体验不可或缺的底层动画基石"
+        },
+        "github_popularity": {
+          "score": 8,
+          "reason": "GitHub ★35,378 / ⑂1,578（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "MIT 协议，任何追求精致动效的 Web 项目必学引擎"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-19（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🧩 可复用组件",
+        "👀 在线体验",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 60
+    },
+    {
+      "rank": 7,
+      "name": "React Flow / xyflow",
+      "full_name": "xyflow/xyflow",
+      "github_url": "https://github.com/xyflow/xyflow",
+      "stars": 39091,
+      "forks": 2593,
+      "last_updated": "2026-11-19T14:01:55Z",
+      "category": "UI/UX 与交互设计",
+      "seed_origin": "Organic Discovery",
+      "is_designated_seed": false,
+      "discovery_source": "Step 1 Benchmark: Node-Based Interactive Canvas UI",
+      "one_liner": "构建 AI 工作流画布与节点式可视化编辑器的开源行业标准库（React Flow / Svelte Flow）。",
+      "core_features": [
+        "高性能无限画布缩放平移、自定义 React 节点组件与贝塞尔/折线动态连线",
+        "内置 Minimap 小地图、画布控件、对齐网格与多选拖拽交互",
+        "Dify、Langflow、n8n 风格 AI 编排画布的底层核心交互基座"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "Svelte",
+        "SVG / Canvas"
+      ],
+      "live_demo_url": "https://reactflow.dev/",
+      "video_demo_url": "https://github.com/user-attachments/assets/36e3324c-f7c7-40be-8263-9a1d8f320887",
+      "screenshot_path": "dashboard/screenshots/xyflow.png",
+      "ui_highlights": "点阵网格背景配柔和粉蓝渐变画布，节点采用清爽的卡片投影与虚线贝塞尔边，首屏甚至直接将表单输入节点实时连线驱动 3D 几何体渲染输出。",
+      "interaction_highlights": "实测在首页实时节点画布中切换 `shape type` 节点单选框（cube → pyramid）即时改变下游输出节点 3D 形状，并拖拽节点验证连线实时跟随。",
+      "ai_capabilities": "无内置模型，但却是几乎所有开源 AI Agent Workflow / RAG 编排画布产品的底层核心交互引擎。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "npm install @xyflow/react  # 仓库本地开发: git clone https://github.com/xyflow/xyflow.git && pnpm install",
+      "license": "MIT",
+      "clone_difficulty": 2,
+      "design_value_score": 9.5,
+      "innovation_value_score": 9.5,
+      "popularity_score": 8,
+      "overall_score": 95,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "无限制（免登录直接拖拽、缩放、编辑官网全部 4 个交互式节点画布）。",
+      "verified_interactions": "实测由 xyflow.com 进入 reactflow.dev，在首屏节点中点击 pyramid 单选框观察下游 3D 输出节点即时重绘，并拖拽 shape color 节点验证坐标移动与连线实时联动。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 24,
+          "reason": "节点式画布的清晰视觉语法与现代开发者文档美学标杆"
+        },
+        "interaction_innovation": {
+          "score": 20,
+          "reason": "节点内嵌实时表单/滑块直连驱动输出节点，画布拖拽极其顺滑"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "首页直接嵌入 4 个免登录可拖拽交互的完整画布 Demo"
+        },
+        "ai_product_innovation": {
+          "score": 13,
+          "reason": "支撑起整个开源 AI 工作流编排生态的核心交互基础设施"
+        },
+        "github_popularity": {
+          "score": 8,
+          "reason": "GitHub ★39,091 / ⑂2,593（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "MIT 协议，开发任何 AI 画布/流程图产品的必学底座"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-19（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🤖 AI 产品",
+        "🧩 可复用组件",
+        "👀 在线体验",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 59
+    },
+    {
+      "rank": 8,
+      "name": "Understand Anything",
+      "full_name": "Egonex-AI/Understand-Anything",
+      "github_url": "https://github.com/Egonex-AI/Understand-Anything",
+      "stars": 93359,
+      "forks": 7966,
+      "last_updated": "2026-11-18T00:00:00Z",
+      "category": "AI 产品与应用",
+      "seed_origin": "Seed: Bolt.new",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: Bolt.new · Topic: vibe-coding (p1)",
+      "one_liner": "9.3 万星开源代码库知识图谱学习引擎，把任意复杂项目转化为可下钻、可导览的交互式暗黑图谱仪表盘。",
+      "core_features": [
+        "基于 React Flow 的代码库分层架构图谱，支持 Structural（结构层）与 Domain（业务域）一键切换",
+        "内置 15 步「Project Tour」引导导览、实体关系下钻、模糊/语义搜索与小地图联动",
+        "通过一键 Skill 接入 Coding Agent，先理解架构再做 Vibe Coding 修改"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "React Flow",
+        "Tailwind CSS",
+        "AI Agents"
+      ],
+      "live_demo_url": "https://understand-anything.com/#live-demo",
+      "video_demo_url": "https://www.youtube.com/watch?v=VmIUXVlt7_I",
+      "screenshot_path": "dashboard/screenshots/understand_anything.png",
+      "ui_highlights": "清新浅色主站配毛玻璃悬浮胶囊导航，核心展示区嵌入高精致度 macOS 暗色代码图谱仪表盘，节点带实体计数徽章与清晰连线层级。",
+      "interaction_highlights": "实测免登录在首页直接操作实时 React Flow 代码图谱：点击 API Contracts 节点下钻查看子集群，并切换 Structural → Domain 一键重构为 10 个业务域节点网络！",
+      "ai_capabilities": "利用多步 AI Agent 自动解析任意仓库的架构分层、业务领域语义、关键实体与新手学习导览路径。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/Egonex-AI/Understand-Anything.git  # 按仓库 README 一键安装 Agent Skill",
+      "license": "MIT",
+      "clone_difficulty": 3,
+      "design_value_score": 9.5,
+      "innovation_value_score": 10,
+      "popularity_score": 9,
+      "overall_score": 95,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "首页 #live-demo 完整嵌入式交互图谱（下钻、Domain/Structural 切换、搜索、导览）完全免登录直达（仅可选 Diff 覆盖层 JSON 404，不影响核心图谱体验）。",
+      "verified_interactions": "实测关闭 5 步欢迎弹窗，点击 Structural 图中的 API Contracts 节点下钻查看 Cluster A/B 关联关系，随后切换至 Domain 模式验证 10 个业务域节点与依赖连线即时重排。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 23,
+          "reason": "暗黑代码知识图谱视觉极为清晰优雅，彻底告别杂乱的依赖毛线球"
+        },
+        "interaction_innovation": {
+          "score": 19,
+          "reason": "支持结构/业务双视图瞬时重构、节点下钻与 15 步交互式导览"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "官网直接内嵌免登录可深度交互的真实微服务代码图谱成品"
+        },
+        "ai_product_innovation": {
+          "score": 15,
+          "reason": "把复杂代码库理解可视化为可交互知识图谱，9.3 万星现象级工具"
+        },
+        "github_popularity": {
+          "score": 9,
+          "reason": "GitHub ★93,359 / ⑂7,966（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 7,
+          "reason": "MIT 协议，React Flow + AI 代码图谱双视图设计极具二开价值"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-18（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🤖 AI 产品",
+        "🌐 完整网站",
+        "👀 在线体验",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 57
+    },
+    {
+      "rank": 9,
+      "name": "Git City",
+      "full_name": "srizzon/git-city",
+      "github_url": "https://github.com/srizzon/git-city",
+      "stars": 5998,
+      "forks": 296,
+      "last_updated": "2026-11-17T01:19:47Z",
+      "category": "创意编程与 3D",
+      "seed_origin": "Organic Discovery",
+      "is_designated_seed": false,
+      "discovery_source": "Step 1 Query: threejs interactive (p1)",
+      "one_liner": "将真实 GitHub 开发者主页化作 3D 像素风赛博都市摩天楼的开源 WebGL 互动世界，现已汇聚 9.4 万+ 开发者建筑。",
+      "core_features": [
+        "依据 GitHub 提交活跃度、仓库与 Star 数程序化生成 3D 像素发光摩天大楼",
+        "支持按任意 GitHub 用户名实时搜索定位建筑、自由飞行/漫游与右下角小地图联动",
+        "融合赛博像素 HUD、实时城市动态流、排行榜与跨海大桥水景氛围渲染"
+      ],
+      "tech_stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Three.js",
+        "Tailwind CSS",
+        "React Three Fiber",
+        "Vercel AI SDK"
+      ],
+      "live_demo_url": "https://www.thegitcity.com/",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/git_city.png",
+      "ui_highlights": "极具氛围感的 3D 像素赛博夜景都市：霓虹绿/金/青/紫发光楼窗、跨海悬索桥倒影、金色通天光柱与复古像素游戏 HUD，创意表达满分。",
+      "interaction_highlights": "实测免登录在顶部搜索框输入 `torvalds` 并检索，3D 镜头丝滑飞抵 Linus Torvalds 的金色光柱摩天楼并展开完整贡献数据面板，且支持画布平移缩放与小地图视锥同步。",
+      "ai_capabilities": "无内置 AI，完美示范「真实开发者数据 → 3D 沉浸式空间可视化 + 游戏化体验」的创意产品设计范式。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/srizzon/git-city.git && cd git-city && npm install && cp .env.example .env.local && npm run dev",
+      "license": "AGPL-3.0",
+      "clone_difficulty": 3,
+      "design_value_score": 9.5,
+      "innovation_value_score": 9.5,
+      "popularity_score": 6,
+      "overall_score": 93,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "3D 城市探索、飞行视角与任意 GitHub 用户名搜索定位完全免登录；仅点赞（+1）与对战（Battle）互动需登录账号；高画质模式对显卡有一定要求。",
+      "verified_interactions": "实测检索「torvalds」触发镜头定位到 Linus Torvalds 的发光摩天楼并展示 Lv 8 / 26,579 Contribs / 268k Stars 档案卡，随后关闭性能提示并实测画布拖拽平移与滚轮缩放。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 24,
+          "reason": "独树一帜的 3D 像素夜景天际线与赛博游戏 HUD，视觉吸引力极强"
+        },
+        "interaction_innovation": {
+          "score": 20,
+          "reason": "实时数据检索联动 3D 相机飞行聚焦 + 小地图视锥同步体验出彩"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "免登录即可自由漫游 9.4 万+ 建筑并实测任意 GitHub 账号聚焦"
+        },
+        "ai_product_innovation": {
+          "score": 14,
+          "reason": "病毒式传播的数据艺术 × 3D 空间产品设计案例，互动叙事极佳"
+        },
+        "github_popularity": {
+          "score": 6,
+          "reason": "GitHub ★5,998 / ⑂296（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 7,
+          "reason": "Next.js + Three.js 实例化渲染大规模 3D 城市建筑极具工程参考价值"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-17（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🧊 3D / WebGL",
+        "🌐 完整网站",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 59
+    },
+    {
+      "rank": 10,
+      "name": "ThreeUI",
+      "full_name": "MengTo/threeui",
+      "github_url": "https://github.com/MengTo/threeui",
+      "stars": 7363,
+      "forks": 690,
+      "last_updated": "2026-11-17T11:42:22Z",
+      "category": "创意编程与 3D",
+      "seed_origin": "Seed: React Bits",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: React Bits · Query: webgl react components & Step 1 topic:threejs+react",
+      "one_liner": "知名设计师 Meng To 开源的互动式 Three.js 3D 场景与创意 UI 组件目录，支持实时 Shader 调参、JSX 同步与 Skill 导出。",
+      "core_features": [
+        "覆盖 Three.js 3D 场景、Shader 背景、3D 资产、Hero 与交互 UI 元素的开源组件目录",
+        "内置实时 WebGL 调参滑块（色相、辉光等）并即时同步 React JSX 属性代码",
+        "提供 Copy Prompt、Skill.md 与 MCP 接入，方便直接交给 AI Coding Agent 复用"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "Three.js",
+        "WebGL / GLSL",
+        "Tailwind CSS",
+        "Vite"
+      ],
+      "live_demo_url": "https://threeui.com/three-js/temple-night",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/threeui.png",
+      "ui_highlights": "极简深黑设计工艺风搭配电影感程序化 3D 场景：实测的 Temple Night 呈现暮色京都山寺、猩红明月、鸟居灯笼、摇曳草地与飘落红枫，伴随半色调后处理与辉光。",
+      "interaction_highlights": "实测在 Energy Orb 拖动色相（0→133）与辉光（1.0→1.74）滑块将紫罗兰光球实时变为炽烈琥珀等离子球并同步更新 React 代码，又在 Temple Night 拖拽视口体验 3D 视差漫游。",
+      "ai_capabilities": "每个 3D 组件页均内置 Copy Prompt 与 Skill.md / MCP 规范，打通 3D 创意场景与 Vibe Coding 工作流。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "npm install @designcodeio/threeui  # 或克隆社区完整源码 npm install && npm run dev",
+      "license": "MIT",
+      "clone_difficulty": 3,
+      "design_value_score": 10,
+      "innovation_value_score": 9.5,
+      "popularity_score": 6,
+      "overall_score": 92,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "ThreeUI 免费开源社区组件、WebGL 实时调参与代码查看均免登录开放（ThreeUI Pro 进阶包需会员；另实测个别超大 HTML iframe 示例加载较慢，原生 React/WebGL 场景流畅）。",
+      "verified_interactions": "实测在 /backgrounds/energy-orb 拖动 Orb hue 与 Glow 滑块核验光球材质和 JSX 代码实时同步，再进入 /three-js/temple-night 在 21fps 实时 3D 场景中拖拽交互。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 25,
+          "reason": "极具东方美学与电影后处理质感的 Web 3D 创意组件库，审美出众"
+        },
+        "interaction_innovation": {
+          "score": 19,
+          "reason": "WebGL 实时参数滑块 + React 代码双向同步 + 视差漫游体验惊艳"
+        },
+        "demo_completeness": {
+          "score": 14,
+          "reason": "大量开源 3D 场景与 Shader 均免登录即点即玩"
+        },
+        "ai_product_innovation": {
+          "score": 13,
+          "reason": "率先为 Three.js 3D 组件配套 Copy Prompt、MCP 与 Skill.md"
+        },
+        "github_popularity": {
+          "score": 6,
+          "reason": "GitHub ★7,363 / ⑂690（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "MIT 协议，程序化 Three.js 场景与后处理代码极具直接复用价值"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-17（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🧊 3D / WebGL",
+        "🧩 可复用组件",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 58
+    },
+    {
+      "rank": 11,
+      "name": "Kokonut UI",
+      "full_name": "kokonut-labs/kokonutui",
+      "github_url": "https://github.com/kokonut-labs/kokonutui",
+      "stars": 2388,
+      "forks": 159,
+      "last_updated": "2026-11-16T16:04:52Z",
+      "category": "UI/UX 与交互设计",
+      "seed_origin": "Seed: Magic UI",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: Magic UI · Ecosystem peer Kokonut UI (AI + Tactile Tailwind v4)",
+      "one_liner": "Magic UI 同生态高定 AI 与触感交互组件库，提供 116+ 免费开源 AI 工具调用、上下文计量与斜杠命令动效组件。",
+      "core_features": [
+        "专为 AI 产品定制的动效组件：AI Tool Calls、AI Context Meter、AI Input `/` 命令面板、Model Selector",
+        "极富触感的 UI 交互控件：Hold Button、Detent Dial、Slide to Confirm、Liquid Gauge、Apple Activity Card",
+        "Tailwind CSS v4 + Motion 构建，116+ MIT 开源组件支持 bun/npm/pnpm/Agent 一键拉取"
+      ],
+      "tech_stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Framer Motion / Motion",
+        "Radix UI",
+        "shadcn/ui"
+      ],
+      "live_demo_url": "https://kokonutui.com/docs/ai/ai-prompt",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/kokonut_ui.png",
+      "ui_highlights": "极简高反差黑白网格编辑美学配翠绿等宽编号徽标（`AI-01`、`CD-04`），暗黑模式下 AI 输入框与触感仪表组件极具精工科技感。",
+      "interaction_highlights": "实测免登录在首页切换深色模式并展开 AI-07 工具调用轨迹与 AI-16 Token 占比浮层，随后进入 AI-01 实时舞台键入 `/` 唤出丝滑斜杠命令菜单并激活发送按钮！",
+      "ai_capabilities": "专门沉淀 AI Agent 交互全套高颜值前端模式（工具步骤折叠、Token 压缩提示、斜杠指令、推理力度切换）。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "npx shadcn@latest add @kokonutui/ai-prompt  # 或 git clone https://github.com/kokonut-labs/kokonutui.git && bun install && bun dev",
+      "license": "MIT",
+      "clone_difficulty": 1,
+      "design_value_score": 9.5,
+      "innovation_value_score": 9.5,
+      "popularity_score": 5,
+      "overall_score": 92,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "116+ 开源免费组件预览、暗色切换与交互舞台全部免登录直达（仅少量标有 PRO 的组件属于 Kokonut UI Pro）。",
+      "verified_interactions": "实测首页切换深色主题、展开 AI-07 工具调用与 AI-16 上下文分解浮层，随后进入 /docs/ai/ai-prompt 输入 `/` 触发 Commands 下拉列表并验证发送按钮点亮。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 24,
+          "reason": "黑白网格 + 翠绿等宽编号体系极具设计工程品味，暗黑质感上乘"
+        },
+        "interaction_innovation": {
+          "score": 19,
+          "reason": "同时覆盖 AI 斜杠指令/工具流与 Detent Dial/Liquid Gauge 触感控件"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "116+ 组件全部免登录可玩，实测斜杠命令与工具流展开丝滑"
+        },
+        "ai_product_innovation": {
+          "score": 14,
+          "reason": "精准直击 AI Agent 前端微交互痛点，堪称 Magic UI 生态 AI 方向最佳延伸"
+        },
+        "github_popularity": {
+          "score": 5,
+          "reason": "GitHub ★2,388 / ⑂159（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "MIT 协议，AI 产品设计师与前端直接复制复用的超高价值宝库"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-16（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🤖 AI 产品",
+        "🧩 可复用组件",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 58
+    },
+    {
+      "rank": 12,
+      "name": "drawDB",
+      "full_name": "drawdb-io/drawdb",
+      "github_url": "https://github.com/drawdb-io/drawdb",
+      "stars": 40346,
+      "forks": 3372,
+      "last_updated": "2026-11-19T20:28:33Z",
+      "category": "完整开源产品",
+      "seed_origin": "Organic Discovery",
+      "is_designated_seed": false,
+      "discovery_source": "Step 1 Benchmark: Visual Database ER Editor",
+      "one_liner": "4 万星免登录浏览器端开源数据库 ER 图可视化设计与 SQL 双向生成工具，支持多种数据库方言与模板秒开。",
+      "core_features": [
+        "无限点阵画布可视化绘制数据表、字段类型、主外键与正交鸦脚关系连线",
+        "一键导入/导出 PostgreSQL、MySQL、SQLite、MariaDB、MSSQL 等 DDL SQL 脚本",
+        "左侧表/视图/关系/枚举结构化检查器 + 一键自动布局、问题校验与明暗双主题"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Framer Motion / Motion",
+        "Vite"
+      ],
+      "live_demo_url": "https://www.drawdb.app/editor/examples/ecommerce-store",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/drawdb.png",
+      "ui_highlights": "干净利落的开发者可视化工具美学：深色画布中不同字段类型以琥珀/青/紫高对比高亮，关系连线清晰规整，选中表时关联外键即时高亮聚焦。",
+      "interaction_highlights": "实测免登录直接打开内置电商 12 表 PostgreSQL 模板进入实时编辑器，切换深色模式、放大画布至 48%，并展开 `customers` 表查看 8 个字段同时高亮画布全部关联外键！",
+      "ai_capabilities": "编辑器提供可选 AI 辅助建表入口（免费基础版零登录即可完成全部可视化建表与 SQL 导出）。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/drawdb-io/drawdb.git && cd drawdb && npm install && npm run dev",
+      "license": "AGPL-3.0",
+      "clone_difficulty": 2,
+      "design_value_score": 9,
+      "innovation_value_score": 9,
+      "popularity_score": 8,
+      "overall_score": 92,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "www.drawdb.app/editor 与全套内置模板、深色模式、字段编辑及 SQL 导出均完全免登录直用（注意裸域 drawdb.app 偶发连接关闭，应使用带 www 域名；云同步与 Pro AI 需账号）。",
+      "verified_interactions": "实测从示例页一键在编辑器打开 12 表 13 关系的电商数据库 ER 模板，切换至深色模式、放大视口 40%→48%，并在左侧展开 customers 表核验 8 字段与外键高亮联动。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 22,
+          "reason": "高密度开发工具界面清爽通透，暗色类型高亮与连线视觉极舒适"
+        },
+        "interaction_innovation": {
+          "score": 19,
+          "reason": "免登录直达完整 ER 编辑器，表展开与外键高亮联动、自动布局顺手"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "免登录直开完整生产级编辑器与丰富内置数据库模板，体验满分"
+        },
+        "ai_product_innovation": {
+          "score": 13,
+          "reason": "极简优雅地解决数据库建模与 SQL 生成痛点，成为开发者高频开源神器"
+        },
+        "github_popularity": {
+          "score": 8,
+          "reason": "GitHub ★40,346 / ⑂3,372（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "纯前端 React + Vite 极速本地启动，可视化画布工具复刻的绝佳样本"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-19（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🌐 完整网站",
+        "👀 在线体验",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 56
+    },
+    {
+      "rank": 13,
+      "name": "Paper Shaders",
+      "full_name": "paper-design/shaders",
+      "github_url": "https://github.com/paper-design/shaders",
+      "stars": 3989,
+      "forks": 179,
+      "last_updated": "2026-11-19T15:10:00Z",
+      "category": "创意编程与 3D",
+      "seed_origin": "Seed: React Bits",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: React Bits · WebGL Shader React Ecosystem",
+      "one_liner": "Paper 团队开源的 30 款零依赖实时 WebGL 画布 Shader 组件集，覆盖流体渐变、液态金属、噪点与棱镜滤镜。",
+      "core_features": [
+        "30 款高定 WebGL Shader：Mesh Gradient、Grain Gradient、Neuro Noise、Liquid Metal、Fluted Glass、Voronoi 等",
+        "每个 Shader 配备专业悬浮参数面板（色板、扭曲、旋涡、颗粒、速度、缩放）与实时 JSX 代码输出",
+        "零外部图形库依赖，通过 npm 一行安装即可嵌入 React / Web 项目"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "WebGL / GLSL",
+        "Canvas"
+      ],
+      "live_demo_url": "https://shaders.paper.design/mesh-gradient",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/paper_shaders.png",
+      "ui_highlights": "温暖米白编辑画廊与浓烈丝滑的薰衣草/深靛蓝流动 Mesh Gradient 形成高级反差，30 款 Shader 均具备专业平面与视觉设计工作室级质感。",
+      "interaction_highlights": "实测由首页 30 款 Shader 展厅点入 Mesh Gradient，切换 Purple 预设并微调 swirl（0.75）与 speed（2.00），WebGL 画布与下方 JSX 属性代码实时双向联动。",
+      "ai_capabilities": "无内置 AI，为 AI 产品背景氛围灯、生成态光晕与高端品牌网站提供零依赖的 GPU 着色器方案。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "npm install @paper-design/shaders-react  # 或克隆完整仓库 npm install && npm run dev",
+      "license": "Apache-2.0",
+      "clone_difficulty": 2,
+      "design_value_score": 10,
+      "innovation_value_score": 9,
+      "popularity_score": 5,
+      "overall_score": 91,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "无限制（全站 30 款 Shader 实时画布、预设切换、参数滑块与 React JSX 代码导出均免登录开放）。",
+      "verified_interactions": "实测从首页画廊进入 /mesh-gradient，点击 Purple 预设切换双色深紫渐变并调整 swirl=0.75 与 speed=2.00，核验 WebGL 画布与下方 JSX 代码实时同步。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 25,
+          "reason": "30 款设计师级 WebGL 着色器质感拉满，画廊排版极度高级"
+        },
+        "interaction_innovation": {
+          "score": 19,
+          "reason": "全参数 WebGL 实时调色/旋涡/颗粒控制 + JSX 源码同步输出"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "免登录直达 30 款可自由调参的实时 WebGL 着色器工坊"
+        },
+        "ai_product_innovation": {
+          "score": 12,
+          "reason": "零依赖封装复杂 GLSL 视觉效果，大幅降低创意图形进入产品门槛"
+        },
+        "github_popularity": {
+          "score": 5,
+          "reason": "GitHub ★3,989 / ⑂179（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "Apache-2.0 协议，零依赖即装即用且 GLSL 源码清晰可读"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-19（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🧊 3D / WebGL",
+        "🧩 可复用组件",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 59
+    },
+    {
+      "rank": 14,
+      "name": "Cap",
+      "full_name": "CapSoftware/Cap",
+      "github_url": "https://github.com/CapSoftware/Cap",
+      "stars": 25304,
+      "forks": 2389,
+      "last_updated": "2026-11-20T04:49:44Z",
+      "category": "完整开源产品",
+      "seed_origin": "Organic Discovery",
+      "is_designated_seed": false,
+      "discovery_source": "Step 1 Topic: self-hosted+ts (p1) · Visual-First Upgrade",
+      "one_liner": "2.5 万星高颜值开源 Loom 替代品，官网免登录内置 13 步高仿真 macOS 录屏与自动缩放剪辑交互演示。",
+      "core_features": [
+        "Instant 极速分享与 Studio 精修双模式录屏，自带圆形摄像头画中画、壁纸圆角边框与自动缩放时间轴",
+        "官网内嵌真实 MacBook Pro 边框 + 13 步可交互 macOS 录屏与 Cap Editor 体验流程",
+        "MIT 开源（Next.js + Rust/Tauri 生态），支持自建 S3 存储与完全私有化部署"
+      ],
+      "tech_stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Rust",
+        "Tauri",
+        "Docker"
+      ],
+      "live_demo_url": "https://cap.so/",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/cap.png",
+      "ui_highlights": "晴空云海圆角卡片、优雅衬线斜体与无衬线混排大标题，配合高度精致的原生 macOS Studio 编辑器界面与波形/缩放双轨时间轴，堪称独立 SaaS 视觉美学标杆。",
+      "interaction_highlights": "实测免登录切换 Hero 的 Studio Mode 触发紫色删除线动效，启动 13 步交互演示并跳至 The Editor 步骤，点击切换 `Wallpaper nyc` 实时更换视频预览画布背景！",
+      "ai_capabilities": "支持录屏自动字幕、摘要生成与分享页智能章节（开源自托管版本可自由扩展）。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/CapSoftware/Cap.git && cd Cap && pnpm install && pnpm dev",
+      "license": "MIT",
+      "clone_difficulty": 4,
+      "design_value_score": 10,
+      "innovation_value_score": 9,
+      "popularity_score": 8,
+      "overall_score": 91,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "cap.so 官网全部 13 步交互式 macOS 录屏与编辑器演示（含壁纸切换）均完全免登录体验；录制本机屏幕需下载开源桌面端。",
+      "verified_interactions": "实测点击 Studio Mode 触发紫色高亮与标题动效，启动交互演示跳转至第 12 步 The Editor 核验波形+缩放双轨编辑器，并点选 Wallpaper nyc 实时更换预览背景。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 24,
+          "reason": "晴空卡片 + 混排衬线标题 + 原生 macOS 编辑器界面，SaaS 审美顶流"
+        },
+        "interaction_innovation": {
+          "score": 18,
+          "reason": "官网首创 13 步沉浸式交互产品体验沙盒，无需下载即刻感受核心剪辑魔力"
+        },
+        "demo_completeness": {
+          "score": 14,
+          "reason": "免登录直达高度还原的 13 步实时交互编辑器体验流程"
+        },
+        "ai_product_innovation": {
+          "score": 13,
+          "reason": "MIT 开源 Loom 替代标杆，兼顾桌面原生性能与现代 SaaS 分享体验"
+        },
+        "github_popularity": {
+          "score": 8,
+          "reason": "GitHub ★25,304 / ⑂2,389（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 7,
+          "reason": "MIT 协议，其交互式产品引导演示与视频画布圆角壁纸设计极值得借鉴"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-20（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🌐 完整网站",
+        "👀 在线体验",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 56
+    },
+    {
+      "rank": 15,
+      "name": "Puck",
+      "full_name": "puckeditor/puck",
+      "github_url": "https://github.com/puckeditor/puck",
+      "stars": 13739,
+      "forks": 1056,
+      "last_updated": "2026-11-19T18:45:31Z",
+      "category": "Vibe Coding / AI Coding",
+      "seed_origin": "Seed: Bolt.new",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: Bolt.new · Query: visual website builder react open source",
+      "one_liner": "开源可嵌入的 React 可视化页面拖拽编辑器，免登录即可在浏览器实测组件编排、属性即时编辑与 AI 辅助模块。",
+      "core_features": [
+        "三栏可视化编辑器：左侧分类 React 组件库（含 Blocks / Outline / AI / Audit）、中间 iframe 实时画布、右侧属性检查器",
+        "画布支持组件点选蓝框高亮、复制/删除/拖拽排序、撤销重做与视口缩放",
+        "完全接入开发者自己的 React 组件与设计系统，可嵌入任何 Next.js/Remix 应用"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "Drag-and-Drop"
+      ],
+      "live_demo_url": "https://demo.puckeditor.com/edit",
+      "video_demo_url": "https://github.com/user-attachments/assets/25e1ae25-ca5e-450f-afa0-01816830b731",
+      "screenshot_path": "dashboard/screenshots/puck.png",
+      "ui_highlights": "极为干净克制的专业页面构建器 UI：清晰的区块蓝框选中态、悬浮操作条与右侧 Content/Data/Appearance 分栏表单，丝毫不显拥挤。",
+      "interaction_highlights": "实测免登录直达实时编辑器：点击画布 Hero 区块唤起右侧富文本与按钮属性面板，实时修改 Title 文本后画布主标题毫秒级同步更新并激活 Undo 按钮！",
+      "ai_capabilities": "编辑器左侧边栏原生集成 AI 生成与 Audit 面板入口，可将可视化页面拼装与 AI 内容/布局生成结合。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "npx create-puck-app my-app  # 或 git clone https://github.com/puckeditor/puck.git && yarn && yarn dev",
+      "license": "MIT",
+      "clone_difficulty": 3,
+      "design_value_score": 9,
+      "innovation_value_score": 9,
+      "popularity_score": 7,
+      "overall_score": 91,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "无限制（demo.puckeditor.com/edit 完全免登录即可实时拖拽组件、编辑属性、撤销重做与预览发布）。",
+      "verified_interactions": "实测点选画布中央 Hero 区块验证蓝色选框与右侧 Page > Hero 属性表单联动，将 Title 改写为「This page was edited live with Puck」并核验画布实时刷新与撤销键启用。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 22,
+          "reason": "现代 React 可视化编辑器的教科书级三栏布局与清晰视觉反馈"
+        },
+        "interaction_innovation": {
+          "score": 19,
+          "reason": "所见即所得实时属性双向绑定、悬浮块工具条与组件级嵌入能力极强"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "免登录直达完整可操作在线编辑器，零门槛实测全部核心交互"
+        },
+        "ai_product_innovation": {
+          "score": 13,
+          "reason": "为 AI 建站工具补齐「生成后精细可视化微调」这一关键拼图"
+        },
+        "github_popularity": {
+          "score": 7,
+          "reason": "GitHub ★13,739 / ⑂1,056（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "MIT 协议，可直接作为 npm 组件嵌入自建 AI 建站/CMS 产品"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-19（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "💻 Vibe Coding",
+        "🌐 完整网站",
+        "🧩 可复用组件",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 56
+    },
+    {
+      "rank": 16,
+      "name": "M3E Canvas",
+      "full_name": "lnkiai/m3e-canvas",
+      "github_url": "https://github.com/lnkiai/m3e-canvas",
+      "stars": 10657,
+      "forks": 1197,
+      "last_updated": "2026-11-17T01:15:33Z",
+      "category": "Vibe Coding / AI Coding",
+      "seed_origin": "Seed: Bolt.new",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: Bolt.new · Topic: vibe-coding (p1)",
+      "one_liner": "在浏览器中可视化草绘 Material 3 Expressive 界面并一键编译为结构化 Vibe Coding 提示词的创新设计画布。",
+      "core_features": [
+        "完整 Material 3 Expressive 组件/配色/形状/字体/动效三栏在线原型画布",
+        "一键将画布布局、设计 Token 与组件层级实时转译为 Android / Web 规范化 Vibe Coding 提示词",
+        "支持手机（412×892dp）与桌面（1280×800）设备形态实时响应式切换，纯前端零后端部署"
+      ],
+      "tech_stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Material 3",
+        "Framer Motion / Motion"
+      ],
+      "live_demo_url": "https://lnkiai.github.io/m3e-canvas/",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/m3e_canvas.png",
+      "ui_highlights": "标志性 Material 3 Expressive 紫韵柔白调（`#FEF7FF` / `#6750A4`）、高圆角胶囊容器与清爽图标侧边栏，完美还原最新 Google M3E 设计语言。",
+      "interaction_highlights": "实测免登录打开右侧「提示词」导出栏核验实时生成的结构化设计规范，再点击画布「桌面」切换器，原型即刻由底部导航栏手机视图重构为左侧导航栏桌面视图，且提示词自动由 Android 切为 Web！",
+      "ai_capabilities": "首创「可视化线框 → 结构化设计 Token 提示词」桥梁，并内置「让 AI 来画 BETA」辅助画布生成，显著提升 Vibe Coding 视觉保真度。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/lnkiai/m3e-canvas.git && cd m3e-canvas && npm install && npm run dev",
+      "license": "MIT",
+      "clone_difficulty": 2,
+      "design_value_score": 9,
+      "innovation_value_score": 9.5,
+      "popularity_score": 6,
+      "overall_score": 91,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "无限制（纯静态 GitHub Pages 托管，完整画布、组件编排、设备切换与提示词导出完全免登录直用；首次加载 Google 图标字体可能略有延迟）。",
+      "verified_interactions": "实测点击右侧「提示词」标签核验完整 M3E 规范提示词输出，再点击画布「桌面」单选按钮并适应窗口，验证线框自动转为 1280×800 桌面左侧栏结构且目标平台联动切换为 Web。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 22,
+          "reason": "精准还原 Material 3 Expressive 柔紫圆角美学与清晰三栏工作台"
+        },
+        "interaction_innovation": {
+          "score": 19,
+          "reason": "画布操作实时编译为双平台结构化 Prompt，并联动响应式设备变形"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "免登录纯前端在线工作台即开即用，核心画布与 Prompt 导出全通"
+        },
+        "ai_product_innovation": {
+          "score": 14,
+          "reason": "解决纯文字 Vibe Coding 布局不可控痛点的巧妙工具范式"
+        },
+        "github_popularity": {
+          "score": 6,
+          "reason": "GitHub ★10,657 / ⑂1,197（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "MIT 协议 + 静态 Next.js 导出架构，极易复刻扩展为其他设计体系版本"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-17（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "💻 Vibe Coding",
+        "🌐 完整网站",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 56
+    },
+    {
+      "rank": 17,
+      "name": "Twenty",
+      "full_name": "twentyhq/twenty",
+      "github_url": "https://github.com/twentyhq/twenty",
+      "stars": 61231,
+      "forks": 10151,
+      "last_updated": "2026-11-20T03:12:40Z",
+      "category": "完整开源产品",
+      "seed_origin": "Organic Discovery",
+      "is_designated_seed": false,
+      "discovery_source": "Step 1 Benchmark: Open-Source Modern CRM",
+      "one_liner": "6.1 万星现代开源 AI 原生 CRM（Salesforce 开源替代），以 Notion + Linear 级极简美学重构表格、看板与 Ask AI 面板。",
+      "core_features": [
+        "丝滑的表格/看板/仪表盘多视图客户与商机管道管理，支持筛选、排序、汇总计算与实时协作光标",
+        "内置 Cmd+K 快捷命令面板、G 键双键跳转与高度可扩展的自定义对象模型",
+        "集成右侧 Ask AI 副驾面板，一句话自动构建销售看板、商机管道与 Top 客户跟进任务"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "NestJS",
+        "GraphQL",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "live_demo_url": "https://twenty.com/product",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/twenty.png",
+      "ui_highlights": "优雅的编辑杂志衬线大标题配极简现代无衬线 CRM 表格：精致的倒角按钮、半色调艺术图形、高可读性徽标芯片与干练的右侧 Ask AI 对话栏。",
+      "interaction_highlights": "实测进入 /product 页点击 4 组交互 CRM + Ask AI 选项卡，切换至销售看板时 Ask AI 动态演绎思考过程并渲染 $12.9M 管道 KPI 与图表，切至任务时即时生成 10 条客户待办列表！",
+      "ai_capabilities": "Ask AI 副驾可直接理解 CRM 数据模型，一句话生成可视化销售仪表盘、按阶段分组的商机看板、任务清单与邮件工作流。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/twentyhq/twenty.git && cd twenty && docker compose up -d  # 或 npx twenty",
+      "license": "MIT",
+      "clone_difficulty": 4,
+      "design_value_score": 9.5,
+      "innovation_value_score": 9,
+      "popularity_score": 9,
+      "overall_score": 91,
+      "verification_status": "Live Demo Verified (Auth/API Gate)",
+      "verification_date": "2026-11-20",
+      "access_limitations": "twenty.com/product 免登录即可交互体验 4 套 CRM + Ask AI 实时视图切换演示；进入个人云端工作区（app.twenty.com）需登录注册或 Docker 自托管。",
+      "verified_interactions": "实测由首页点击 Product 进入 /product，依次点击「Build a dashboard of pipeline by stage」观察 Ask AI 动态渲染销售 KPI 图表，再切至「Generate tasks for my top 10 accounts」核验 10 条任务表。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 25,
+          "reason": "开源 B 端 SaaS 的视觉天花板之一，把枯燥的 CRM 做出了 Notion/Linear 的轻盈质感"
+        },
+        "interaction_innovation": {
+          "score": 19,
+          "reason": "Ask AI 侧栏联动表格/看板/仪表盘切换演示极为流畅，Cmd+K 效率设计上乘"
+        },
+        "demo_completeness": {
+          "score": 10,
+          "reason": "官网 /product 内置高仿真 4 态交互演示，完整持久化实例需登录或自托管"
+        },
+        "ai_product_innovation": {
+          "score": 14,
+          "reason": "用 MIT 协议与 AI 原生交互彻底刷新传统笨重的企业 CRM 体验"
+        },
+        "github_popularity": {
+          "score": 9,
+          "reason": "GitHub ★61,231 / ⑂10,151（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 7,
+          "reason": "MIT 协议 + React/TS 现代架构，构建数据表格型 SaaS 与 AI 副驾必学范本"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-20（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🤖 AI 产品",
+        "🌐 完整网站",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 54
+    },
+    {
+      "rank": 18,
+      "name": "HyperFrames",
+      "full_name": "heygen-com/hyperframes",
+      "github_url": "https://github.com/heygen-com/hyperframes",
+      "stars": 87115,
+      "forks": 8104,
+      "last_updated": "2026-11-20T05:03:31Z",
+      "category": "AI 产品与应用",
+      "seed_origin": "Organic Discovery",
+      "is_designated_seed": false,
+      "discovery_source": "Step 1 Query: gsap website / topic:gsap (p1)",
+      "one_liner": "真正可编辑的开源 AI 视频创作工具：用 HTML + GSAP 描述任意视频，由 AI Agent 一键生成并可精确微调。",
+      "core_features": [
+        "将视频工程化为可编辑 HTML + CSS + GSAP 帧动画代码，告别黑盒抽卡",
+        "无缝接入 Claude Code / Codex / Cursor 等 Coding Agent（npx skills）",
+        "提供 HyperFrames Studio 桌面端时间轴预览与海量商业级视频案例库"
+      ],
+      "tech_stack": [
+        "TypeScript",
+        "GSAP",
+        "HTML5 Video",
+        "Node.js"
+      ],
+      "live_demo_url": "https://hyperframes.heygen.com/",
+      "video_demo_url": "https://github.com/user-attachments/assets/f6ff9fae-f33d-4f68-bd54-f3ed4ba6473b",
+      "screenshot_path": "dashboard/screenshots/hyperframes.png",
+      "ui_highlights": "温暖中性底色配棱镜虹彩 3D 三角视频矩阵，悬浮胶囊导航栏与双排无缝滚动视频案例墙视觉冲击力极强，兼具设计质感与开发亲和力。",
+      "interaction_highlights": "支持一键暂停/播放案例墙动效、点击任意案例弹出高清 Studio 时间轴视频灯箱，并在 Get started 区块切换 Studio App 与 Your own agent 接入方案。",
+      "ai_capabilities": "以 Agent Skill 形式赋予大模型编排商业发布片、VFX、解说视频与分镜动效的能力，实现自然语言驱动的代码级视频编辑。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "npx hyperframes init my-video && cd my-video && npx hyperframes preview  # 或 npx skills add heygen-com/hyperframes",
+      "license": "Apache-2.0",
+      "clone_difficulty": 3,
+      "design_value_score": 9.5,
+      "innovation_value_score": 10,
+      "popularity_score": 9,
+      "overall_score": 91,
+      "verification_status": "Live Demo Verified (Auth/API Gate)",
+      "verification_date": "2026-11-20",
+      "access_limitations": "官网首页、/examples 案例库与高清视频预览均免登录可体验（/examples 多视频并行渲染较吃性能）；实际视频编辑需运行本地 CLI 或下载桌面端 Studio。",
+      "verified_interactions": "实测点击 Pause animation 暂停案例墙滚动、点开「A launch video in 6 hours」弹窗观看时间轴演示后关闭，并在 Ways to start 切换至 Your own agent 选项卡。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 24,
+          "reason": "虹彩棱镜动效视觉与极简高质感卡片排版，设计工程美学拉满"
+        },
+        "interaction_innovation": {
+          "score": 19,
+          "reason": "用 HTML+GSAP 将 AI 视频变为可逐帧编辑的代码产物，理念颠覆"
+        },
+        "demo_completeness": {
+          "score": 10,
+          "reason": "官网可交互播放大量真实生成视频与时间轴演示，本地 CLI 极易跑通"
+        },
+        "ai_product_innovation": {
+          "score": 15,
+          "reason": "把 Coding Agent 与动态图形视频制作打通，Apache-2.0 生态爆发"
+        },
+        "github_popularity": {
+          "score": 9,
+          "reason": "GitHub ★87,115 / ⑂8,104（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 7,
+          "reason": "Apache-2.0 协议且 CLI/Skill 架构轻巧，极适合作为 AI 动效引擎参考"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-20（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🤖 AI 产品",
+        "🌐 完整网站",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 53
+    },
+    {
+      "rank": 19,
+      "name": "NumberFlow",
+      "full_name": "barvian/number-flow",
+      "github_url": "https://github.com/barvian/number-flow",
+      "stars": 7827,
+      "forks": 165,
+      "last_updated": "2026-09-20T13:51:56Z",
+      "category": "UI/UX 与交互设计",
+      "seed_origin": "Seed: React Bits",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: React Bits · Query: react animation components (p1)",
+      "one_liner": "极度丝滑的开源数字滚动过渡组件，支持 React、Vue、Svelte 与原生 JS，赋予金融/数据界面苹果级微动效。",
+      "core_features": [
+        "基于 Intl.NumberFormat 的货币、百分比、千分位与正负号物理滚轮平滑过渡",
+        "零闪烁布局宽度平滑插值，完美适配价格切换、倒计时与涨跌徽章",
+        "跨框架支持（React / Vue / Svelte / Vanilla TS），支持与 Motion 深度配合"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "Vue",
+        "Svelte",
+        "Web Components"
+      ],
+      "live_demo_url": "https://number-flow.barvian.me/",
+      "video_demo_url": "https://github.com/user-attachments/assets/fb49ac50-039e-41e6-a19b-64e74ebb5930",
+      "screenshot_path": "dashboard/screenshots/number_flow.png",
+      "ui_highlights": "极简黑白单色编辑风，首屏超大号居中数字滚轮极具仪式感，底部悬浮胶囊导航栏与代码/预览卡片克制优雅。",
+      "interaction_highlights": "实测点击 Shuffle 触发数字平滑滚轮过渡（含括号会计格式 `($3,243.60)`），并在 /examples 点击趋势徽章观察正负涨跌色与数值同步丝滑变形（`5.64% → ↓ -39.12%`）。",
+      "ai_capabilities": "无内置 AI，常用于 AI Token 实时计数、模型计费估算与 SaaS 实时 KPI 看板微动效提升。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "npm install @number-flow/react  # 或克隆仓库 pnpm install && pnpm dev",
+      "license": "MIT",
+      "clone_difficulty": 1,
+      "design_value_score": 9.5,
+      "innovation_value_score": 9,
+      "popularity_score": 6,
+      "overall_score": 90,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "无限制（全站所有交互示例、倒计时与涨跌徽章均免登录可体验）。",
+      "verified_interactions": "实测首页点击 Shuffle 多次观察会计格式货币数字平滑滚动，进入 /examples 点击 Motion for React 预览触发趋势胶囊从 5.64% 动态切换为红色 ↓ -39.12%。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 24,
+          "reason": "少即是多的高级微动效审美典范，细节精度极高"
+        },
+        "interaction_innovation": {
+          "score": 20,
+          "reason": "把数字变动这一微小瞬间打磨成丝滑物理滚轮与容器自适应动画"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "免登录即可玩转首页滚轮及 /examples 全套真实动效场景"
+        },
+        "ai_product_innovation": {
+          "score": 11,
+          "reason": "小而美的高复用体验升级组件，几乎适配所有数据与 AI 看板"
+        },
+        "github_popularity": {
+          "score": 6,
+          "reason": "GitHub ★7,827 / ⑂165（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "MIT 协议，安装即用，底层数字切分与过渡算法极值得拆解"
+        },
+        "recent_activity": {
+          "score": 6,
+          "reason": "最近推送 2026-09-20（近两个月持续维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🧩 可复用组件",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 59
+    },
+    {
+      "rank": 20,
+      "name": "Onlook",
+      "full_name": "onlook-dev/onlook",
+      "github_url": "https://github.com/onlook-dev/onlook",
+      "stars": 27443,
+      "forks": 2162,
+      "last_updated": "2026-11-20T02:22:43Z",
+      "category": "Vibe Coding / AI Coding",
+      "seed_origin": "Seed: Bolt.new",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: Bolt.new · Direct Vibe Coding & Visual Editor Ecosystem",
+      "one_liner": "被称为「设计师版 Cursor」的开源 AI 可视化代码编辑器，直接在真实 React/Tailwind 画布上点选编辑并同步改写源码。",
+      "core_features": [
+        "Figma 式无限多画板预览（桌面 + 移动端同屏）与真实 Next.js/React/Tailwind 源码双向同步",
+        "三栏工作区：左侧页面/画板图层树、中间 Design/Interact 双模画布、右侧 AI 代码修改流",
+        "兼容 Vite、Next.js、Storybook 与 shadcn/ui，本地优先且 Apache-2.0 开源"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "Tailwind CSS",
+        "Electron"
+      ],
+      "live_demo_url": "https://www.onlook.com/",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/onlook.png",
+      "ui_highlights": "极具质感的黑曜石暗色工艺美学搭配深红氛围微光，嵌入式三栏可视化编辑器精准融合了 Figma 的画板操控感与 Cursor 的代码 Diff 专业感。",
+      "interaction_highlights": "实测官网首页嵌入的 1512×982 多画板编辑器画布真实支持鼠标拖拽平移（画板坐标实时跟随偏移），下方 FAQ 折叠面板响应利落。",
+      "ai_capabilities": "右侧内嵌视觉上下文感知 AI Agent，结合用户在画布选中的真实 DOM/组件节点执行定向 Read/Edit/Create 源码操作。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/onlook-dev/onlook.git && cd onlook && bun install && bun dev",
+      "license": "Apache-2.0",
+      "clone_difficulty": 4,
+      "design_value_score": 9.5,
+      "innovation_value_score": 10,
+      "popularity_score": 8,
+      "overall_score": 90,
+      "verification_status": "Live Demo Verified (Auth/API Gate)",
+      "verification_date": "2026-11-20",
+      "access_limitations": "官网内嵌的可视化画布免登录支持拖拽平移浏览，但内置 AI 提示框在展示页为禁用状态；完整双向可视化改代码需下载本地端或自托管仓库。",
+      "verified_interactions": "实测拒绝 Cookie 提示后，在首页内嵌编辑器 Canvas 区域执行拖拽平移验证 1512×982 画板坐标实时位移并复位，另展开 FAQ 核验自托管免费说明。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 24,
+          "reason": "黑曜石微光与 Figma × Cursor 融合三栏工作台审美顶级"
+        },
+        "interaction_innovation": {
+          "score": 19,
+          "reason": "直接操控运行中的 React/Tailwind DOM 画布并双向回写代码，交互突破大"
+        },
+        "demo_completeness": {
+          "score": 10,
+          "reason": "官网提供可真实拖拽平移的多画板交互预览，完整编辑需本地安装"
+        },
+        "ai_product_innovation": {
+          "score": 15,
+          "reason": "精准弥合设计师与 AI Coding 的鸿沟，AI × Design 最具代表性产品"
+        },
+        "github_popularity": {
+          "score": 8,
+          "reason": "GitHub ★27,443 / ⑂2,162（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 7,
+          "reason": "Apache-2.0 协议，源码映射与可视化样式检查器架构极具研究价值"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-20（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🤖 AI 产品",
+        "💻 Vibe Coding",
+        "🌐 完整网站",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 53
+    },
+    {
+      "rank": 21,
+      "name": "WebGL Fluid Simulation",
+      "full_name": "PavelDoGreat/WebGL-Fluid-Simulation",
+      "github_url": "https://github.com/PavelDoGreat/WebGL-Fluid-Simulation",
+      "stars": 16868,
+      "forks": 1927,
+      "last_updated": "2024-11-12T13:29:23Z",
+      "category": "创意编程与 3D",
+      "seed_origin": "Seed: React Bits",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: React Bits · Creative WebGL Shader Reference & Step 1 webgl fluid simulation",
+      "one_liner": "GitHub 1.68 万星现象级 GPU 实时 WebGL 流体动力学模拟，支持高光辉光、涡旋控制与跨端丝滑交互。",
+      "core_features": [
+        "基于 Navier-Stokes 偏微分方程的纯 GPU 片元着色器实时流体渲染",
+        "内置 dat.GUI 面板实时调节密度扩散、速度粘滞、涡度、Bloom 辉光与 Sunrays 光束",
+        "零框架依赖纯原生 JS + GLSL，桌面与移动端均能 60fps 流畅交互"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "WebGL / GLSL",
+        "HTML5 Canvas",
+        "dat.GUI"
+      ],
+      "live_demo_url": "https://paveldogreat.github.io/WebGL-Fluid-Simulation/",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/webgl_fluid.png",
+      "ui_highlights": "全屏纯黑画布中绽放如霓虹星云般的高饱和彩光流体（青、品红、金黄、珊瑚橙），配合三维法线光照与辉光泛光，视觉冲击力堪称 WebGL 教科书。",
+      "interaction_highlights": "实测点击 Random splats 并用鼠标在画布划出弧线，静谧黑屏瞬间爆发绚丽发光流体涡旋，参数调节零延迟生效。",
+      "ai_capabilities": "无内置 AI，是创意网页背景、AI 语音波形光晕与高端互动视觉设计的标志性开源 Shader 灵感库。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/PavelDoGreat/WebGL-Fluid-Simulation.git && cd WebGL-Fluid-Simulation && python3 -m http.server 8000",
+      "license": "MIT",
+      "clone_difficulty": 3,
+      "design_value_score": 10,
+      "innovation_value_score": 9.5,
+      "popularity_score": 7,
+      "overall_score": 89,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "无限制（纯静态 GitHub Pages 全屏实时 WebGL 画布，免登录即刻滑动交互与调参）。",
+      "verified_interactions": "实测在 1280×800 全屏 WebGL 画布点击两次 Random splats 并执行多点弧线拖拽搅动，实时生成绚丽多彩发光涡旋并成功抓拍成品截图。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 25,
+          "reason": "极具艺术表现力的发光流体动力学美学，全网 WebGL 视觉标杆"
+        },
+        "interaction_innovation": {
+          "score": 20,
+          "reason": "指针轨迹实时注入流体速度场与涡旋，触感反馈令人上瘾"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "免登录全屏实时 60fps 可玩 WebGL 成品"
+        },
+        "ai_product_innovation": {
+          "score": 12,
+          "reason": "无框架极简 GPU 流体模拟，长期被大量顶尖 AI 与设计网站借鉴"
+        },
+        "github_popularity": {
+          "score": 7,
+          "reason": "GitHub ★16,868 / ⑂1,927（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 7,
+          "reason": "MIT 协议，单文件零依赖，学习 GLSL 帧缓冲乒乓计算的经典教材"
+        },
+        "recent_activity": {
+          "score": 3,
+          "reason": "最近推送 2024-11-12（公开仓提交停滞或进入稳定期，已如实扣减活跃分）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🧊 3D / WebGL",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 60
+    },
+    {
+      "rank": 22,
+      "name": "tweakcn",
+      "full_name": "jnsahaj/tweakcn",
+      "github_url": "https://github.com/jnsahaj/tweakcn",
+      "stars": 10557,
+      "forks": 668,
+      "last_updated": "2026-09-03T17:06:07Z",
+      "category": "UI/UX 与交互设计",
+      "seed_origin": "Seed: Magic UI",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: Magic UI · Topic: shadcn theme studio (p1)",
+      "one_liner": "可视化无代码 shadcn/ui 主题与 OKLCH 设计 Token 工作室，支持实时预览并一键导出 CSS / Figma / v0。",
+      "core_features": [
+        "43 套精心调校的内置配色预设，覆盖 Primary/Chart/Sidebar 全量 OKLCH Token 细调",
+        "左侧 Token 面板 + 右侧多场景实时预览（Cards、Dashboard、Application、Marketing）",
+        "支持 Undo/Redo、一键明暗双主题联动、导出代码与直达 Figma / v0"
+      ],
+      "tech_stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "Framer Motion / Motion",
+        "Vercel AI SDK"
+      ],
+      "live_demo_url": "https://tweakcn.com/editor/theme",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/tweakcn.png",
+      "ui_highlights": "双栏专业设计工具布局：左侧折叠式 Token 调色板与实时预览卡片区边界利落，色彩对比度与明暗映射计算精准。",
+      "interaction_highlights": "实测免登录直接进入 /editor/theme，切换预设至 Amethyst Haze 并开启 Dark Mode，所有卡片、图表线条、按钮与 OKLCH 色值毫秒级联动更新。",
+      "ai_capabilities": "编辑器内置 Generate 标签支持通过 AI 辅助生成自定义主题配色方案（需可选登录云端使用）。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/jnsahaj/tweakcn.git && cd tweakcn && npm install && npm run dev",
+      "license": "Apache-2.0",
+      "clone_difficulty": 2,
+      "design_value_score": 9.5,
+      "innovation_value_score": 9,
+      "popularity_score": 6,
+      "overall_score": 89,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "实时主题编辑器、43 套预设切换、明暗双模调试与 CSS 导出均完全免登录可用；仅云端保存主题需可选登录。",
+      "verified_interactions": "实测由首页点击 Start Customizing 进入 /editor/theme，将预设从 Default 切至 Amethyst Haze 观察色值更新为 #8a79ab，再开启深色开关验证全屏卡片与图表实时重绘。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 24,
+          "reason": "极度精致的 Web 端设计 Token 工作室界面，信息密度与美学平衡极佳"
+        },
+        "interaction_innovation": {
+          "score": 19,
+          "reason": "所见即所得 OKLCH 配色/排版/圆角联动 + 多业务模板实时切换"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "完整主题工作室免登录直达，实测所有核心编辑交互顺畅"
+        },
+        "ai_product_innovation": {
+          "score": 12,
+          "reason": "解决 shadcn/ui 同质化痛点的设计工程利器，并衔接 AI 主题生成"
+        },
+        "github_popularity": {
+          "score": 6,
+          "reason": "GitHub ★10,557 / ⑂668（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "Apache-2.0 协议、Next.js 架构清晰，极适合学习实时主题引擎实现"
+        },
+        "recent_activity": {
+          "score": 5,
+          "reason": "最近推送 2026-09-03（近半年保持更新）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🧩 可复用组件",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 58
+    },
+    {
+      "rank": 23,
+      "name": "COBE",
+      "full_name": "shuding/cobe",
+      "github_url": "https://github.com/shuding/cobe",
+      "stars": 6080,
+      "forks": 359,
+      "last_updated": "2026-09-22T07:38:35Z",
+      "category": "创意编程与 3D",
+      "seed_origin": "Organic Discovery",
+      "is_designated_seed": false,
+      "discovery_source": "Step 1 Benchmark: WebGL Creative Coding Globe",
+      "one_liner": "仅 5KB 的极致轻量开源 WebGL 3D 点阵地球库，支持柔和漫反射、大气边缘光、飞线弧与 CSS 锚定城市标签。",
+      "core_features": [
+        "基于斐波那契球面采样与轻量 GLSL Shader 实现的 5KB 超轻 3D 交互地球",
+        "支持 13 种官方交互预设（飞线弧、动态脉冲标记、极简暗黑球体、鼠标拖拽惯性旋转）",
+        "官网内置全参数 Playground（phi/theta/dark/diffuse/mapSamples/arcHeight 实时调节）"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "TypeScript",
+        "WebGL / GLSL",
+        "Next.js",
+        "React"
+      ],
+      "live_demo_url": "https://cobe.vercel.app/",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/cobe.png",
+      "ui_highlights": "极简硅谷科技产品最爱的点阵 3D 地球美学：暗黑模式下纯黑球体配纯白点阵大陆、品红地标点与柔和大气辉光，轻量却极具高端质感。",
+      "interaction_highlights": "实测切换 Interactive 预设并拖拽旋转 3D 地球观察洲际标签实时跟随，随后在下方 Playground 将主题切换至 Dark Mode，球体与参数滑块毫秒级重绘为深色模式。",
+      "ai_capabilities": "无内置 AI，是大量全球化 SaaS、AI 基础设施与边缘网络官网 Hero 区最常用的开源 3D 地球视觉组件。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "npm install cobe  # 或克隆仓库 git clone https://github.com/shuding/cobe.git && pnpm install && pnpm dev",
+      "license": "MIT",
+      "clone_difficulty": 1,
+      "design_value_score": 9.5,
+      "innovation_value_score": 9,
+      "popularity_score": 6,
+      "overall_score": 89,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "无限制（全站 13 个交互预设与完整 WebGL Playground 均免登录流畅运行）。",
+      "verified_interactions": "实测在 Hero 切换至 Interactive 预设并拖拽旋转 3D 地球，随后在 Playground 将 Theme 切换至 Dark Mode，验证 dark 滑块自动升至 1.00 且球体重绘为高对比暗黑点阵地球。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 24,
+          "reason": "5KB 体积呈现出顶级硅谷科技品牌 3D 地球视觉，克制惊艳"
+        },
+        "interaction_innovation": {
+          "score": 19,
+          "reason": "指针惯性拖拽 + 3D 球面坐标锚定 CSS DOM 标签与飞线弧非常巧妙"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "免登录直达 13 组交互预设与完整实时调参 Playground"
+        },
+        "ai_product_innovation": {
+          "score": 11,
+          "reason": "极致轻量化图形工程典范，几乎零性能负担即可点亮任意网站首屏"
+        },
+        "github_popularity": {
+          "score": 6,
+          "reason": "GitHub ★6,080 / ⑂359（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "MIT 协议，代码极其精炼，10 分钟即可集成到自己的产品中"
+        },
+        "recent_activity": {
+          "score": 6,
+          "reason": "最近推送 2026-09-22（近两个月持续维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🧊 3D / WebGL",
+        "🧩 可复用组件",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 58
+    },
+    {
+      "rank": 24,
+      "name": "Magic UI",
+      "full_name": "magicuidesign/magicui",
+      "github_url": "https://github.com/magicuidesign/magicui",
+      "stars": 23380,
+      "forks": 1271,
+      "last_updated": "2026-11-17T12:47:26Z",
+      "category": "UI/UX 与交互设计",
+      "seed_origin": "Seed: Magic UI",
+      "is_designated_seed": true,
+      "discovery_source": "Designated Seed #2: magicuidesign/magicui (Direct Audit)",
+      "one_liner": "面向设计工程师的开源动效组件库，提供 Animated Beam、Bento Grid、Shimmer 与 Border Beam 等爆款微交互。",
+      "core_features": [
+        "50+ 开箱即用的落地页与产品动效组件（Animated Beam、Marquee、Bento Grid、Orbiting Circles 等）",
+        "基于 Tailwind CSS + Motion 构建，完全兼容 shadcn/ui 复制粘贴与 CLI 安装",
+        "原生支持明暗双主题与独立预览重播控制"
+      ],
+      "tech_stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Framer Motion / Motion",
+        "shadcn/ui"
+      ],
+      "live_demo_url": "https://magicui.design/docs/components/animated-beam",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/magicui.png",
+      "ui_highlights": "极具辨识度的现代 SaaS / AI 产品落地页美学：流光边框按钮、深色高对比曲线光束连接图与多格动态 Bento 卡片矩阵。",
+      "interaction_highlights": "实测浏览组件目录并切换深色模式后，在 Animated Beam 页面点击 Restart 实时重播多节点弯曲 SVG 数据光束动画。",
+      "ai_capabilities": "大量 AI 产品官网首选的「多集成节点光束汇总」与「动态卡片流」动效组件均源自 Magic UI。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "npx shadcn@latest add @magicui/animated-beam  # 或克隆完整文档站 npm install && npm run dev",
+      "license": "MIT",
+      "clone_difficulty": 1,
+      "design_value_score": 9.5,
+      "innovation_value_score": 8.5,
+      "popularity_score": 7,
+      "overall_score": 89,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "全部开源免费组件预览、暗色切换与源码复制均免登录无限制（仅部分商业落地页模板为 Pro 付费项）。",
+      "verified_interactions": "实测点击 Browse Components 进入组件目录，打开 Bento Grid 切换至 Dark Mode，再进入 Animated Beam 点击 Restart 重播曲线 SVG 光束动效。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 24,
+          "reason": "塑造了大量热门 AI 创业公司官网的高质感流光与 Bento 视觉风格"
+        },
+        "interaction_innovation": {
+          "score": 17,
+          "reason": "Animated Beam、Border Beam、Shimmer 等标志性微动效封装极佳"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "组件文档站免登录实时预览、暗色切换与动效重播完整可用"
+        },
+        "ai_product_innovation": {
+          "score": 11,
+          "reason": "完美契合 AI 产品展示工作流连接与实时状态的可视化诉求"
+        },
+        "github_popularity": {
+          "score": 7,
+          "reason": "GitHub ★23,380 / ⑂1,271（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "MIT 协议，单文件组件极易复制与 AI 辅助二次定制"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-17（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🧩 可复用组件",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 56
+    },
+    {
+      "rank": 25,
+      "name": "Animate UI",
+      "full_name": "imskyleen/animate-ui",
+      "github_url": "https://github.com/imskyleen/animate-ui",
+      "stars": 5094,
+      "forks": 289,
+      "last_updated": "2026-11-15T17:23:35Z",
+      "category": "UI/UX 与交互设计",
+      "seed_origin": "Seed: Magic UI",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: Magic UI · Query: shadcn animated components & Topics: shadcn-ui + framer-motion",
+      "one_liner": "Magic UI 同生态高颜值全动效组件分发库，一行 CLI 让 Radix UI / Base UI / shadcn 原语全线获得流畅物理微动效。",
+      "core_features": [
+        "支持 React 与 Vue，兼容 Base UI / Radix UI / React Aria 三大无障碍底层",
+        "首页内置 3×3 实时交互动效陈列柜（Switch、滑动胶囊 Tabs、Accordion、Checkbox、滚动数字、Toast、Progress）",
+        "支持 `npx @animate-ui/cli` 一键动画化组件，并提供 AI Agent Skill 安装指令"
+      ],
+      "tech_stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Framer Motion / Motion",
+        "shadcn/ui"
+      ],
+      "live_demo_url": "https://animate-ui.com/",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/animate_ui.png",
+      "ui_highlights": "开屏丝滑 Logo 入场转场 + 高对比 Outfit 几何字体，深色模式下 3×3 暗黑微交互组件网格极具 Apple / Linear 级精致呼吸感。",
+      "interaction_highlights": "实测免登录切换深色模式，并在 3×3 实时展板中亲自点击 Tabs（Analytics / Reports 滑动高亮药丸）与 Accordion 手风琴，微动效阻尼顺滑。",
+      "ai_capabilities": "内置 `npx skills add imskyleen/animate-ui` AI Coding Agent Skill，让编码助手自动按规范引入动效组件。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "npx @animate-ui/cli@latest animate all  # 或 git clone https://github.com/imskyleen/animate-ui.git && pnpm install && pnpm dev",
+      "license": "MIT",
+      "clone_difficulty": 1,
+      "design_value_score": 9.5,
+      "innovation_value_score": 9,
+      "popularity_score": 6,
+      "overall_score": 89,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "无限制（全站明暗双模切换、3×3 实时动效网格与全部组件源码均免登录开放）。",
+      "verified_interactions": "实测点击顶部 Toggle theme 切入深色模式，并在 3×3 网格中点击 Tabs 的 Analytics/Reports 验证滑动药丸与内容联动及 Accordion 聚焦展开。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 23,
+          "reason": "极简高对比暗黑微交互美学，3×3 网格卡片质感极为细腻"
+        },
+        "interaction_innovation": {
+          "score": 18,
+          "reason": "把日常基础控件（Switch/Tabs/Checkbox/Toast）的微动效打磨至极致"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "免登录首页即刻试玩完整 3×3 交互原语展板并支持一键深色模式"
+        },
+        "ai_product_innovation": {
+          "score": 12,
+          "reason": "首创一行 CLI 动画化现有 Radix 组件并原生提供 Agent Skill"
+        },
+        "github_popularity": {
+          "score": 6,
+          "reason": "GitHub ★5,094 / ⑂289（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "MIT 协议，单组件极易复用与改造，快速拔高任意应用微交互质感"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-15（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🤖 AI 产品",
+        "🧩 可复用组件",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 56
+    },
+    {
+      "rank": 26,
+      "name": "Open Design",
+      "full_name": "nexu-io/open-design",
+      "github_url": "https://github.com/nexu-io/open-design",
+      "stars": 108559,
+      "forks": 12306,
+      "last_updated": "2026-11-20T04:01:59Z",
+      "category": "AI 产品与应用",
+      "seed_origin": "Seed: Bolt.new",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: Bolt.new · Topic: vibe-coding (p1) & Step 1 ai design tool",
+      "one_liner": "本地优先的开源协作式 AI 设计 Agent 工作空间，支持多人协作生成动效、原型、网站与演示文稿。",
+      "core_features": [
+        "左侧 AI Agent 执行流 + 右侧 Preview/Code 双模实时画布",
+        "多人实时光标协作与桌面/移动端多视口切换",
+        "内置 OpenMotion 动效引擎与 200+ 品牌动效模板库"
+      ],
+      "tech_stack": [
+        "TypeScript",
+        "React",
+        "Canvas",
+        "Docker"
+      ],
+      "live_demo_url": "https://open-design.ai/",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/open_design.png",
+      "ui_highlights": "主站以油画天空艺术背景衬托悬浮式设计工作台界面，右侧多人协作者彩色光标极具设计工具辨识度；OpenMotion 子站采用深色影院级多轨时间轴美学。",
+      "interaction_highlights": "实测顶部产品导航毛玻璃下拉菜单、OpenMotion 制作/编辑选项卡以及 200+ 模板分类筛选响应迅捷，清晰演示 Agent 驱动设计生成链路。",
+      "ai_capabilities": "集成 Claude Code / Codex 本地 CLI Agent、BYOK 自定义模型或托管云模型，自动完成原型设计、网页代码生成与品牌动效合成。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/nexu-io/open-design.git && cd open-design/deploy && cp .env.example .env && docker compose up -d",
+      "license": "Apache-2.0",
+      "clone_difficulty": 4,
+      "design_value_score": 9.5,
+      "innovation_value_score": 9.5,
+      "popularity_score": 10,
+      "overall_score": 89,
+      "verification_status": "Live Demo Verified (Auth/API Gate)",
+      "verification_date": "2026-11-20",
+      "access_limitations": "官网提供产品展示、OpenMotion 动效规范与 200+ 模板库免登录浏览；实际设计画布编辑需下载桌面端或本地自托管，并连接本地 CLI Agent / 自带 API Key / 云账号。",
+      "verified_interactions": "实测打开产品导航下拉菜单、进入 /zh/motion/ 切换「制作与编辑」与「产品发布」模板分类选项卡，并关闭主站底部悬浮活动条。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 24,
+          "reason": "AI × Design 跨界视觉标杆，艺术感主视觉与专业多轨动效工作台结合"
+        },
+        "interaction_innovation": {
+          "score": 17,
+          "reason": "AI 执行流 + 多人实时光标 + 动效时间轴融合交互极具前瞻性"
+        },
+        "demo_completeness": {
+          "score": 9,
+          "reason": "官网交互展示与模板库完整，但核心画布需桌面端或自托管运行"
+        },
+        "ai_product_innovation": {
+          "score": 15,
+          "reason": "直击设计 Agent 协作痛点，打通原型、代码与 MOTION.md 动效规范"
+        },
+        "github_popularity": {
+          "score": 10,
+          "reason": "GitHub ★108,559 / ⑂12,306（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 7,
+          "reason": "Apache-2.0 协议、Docker 部署链路清晰，对 AI 设计工具复刻极具启发"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-20（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🤖 AI 产品",
+        "🌐 完整网站",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 50
+    },
+    {
+      "rank": 27,
+      "name": "metal-fx",
+      "full_name": "Jakubantalik/metal-fx",
+      "github_url": "https://github.com/Jakubantalik/metal-fx",
+      "stars": 510,
+      "forks": 37,
+      "last_updated": "2026-10-15T13:56:06Z",
+      "category": "创意编程与 3D",
+      "seed_origin": "Seed: React Bits",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: React Bits · Query: webgl react components",
+      "one_liner": "惊艳的开源 WebGL 液态金属着色器 React 组件，可让流光金属按钮向相邻真实 HTML 输入框投射动态物理金属反光！",
+      "core_features": [
+        "纯 WebGL 液态金属流光边框着色器，支持 Chromatic / Gold 等多金属材质预设与强度/速度细调",
+        "独创 `reflectionTargets={[siblingRef]}` 跨 DOM 反光机制，让按钮辉光实时反射到相邻搜索框边缘",
+        "首页内置 AI 输入框与 Upgrade 胶囊按钮实战案例 + 实时 JSX 代码同步 Playground"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "WebGL / GLSL",
+        "Canvas",
+        "Tailwind CSS",
+        "Vite"
+      ],
+      "live_demo_url": "https://metal.jakubantalik.com/",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/metal_fx.png",
+      "ui_highlights": "黑曜石极简暗黑界面中流动着 Apple 级液态铬金与暖金高光，跨元素物理环境反光细节赋予普通 Web 按钮难以置信的奢华工艺质感。",
+      "interaction_highlights": "实测免登录在 Playground 点击 `Gold` 材质预设并将 `Effect strength` 拉满至 `100%`，相邻 Search 输入框边缘立刻映射出温暖金光，同时 JSX 属性实时同步更新！",
+      "ai_capabilities": "官网自带「液态金属提交按钮 + AI 对话框」示范，极适合作为 AI 旗舰按钮、VIP 升级胶囊与高端创意视觉点睛之笔。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "npm install metal-fx  # 或 git clone https://github.com/Jakubantalik/metal-fx.git && npm install && npm run dev",
+      "license": "MIT",
+      "clone_difficulty": 2,
+      "design_value_score": 10,
+      "innovation_value_score": 9.5,
+      "popularity_score": 3,
+      "overall_score": 88,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "无限制（全站 13 个实时 WebGL 液态金属画布、预设切换、参数滑块与实时 JSX 代码均免登录畅玩）。",
+      "verified_interactions": "实测在 Playground 将颜色预设由 Chromatic 切至 Gold 观察金属边框与相邻搜索框反光同步转为暖金，再将 Effect strength 滑块由 90% 调至 100% 验证代码同步。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 25,
+          "reason": "罕见的液态金属跨元素环境反光工艺，微交互视觉质感达到工业设计级"
+        },
+        "interaction_innovation": {
+          "score": 19,
+          "reason": "跨真实 DOM 兄弟节点实时计算 WebGL 反射光晕，创意与实现均极惊艳"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "免登录直达实时 WebGL Playground，调色/滑块/JSX 同步一气呵成"
+        },
+        "ai_product_innovation": {
+          "score": 12,
+          "reason": "小而美的隐藏高定视觉组件，完美示范视觉优先原则下挖掘出的宝藏"
+        },
+        "github_popularity": {
+          "score": 3,
+          "reason": "GitHub ★510 / ⑂37（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "MIT 协议，一行 npm install 即可用于任何 AI 按钮或高光 CTA"
+        },
+        "recent_activity": {
+          "score": 6,
+          "reason": "最近推送 2026-10-15（近两个月持续维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🧊 3D / WebGL",
+        "🧩 可复用组件",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 59
+    },
+    {
+      "rank": 28,
+      "name": "Prehistoric 3D Museum",
+      "full_name": "s010s/prehistoric-animal-museum",
+      "github_url": "https://github.com/s010s/prehistoric-animal-museum",
+      "stars": 1243,
+      "forks": 151,
+      "last_updated": "2026-11-14T17:06:07Z",
+      "category": "创意编程与 3D",
+      "seed_origin": "Organic Discovery",
+      "is_designated_seed": false,
+      "discovery_source": "Step 1 Query: threejs interactive (p2)",
+      "one_liner": "开源中英双语 Web 3D 史前动物博物馆，内置 45 种高精度 GLB 恐龙与史前生物模型、插画生境与等比例对比交互。",
+      "core_features": [
+        "45 种高精度 3D 史前动物（霸王龙、剑龙等）实时 Three.js 渲染与专属手绘生境背景",
+        "一键中英双语切换、语音朗读导览、等比例「与我对比」尺度和自由 360° 轨道缩放",
+        "纯 Web 端轻盈卡片式博物馆交互，兼顾科普温度与 3D 图形表现力"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "Three.js",
+        "WebGL / GLSL",
+        "Vite"
+      ],
+      "live_demo_url": "https://leon-made-this.work/museum/en/?animal=tyrannosaurus-rex",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/prehistoric_museum.png",
+      "ui_highlights": "温和鼠尾草绿与奶油白悬浮科普卡片衬托写实 3D 恐龙与插画湖畔森林生境，柔和地面投影与清脆的底部 45 种展品轮播条极具策展美感。",
+      "interaction_highlights": "实测切换 EN ↔ 简体中文即时完成全站界面与 45 种物种双语翻译，点击霸王龙卡片伴随下载进度条加载 6MB GLB 模型并顺滑完成 3D 轨道旋转与缩放。",
+      "ai_capabilities": "无内置 AI，堪称「高质感 3D 展馆 + 精致平面卡片 UI + 双语策展体验」的开源范本。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/s010s/prehistoric-animal-museum.git && cd prehistoric-animal-museum && npm install && npm run dev",
+      "license": "AGPL-3.0",
+      "clone_difficulty": 2,
+      "design_value_score": 9.5,
+      "innovation_value_score": 9,
+      "popularity_score": 4,
+      "overall_score": 88,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "无限制（免登录直接浏览全部 45 个 3D 展品、双语切换与模型交互；单个高精度 `.glb` 模型约 6MB 首次切换需数秒下载）。",
+      "verified_interactions": "实测切换语言至简体中文验证「史前动物博物馆 / 剑龙」全量翻译后切回英文，随后点击轮播中的霸王龙完成 6MB GLB 加载并拖拽缩放至 3/4 正面视角。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 24,
+          "reason": "手绘生境背景、柔和投影与奶油绿策展卡片融合得极为温暖精致"
+        },
+        "interaction_innovation": {
+          "score": 19,
+          "reason": "无缝双语切换、渐进加载提示、3D 轨道操控与等比例尺度对比体验出彩"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "免登录畅玩 45 个完整 3D 展品与双语交互"
+        },
+        "ai_product_innovation": {
+          "score": 12,
+          "reason": "用开源 Web 3D 打造出堪比 Apple Design Award 气质的交互式数字展馆"
+        },
+        "github_popularity": {
+          "score": 4,
+          "reason": "GitHub ★1,243 / ⑂151（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 7,
+          "reason": "React + Three.js 3D 展陈架构简洁，极适合改造成 3D 商品/数字藏品展厅"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-14（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🧊 3D / WebGL",
+        "🌐 完整网站",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 58
+    },
+    {
+      "rank": 29,
+      "name": "SmoothUI",
+      "full_name": "educlopez/smoothui",
+      "github_url": "https://github.com/educlopez/smoothui",
+      "stars": 1067,
+      "forks": 64,
+      "last_updated": "2026-11-19T12:37:11Z",
+      "category": "UI/UX 与交互设计",
+      "seed_origin": "Seed: React Bits",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: React Bits · Ecosystem peer SmoothUI (Motion + GSAP + Tailwind v4)",
+      "one_liner": "React Bits 同源创意动效新锐库，整合 228 个 Motion + GSAP + Tailwind v4 动效组件，配备悬浮音效与主题定制坞。",
+      "core_features": [
+        "228 个精致动效原语、组件、区块与模板（Siri Orb、Dynamic Island、微交互按钮与弹簧转场）",
+        "底部全局悬浮工具坞：界面交互音效开关、6 组实时主题色板 + 明暗切换与打包安装抽屉",
+        "每个组件均内置 `prefers-reduced-motion` 无障碍规范与点阵舞台预览"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Framer Motion / Motion",
+        "GSAP",
+        "Next.js",
+        "shadcn/ui"
+      ],
+      "live_demo_url": "https://smoothui.dev/docs/components/dynamic-island",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/smoothui.png",
+      "ui_highlights": "黑曜石暗色主题配糖果粉强调色与微点阵舞台边框，悬浮交互坞与弹簧+微模糊入场动画赋予组件库鲜明的设计师签名感。",
+      "interaction_highlights": "实测通过悬浮坞一键切换深色主题，并进入 Dynamic Island 预览点击 `music` 模式按钮，紧凑药丸即刻伴随弹簧与模糊过渡展开为「Lofi Chill Beats」音乐播放器！",
+      "ai_capabilities": "提供 Siri Orb 等 AI 语音交互组件，支持通过 `npx smoothui-cli` 与 `npx shadcn` 直接被 AI Coding 工具调用。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "npx smoothui-cli add siri-orb  # 或 git clone https://github.com/educlopez/smoothui.git && pnpm install && pnpm dev",
+      "license": "MIT",
+      "clone_difficulty": 1,
+      "design_value_score": 9.5,
+      "innovation_value_score": 9,
+      "popularity_score": 4,
+      "overall_score": 88,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "无限制（全站 228 个动效组件实时舞台、底部音效/换肤悬浮坞与 CLI 源码全部免登录开放）。",
+      "verified_interactions": "实测点击底部悬浮坞切换至 Dark 暗色糖果粉主题，进入 /docs/components/dynamic-island 点击实时舞台中的 music 按钮观察灵动岛平滑变形展开音乐控制器。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 23,
+          "reason": "暗黑糖果粉视觉、微点阵预览舞台与悬浮控制坞设计感拉满"
+        },
+        "interaction_innovation": {
+          "score": 19,
+          "reason": "同时融合 Motion 弹簧、GSAP 动画与可选界面微音效，细节惊艳"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "228 个组件免登录实时可玩，悬浮换肤坞全局即点即生效"
+        },
+        "ai_product_innovation": {
+          "score": 12,
+          "reason": "涵盖 Siri Orb 等 AI 交互动效原语并完美适配 Tailwind v4"
+        },
+        "github_popularity": {
+          "score": 4,
+          "reason": "GitHub ★1,067 / ⑂64（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "MIT 协议，1k+ 星宝藏项目，极适合直接复制与研究物理动效细节"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-19（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🧩 可复用组件",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 57
+    },
+    {
+      "rank": 30,
+      "name": "Morphic",
+      "full_name": "miurla/morphic",
+      "github_url": "https://github.com/miurla/morphic",
+      "stars": 9341,
+      "forks": 2377,
+      "last_updated": "2026-11-19T02:56:13Z",
+      "category": "AI 产品与应用",
+      "seed_origin": "Seed: LobeChat / LobeHub",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: LobeChat / LobeHub · Generative UI AI Search Peer",
+      "one_liner": "基于 Generative UI 的开源 AI 搜索引擎，流式呈现来源徽标、内联引用与关联追问。",
+      "core_features": [
+        "免登录即用的 Quick mode 实时联网 AI 搜索与流式 Generative UI 渲染",
+        "内联来源网站图标栏、引用角标与一键关联追问（Related）卡片",
+        "支持 Decide / Troubleshoot / How-to / Understand / Create 意图引导胶囊"
+      ],
+      "tech_stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Vercel AI SDK",
+        "Radix UI",
+        "shadcn/ui"
+      ],
+      "live_demo_url": "https://chat.morphic.sh/",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/morphic.png",
+      "ui_highlights": "极简克制的留白美学：标志性双点眼图形、柔和圆角搜索框与高度聚焦的阅读排版，来源 favicon 折叠条让多源引用既透明又不喧宾夺主。",
+      "interaction_highlights": "实测无需登录即可真实跑通全流程联网搜索：点击意图胶囊自动展开推荐问题，触发实时流式生成 13 条联网信源与可点击关联追问。",
+      "ai_capabilities": "基于 Vercel AI SDK 的流式生成式 UI（Generative UI）、联网检索汇总、自适应多步推理（Adaptive mode）与多模型适配。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/miurla/morphic.git && cd morphic && cp .env.local.example .env.local && bun install && bun dev",
+      "license": "Apache-2.0",
+      "clone_difficulty": 2,
+      "design_value_score": 9,
+      "innovation_value_score": 9,
+      "popularity_score": 6,
+      "overall_score": 88,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "Quick mode 全流程实时 AI 联网搜索完全免登录可用；仅切换到 Adaptive mode 时提示需登录账号。",
+      "verified_interactions": "实测点击 Adaptive mode 验证登录提示后关闭，再点击 Understand 胶囊并提交「What causes the northern lights?」，真实流式输出含 13 条来源与内联引用的完整答案。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 22,
+          "reason": "极简 AI 搜索界面的优雅典范，信源卡片与流式排版干净克制"
+        },
+        "interaction_innovation": {
+          "score": 17,
+          "reason": "意图胶囊 + 流式生成式 UI + 内联引用与关联追问体验极顺滑"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "实测免登录直接完成真实联网 AI 检索与流式渲染，体验完整"
+        },
+        "ai_product_innovation": {
+          "score": 13,
+          "reason": "轻量开源 Perplexity 级体验，完美示范 Vercel AI SDK 流式 UI 模式"
+        },
+        "github_popularity": {
+          "score": 6,
+          "reason": "GitHub ★9,341 / ⑂2,377（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "Apache-2.0 协议、Next.js 代码极其清爽，Vibe Coding 复刻首选"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-19（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🤖 AI 产品",
+        "🌐 完整网站",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 54
+    },
+    {
+      "rank": 31,
+      "name": "Reactive Resume",
+      "full_name": "reactive-resume/reactive-resume",
+      "github_url": "https://github.com/reactive-resume/reactive-resume",
+      "stars": 45926,
+      "forks": 4962,
+      "last_updated": "2026-11-20T03:14:03Z",
+      "category": "完整开源产品",
+      "seed_origin": "Organic Discovery",
+      "is_designated_seed": false,
+      "discovery_source": "Step 1 Query: open source saas (p1)",
+      "one_liner": "4.6 万星开源隐私优先可视化简历构建 SaaS，提供 18 套免费高颜值模板、实时排版切换、ATS 体检与 55 国语言。",
+      "core_features": [
+        "18 套精心设计的单栏/双栏/ATS 友好简历模板与所见即所得实时分屏编辑",
+        "55 种界面语言国际化、客户端免登录 ATS 简历检测工具与一键高清 PDF 导出",
+        "完全免费、零追踪、MIT 开源且支持一键 Docker 私有部署"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Docker",
+        "PDF Engine"
+      ],
+      "live_demo_url": "https://rxresu.me/resume-templates",
+      "video_demo_url": "https://github.com/user-attachments/assets/e023617e-563e-4423-817b-2e2d4e70fc84",
+      "screenshot_path": "dashboard/screenshots/reactive_resume.png",
+      "ui_highlights": "首页呈现复古纸张肌理、衬线标题、手绘铅笔与趣味「吊灯拉绳」明暗切换细节；深色模板展厅采用高对比炭黑分屏，左侧筛选卡片与右侧高清预览质感极佳。",
+      "interaction_highlights": "实测在首页点击吊灯图标点亮暖黄灯光并切入深色模式、实时切换 Classic → Sidebar 简历排版，随后在 /resume-templates 筛选「两列 8」并点选 Chikorita 预览双栏简历与 PDF 样例。",
+      "ai_capabilities": "支持在简历编辑器中接入 BYOK OpenAI 兼容接口进行简历润色、重写与岗位针对性优化。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone --depth=1 https://github.com/reactive-resume/reactive-resume.git && cd reactive-resume && docker compose up -d",
+      "license": "MIT",
+      "clone_difficulty": 3,
+      "design_value_score": 9.5,
+      "innovation_value_score": 8.5,
+      "popularity_score": 8,
+      "overall_score": 88,
+      "verification_status": "Live Demo Verified (Auth/API Gate)",
+      "verification_date": "2026-11-20",
+      "access_limitations": "首页实时排版切换、全部 18 套模板高清预览/样例 PDF 及 /ats-checker 均免登录直用；创建保存个人简历进入完整编辑器需注册登录或自托管。",
+      "verified_interactions": "实测在首页切换 Classic → Sidebar 实时预览并点击吊灯按钮切换深色模式，再进入 /resume-templates 筛选 Two columns (8) 并选中 Chikorita 模板核验右侧实时预览与 PDF 链接。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 24,
+          "reason": "编辑杂志纸感美学 + 吊灯明暗微交互 + 深色模板画廊细节满溢"
+        },
+        "interaction_innovation": {
+          "score": 17,
+          "reason": "吊灯拟物开关、实时版式切换与高响应双栏模板筛选体验极具记忆点"
+        },
+        "demo_completeness": {
+          "score": 12,
+          "reason": "免登录可实测实时版式切换、18 套模板与 ATS 检测，仅保存编辑需账号"
+        },
+        "ai_product_innovation": {
+          "score": 12,
+          "reason": "完整度极高的独立开源 SaaS 典范，兼顾隐私优先、国际化与 AI 辅助"
+        },
+        "github_popularity": {
+          "score": 8,
+          "reason": "GitHub ★45,926 / ⑂4,962（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "MIT 协议，文档与全栈架构优雅，极适合学习实时预览与 PDF 生成 SaaS"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-20（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🌐 完整网站",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 53
+    },
+    {
+      "rank": 32,
+      "name": "LobeHub",
+      "full_name": "lobehub/lobehub",
+      "github_url": "https://github.com/lobehub/lobehub",
+      "stars": 85889,
+      "forks": 16348,
+      "last_updated": "2026-11-20T05:06:09Z",
+      "category": "AI 产品与应用",
+      "seed_origin": "Seed: LobeChat / LobeHub",
+      "is_designated_seed": true,
+      "discovery_source": "Designated Seed #4: lobehub/lobe-chat → lobehub/lobehub (Direct Audit)",
+      "one_liner": "高颜值开源 AI 协作空间与超级 Agent 生态，内置 31 万+ Agent、12 万+ MCP 与 33 万+ Skills 市场。",
+      "core_features": [
+        "多 Agent 团队协作对话、任务流、知识页面与多模型自由切换",
+        "庞大的开放社区市场：Agents、MCP Servers 与 Skills 一站式检索",
+        "深度打磨的组件设计系统（Lobe UI），支持桌面端与自托管"
+      ],
+      "tech_stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Framer Motion",
+        "Framer Motion / Motion",
+        "Three.js",
+        "React Three Fiber"
+      ],
+      "live_demo_url": "https://lobehub.com/",
+      "video_demo_url": "https://github.com/user-attachments/assets/ff924737-7d3f-410e-a310-d1f44291e7c7",
+      "screenshot_path": "dashboard/screenshots/lobehub.png",
+      "ui_highlights": "公认的开源 AI 产品 UI 标杆：柔和薰衣草粉紫渐变主视觉、悬浮毛玻璃导航胶囊、极致细腻的圆角阴影与 macOS 风格工作台多栏排版。",
+      "interaction_highlights": "社区 Agent 市场支持毫秒级关键词检索、分类动态计数筛选，以及 Agent 详情页 Overview 对话演示与 System Role 提示词面板切换。",
+      "ai_capabilities": "支持主流闭源/开源模型、MCP 工具调用、多 Agent 协同、自动化任务与语音/视觉多模态交互。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "docker run -d -p 3210:3210 lobehub/lobe-chat  # 完整自托管方案见仓库文档",
+      "license": "LobeHub Community License (Apache-2.0 based)",
+      "clone_difficulty": 4,
+      "design_value_score": 10,
+      "innovation_value_score": 9,
+      "popularity_score": 9,
+      "overall_score": 88,
+      "verification_status": "Live Demo Verified (Auth/API Gate)",
+      "verification_date": "2026-11-20",
+      "access_limitations": "官网 lobehub.com 与 31.9 万 Agent/MCP/Skills 市场及示例对话均可免登录浏览检索；进入云端在线聊天（app.lobehub.com）会跳转登录页，或通过自托管使用。",
+      "verified_interactions": "实测展开 Community 菜单进入 /agent 市场检索「research」触发实时结果与分类筛选，并进入 research-assistant 详情页切换 Agent Settings 核验 System Prompt。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 25,
+          "reason": "开源 AI 对话与工作台领域公认的视觉与微交互天花板"
+        },
+        "interaction_innovation": {
+          "score": 17,
+          "reason": "高完成度市场检索、多维面板切换与细腻的毛玻璃/动效反馈"
+        },
+        "demo_completeness": {
+          "score": 10,
+          "reason": "公开市场与 Agent 对话示例可直接交互体验，实时对话需登录或自托管"
+        },
+        "ai_product_innovation": {
+          "score": 14,
+          "reason": "构建了超大规模 Agent + MCP + Skills 社区分发网络"
+        },
+        "github_popularity": {
+          "score": 9,
+          "reason": "GitHub ★85,889 / ⑂16,348（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 6,
+          "reason": "前端工程与设计系统极具学习价值（需留意社区版附加商业条款）"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-20（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🧊 3D / WebGL",
+        "🤖 AI 产品",
+        "🌐 完整网站",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 52
+    },
+    {
+      "rank": 33,
+      "name": "Penpot",
+      "full_name": "penpot/penpot",
+      "github_url": "https://github.com/penpot/penpot",
+      "stars": 62562,
+      "forks": 4444,
+      "last_updated": "2026-11-19T23:05:50Z",
+      "category": "完整开源产品",
+      "seed_origin": "Organic Discovery",
+      "is_designated_seed": false,
+      "discovery_source": "Step 1 Benchmark: Open-Source Design Tool",
+      "one_liner": "6.25 万星开源 Figma 替代品，原生以 CSS Grid / Flexbox、SVG 与 W3C Design Tokens 作为底层设计语言。",
+      "core_features": [
+        "浏览器端多人实时矢量设计与交互原型工具，原生输出真实 CSS Grid / Flex / HTML / SVG 代码",
+        "原生支持 W3C 标准 Design Tokens（明暗主题切换、多端 Token 集合与排版 Token 弹窗）",
+        "新增 AI Agent（MCP）协同生成配色/字体 Design Tokens 能力，支持完整企业私有化部署"
+      ],
+      "tech_stack": [
+        "Clojure",
+        "ClojureScript",
+        "React",
+        "SVG",
+        "CSS Grid",
+        "Docker"
+      ],
+      "live_demo_url": "https://penpot.app/",
+      "video_demo_url": "https://github.com/user-attachments/assets/7c67fd7c-04d3-4c9b-88ec-b6f5e23f8332",
+      "screenshot_path": "dashboard/screenshots/penpot.png",
+      "ui_highlights": "专业深色设计工具画布界面，紫色与青绿 CSS Grid 轨道辅助线清晰直观，右侧 DESIGN/PROTOTYPE/INSPECT 与 TOKENS 面板层次极具工程精准感。",
+      "interaction_highlights": "实测浏览主站三大核心画布预览（AI MCP Token 生成、Design Tokens 与 CSS Grid 检视）并跳转 /code 专页核验 Inspect Mode 代码导出展示。",
+      "ai_capabilities": "通过 MCP 协议开放设计系统与 Design Tokens 读写能力，允许外部 AI Coding Agent 直接生成并同步颜色/字体 Token。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "curl -O https://raw.githubusercontent.com/penpot/penpot/main/docker/images/docker-compose.yaml && docker compose up -d",
+      "license": "MPL-2.0",
+      "clone_difficulty": 5,
+      "design_value_score": 9.5,
+      "innovation_value_score": 9.5,
+      "popularity_score": 9,
+      "overall_score": 88,
+      "verification_status": "Live Demo Verified (Auth/API Gate)",
+      "verification_date": "2026-11-20",
+      "access_limitations": "penpot.app 与 /code 可免登录检视完整设计画布、CSS Grid 与 Design Tokens 界面展示；进入在线多人画布（design.penpot.app）需免费注册登录或 Docker 自托管。",
+      "verified_interactions": "实测点击 Reject all 关闭 Cookie 弹窗，点击 Explore Code 跳转至 /code 核验开发者 Inspect 模式与 HTML/SVG 代码预览后返回主站 CSS Grid 画布视图。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 24,
+          "reason": "面向设计与工程协同的专业暗色设计工具美学，Grid 轨道可视化清晰"
+        },
+        "interaction_innovation": {
+          "score": 19,
+          "reason": "将真实 CSS Grid/Flexbox 与 W3C Design Tokens 原生融入矢量设计画布"
+        },
+        "demo_completeness": {
+          "score": 9,
+          "reason": "官网界面展示清晰，但进入实时画布编辑需注册账号或本地 Docker"
+        },
+        "ai_product_innovation": {
+          "score": 14,
+          "reason": "开放标准 + MCP AI Token 协同，是开源设计工具对抗闭源生态的旗帜"
+        },
+        "github_popularity": {
+          "score": 9,
+          "reason": "GitHub ★62,562 / ⑂4,444（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 6,
+          "reason": "MPL-2.0 协议，其 Design Tokens 模型与 CSS 布局同步思路极值得学习"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-19（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🤖 AI 产品",
+        "🌐 完整网站",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 52
+    },
+    {
+      "rank": 34,
+      "name": "ITom 3D Portfolio",
+      "full_name": "ITomPoland/portfolio-itom",
+      "github_url": "https://github.com/ITomPoland/portfolio-itom",
+      "stars": 484,
+      "forks": 96,
+      "last_updated": "2026-09-08T14:18:50Z",
+      "category": "创意编程与 3D",
+      "seed_origin": "Organic Discovery",
+      "is_designated_seed": false,
+      "discovery_source": "Step 1 Query: threejs portfolio (p1)",
+      "one_liner": "Awwwards 级开源手绘纸墨风格 3D 创意开发者作品集，融合 React Three Fiber、GSAP 运镜与撕纸转场动效。",
+      "core_features": [
+        "统一的手绘炭笔与揉皱纸面 3D WebGL 世界，局部点缀彩铅贴纸与项目卡片",
+        "GSAP 驱动的推门入廊镜头运镜、滚动走廊漫游、地图瞬移撕纸转场与屋顶画廊",
+        "屋顶 3D 悬挂画框点击翻转展示彩铅项目详情与技术栈，自带成就与音效系统"
+      ],
+      "tech_stack": [
+        "React",
+        "Three.js",
+        "React Three Fiber",
+        "GSAP",
+        "WebGL / GLSL",
+        "Vite"
+      ],
+      "live_demo_url": "https://itomdev.com/gallery",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/itom_3d_portfolio.png",
+      "ui_highlights": "全网罕见的高辨识度艺术方向：全场景素描手绘质感 3D 砖墙、走廊、漂浮纸飞机与城市天际线，撕纸风格 HUD 徽章与彩铅翻转卡片细节惊艳。",
+      "interaction_highlights": "实测完整体验三段创意交互：点击大门推门进入 3D 走廊、滚轮漫游并通过地图撕纸转场至 /gallery 屋顶画廊，再点击中央 `ADAM & EWA` 悬挂画框触发 3D 翻转展示详情！",
+      "ai_capabilities": "无内置 AI，代表了 Web 3D 叙事网站与创意开发者作品集的艺术与工程巅峰。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/ITomPoland/portfolio-itom.git && cd portfolio-itom && npm install && npm run dev",
+      "license": "MIT",
+      "clone_difficulty": 4,
+      "design_value_score": 10,
+      "innovation_value_score": 10,
+      "popularity_score": 3,
+      "overall_score": 87,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "无限制（免登录畅玩完整 3D 走廊与屋顶画廊；首次进入需预加载高清手绘 WebP 纹理与音频资源，加载时间较长）。",
+      "verified_interactions": "实测点击入口木门进入 3D 走廊，滚轮浏览后通过 Toggle menu → Gallery 触发撕纸转场抵达屋顶画廊，并点击中央 3D 画框完成翻转查看项目详情。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 25,
+          "reason": "手绘纸墨 × 彩铅 3D 世界视觉风格独一无二，艺术完成度极高"
+        },
+        "interaction_innovation": {
+          "score": 20,
+          "reason": "推门运镜、走廊滚动、撕纸瞬移与 3D 悬框翻转交互层层递进"
+        },
+        "demo_completeness": {
+          "score": 14,
+          "reason": "免登录体验全套 3D 交互场景，仅首次纹理资源预加载耗时较长"
+        },
+        "ai_product_innovation": {
+          "score": 13,
+          "reason": "开源开放完整 Awwwards 级 R3F + GSAP 创意网站源码，极其稀缺"
+        },
+        "github_popularity": {
+          "score": 3,
+          "reason": "GitHub ★484 / ⑂96（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 7,
+          "reason": "MIT 协议，深度学习 R3F 材质着色、GSAP 运镜与转场编排的顶级教材"
+        },
+        "recent_activity": {
+          "score": 5,
+          "reason": "最近推送 2026-09-08（近半年保持更新）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🧊 3D / WebGL",
+        "🌐 完整网站",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 59
+    },
+    {
+      "rank": 35,
+      "name": "Neobrutalism UI",
+      "full_name": "ekmas/neobrutalism-components",
+      "github_url": "https://github.com/ekmas/neobrutalism-components",
+      "stars": 5659,
+      "forks": 193,
+      "last_updated": "2026-11-15T16:27:02Z",
+      "category": "UI/UX 与交互设计",
+      "seed_origin": "Seed: Magic UI",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: Magic UI · Topic: shadcn + framer-motion (p1)",
+      "one_liner": "极具视觉冲击力的新粗野主义（Neo-Brutalism）开源 Tailwind / shadcn 组件库与实时双色调主题定制器。",
+      "core_features": [
+        "完整覆盖按钮、弹窗、表单、图表、折叠面板与聊天气泡的新粗野主义组件集",
+        "标志性 2px 纯黑粗描边、4px 硬投影按压位移反馈与 13 套单色/双色调色板",
+        "内置实时 Styling 主题定制器，支持一键调整色板、双色模式、圆角与阴影偏移"
+      ],
+      "tech_stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Radix UI",
+        "shadcn/ui"
+      ],
+      "live_demo_url": "https://www.neobrutalism.dev/styling",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/neobrutalism.png",
+      "ui_highlights": "打破千篇一律的极简灰白风：方格底纹画布配明黄/长春花紫高饱和双色碰撞、硬朗黑边与平面海报级 DM Sans 粗体排版，辨识度独一无二。",
+      "interaction_highlights": "实测在 /styling 打开 Customize 面板切换 Duotone 双色模式、Yellow 色板与 0px 直角，整页表单、聊天气泡与柱状图瞬间完成风格重构，按钮/开关交互反馈清脆。",
+      "ai_capabilities": "无内置 AI，为独立开发者的 AI 趣味工具、创意产品与设计实验提供了极具记忆点的差异化视觉体系。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/ekmas/neobrutalism-components.git && cd neobrutalism-components && npm install && npm run dev",
+      "license": "MIT",
+      "clone_difficulty": 1,
+      "design_value_score": 9.5,
+      "innovation_value_score": 8.5,
+      "popularity_score": 6,
+      "overall_score": 87,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "无限制（全站组件预览与实时 Styling 主题定制器均免登录开放）。",
+      "verified_interactions": "实测进入 /styling 点击 Customize，将配色切为 Duotone + Yellow + 0px 圆角并保存，验证全页组件与图表即时换肤，随后实测拨动 Sounds 开关与展开折叠面板。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 24,
+          "reason": "鲜明的新粗野主义风格系统，在同质化 SaaS UI 中极具视觉记忆点"
+        },
+        "interaction_innovation": {
+          "score": 17,
+          "reason": "硬投影按压微交互与实时双色调/圆角主题定制器直观好玩"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "免登录直达实时换肤工作台与全量交互组件展板"
+        },
+        "ai_product_innovation": {
+          "score": 10,
+          "reason": "专注差异化设计语言，为创意型 AI/独立产品提供即用视觉包装"
+        },
+        "github_popularity": {
+          "score": 6,
+          "reason": "GitHub ★5,659 / ⑂193（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "MIT 协议 + Tailwind CSS 变量驱动，换肤与样式架构极易复刻"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-15（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🧩 可复用组件",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 56
+    },
+    {
+      "rank": 36,
+      "name": "Scira",
+      "full_name": "zaidmukaddam/scira",
+      "github_url": "https://github.com/zaidmukaddam/scira",
+      "stars": 11951,
+      "forks": 1501,
+      "last_updated": "2026-08-12T22:28:59Z",
+      "category": "AI 产品与应用",
+      "seed_origin": "Seed: LobeChat / LobeHub",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: LobeChat / LobeHub · Multi-Model AI Search & Chat Peer",
+      "one_liner": "极简高颜值多源 AI 搜索引擎（原 MiniPerplx），支持 Web、学术、X、Reddit、GitHub 等 19 类垂直信源组合检索。",
+      "core_features": [
+        "支持 19 种垂直信源（Web / Academic / X / Reddit / GitHub / YouTube / Stocks 等）自由多选",
+        "内置提示词增强（Enhance prompt）、语音输入、快捷键 ⌘K 全局检索与多模型切换",
+        "支持明暗双主题与按场景分组的示例搜索胶囊（X Search / Research / Fact Check）"
+      ],
+      "tech_stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Vercel AI SDK",
+        "Framer Motion / Motion",
+        "Three.js"
+      ],
+      "live_demo_url": "https://scira.ai/",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/scira.png",
+      "ui_highlights": "温暖奶白与深棕沙色中性调，搭配纤细 1px 描边与柔光阴影搜索卡片，整体呈现出区别于冰冷科技蓝的高级杂志/纸感产品气质。",
+      "interaction_highlights": "搜索框底部 19 项多源勾选浮层交互干脆，勾选后主界面胶囊实时更新双图标与数量状态，场景胶囊切换同步联动推荐提示词。",
+      "ai_capabilities": "多模型聚合推理、跨 19 个垂类数据源的实时检索增强、提示词自动优化与语音交互。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/zaidmukaddam/scira.git && cd scira && docker compose up",
+      "license": "AGPL-3.0",
+      "clone_difficulty": 2,
+      "design_value_score": 9.5,
+      "innovation_value_score": 8.5,
+      "popularity_score": 6,
+      "overall_score": 86,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "核心搜索框、19 类信源组合切换、模型选择与示例查询均免登录可体验；仅保存历史线程、Library 与 Projects 功能需登录账号。",
+      "verified_interactions": "实测切换示例胶囊至 Research 验证推荐问题动态更新，并展开 19 项 Sources 浮层勾选 Academic，确认主栏实时变为「Sources: 2 selected」。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 24,
+          "reason": "暖色调极简设计审美出众，微间距、图标语言与卡片层次极为考究"
+        },
+        "interaction_innovation": {
+          "score": 17,
+          "reason": "多源组合勾选浮层、⌘K 快捷流与场景提示联动非常顺手"
+        },
+        "demo_completeness": {
+          "score": 14,
+          "reason": "主搜索界面与信源/场景核心交互免登录即开即用，仅云端存档需登录"
+        },
+        "ai_product_innovation": {
+          "score": 13,
+          "reason": "将通用 AI 搜索细化为 19 个可控垂类信源，研究型搜索价值高"
+        },
+        "github_popularity": {
+          "score": 6,
+          "reason": "GitHub ★11,951 / ⑂1,501（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 7,
+          "reason": "Next.js + AI SDK + Docker 结构清晰，UI 与搜索架构极易借鉴"
+        },
+        "recent_activity": {
+          "score": 5,
+          "reason": "最近推送 2026-08-12（近半年保持更新）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🧊 3D / WebGL",
+        "🤖 AI 产品",
+        "🌐 完整网站",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 55
+    },
+    {
+      "rank": 37,
+      "name": "Vercel AI Chatbot",
+      "full_name": "vercel/chatbot",
+      "github_url": "https://github.com/vercel/chatbot",
+      "stars": 21064,
+      "forks": 6781,
+      "last_updated": "2026-11-03T18:02:17Z",
+      "category": "AI 产品与应用",
+      "seed_origin": "Seed: LobeChat / LobeHub",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: LobeChat / LobeHub · Next.js AI Chat Reference",
+      "one_liner": "Vercel 官方打造的可高度定制 Next.js AI 对话产品样板，支持 Guest 访客直连、多模型切换与生成式 Artifacts。",
+      "core_features": [
+        "开箱即用的多模型对话界面、可折叠历史侧边栏与权限可见性切换",
+        "内置 2×2 推荐提示卡片、多模态附件上传与基于模型能力的按钮动态联动",
+        "与 Vercel AI SDK 深度整合，支持流式推理、工具调用与 Artifacts 面板"
+      ],
+      "tech_stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Vercel AI SDK",
+        "shadcn/ui",
+        "Framer Motion / Motion"
+      ],
+      "live_demo_url": "https://chatbot.ai-sdk.dev/demo",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/vercel_chatbot.png",
+      "ui_highlights": "极致克制的 Vercel / shadcn 现代黑白灰美学，居中问候语配 2×2 轻量卡片与圆角悬浮输入栏，视觉噪音几乎为零。",
+      "interaction_highlights": "实测访客模式下可流畅展开侧边栏并打开带搜索框的模型下拉列表，切换不同模型时附件图标会根据模型多模态支持状态自动禁用/启用。",
+      "ai_capabilities": "基于 AI SDK 的统一多厂商模型路由（实测访客可用 DeepSeek V3.2、Kimi K2.5、Grok 等 5 款模型）、流式文本与代码/文档 Artifact 生成。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/vercel/chatbot.git && cd chatbot && pnpm install && pnpm db:migrate && pnpm dev",
+      "license": "Apache-2.0",
+      "clone_difficulty": 2,
+      "design_value_score": 9,
+      "innovation_value_score": 8.5,
+      "popularity_score": 7,
+      "overall_score": 86,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "/demo 支持 Guest 免登录直接体验（开放 DeepSeek V3.2、Kimi K2.5、GPT OSS 等 5 款模型）；其余锁定模型与持久化历史需注册账号。",
+      "verified_interactions": "实测由首页点击 Try It Out 进入 /demo，展开左侧历史边栏，打开模型搜索框将 Kimi K2.5 切换为 DeepSeek V3.2 并观察附件按钮随模型能力自动置灰。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 22,
+          "reason": "现代 AI Chat UI 的标准参考实现，排版、间距与响应式细节近乎教科书"
+        },
+        "interaction_innovation": {
+          "score": 16,
+          "reason": "模型能力感知型控件联动、可搜索模型切换器与流式交互细节扎实"
+        },
+        "demo_completeness": {
+          "score": 14,
+          "reason": "提供免登录 Guest 模式实时对话与多模型切换，体验极佳"
+        },
+        "ai_product_innovation": {
+          "score": 13,
+          "reason": "Vercel AI SDK 官方旗舰范本，涵盖流式对话与 Artifacts 最佳实践"
+        },
+        "github_popularity": {
+          "score": 7,
+          "reason": "GitHub ★21,064 / ⑂6,781（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "Apache-2.0 协议、代码结构极度规范，AI 应用起步复刻黄金模板"
+        },
+        "recent_activity": {
+          "score": 6,
+          "reason": "最近推送 2026-11-03（近两个月持续维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🤖 AI 产品",
+        "🌐 完整网站",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 52
+    },
+    {
+      "rank": 38,
+      "name": "GrapesJS",
+      "full_name": "GrapesJS/grapesjs",
+      "github_url": "https://github.com/GrapesJS/grapesjs",
+      "stars": 26422,
+      "forks": 4653,
+      "last_updated": "2026-11-13T00:00:00Z",
+      "category": "Vibe Coding / AI Coding",
+      "seed_origin": "Seed: Bolt.new",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: Bolt.new · Direct Visual Web Builder Ecosystem",
+      "one_liner": "2.64 万星开源浏览器端可视化拖拽建站框架，免登录直达深色专业编辑器，支持实时样式面板、图层树与多端响应式预览。",
+      "core_features": [
+        "完整浏览器内可视化网页编辑器：Blocks 拖拽组件库、Style Manager CSS 属性检查器、图层树与源码实时查看",
+        "一键切换 Desktop / Tablet / Mobile 多端响应式画布视口，支持直接导出干净 HTML/CSS",
+        "高度模块化插件体系，可作为 AI 建站产品的「生成后精细可视化编辑层」直接嵌入"
+      ],
+      "tech_stack": [
+        "TypeScript",
+        "JavaScript",
+        "HTML5 / CSS",
+        "Plugin Architecture"
+      ],
+      "live_demo_url": "https://grapesjs.com/demo.html",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/grapesjs.png",
+      "ui_highlights": "经典专业深炭灰 Webflow 风格可视化建站工作台：虚线组件辅助框、顶部极简视口与导出图标条，右侧样式/图层/区块切换面板井然有序。",
+      "interaction_highlights": "实测免登录直达 /demo.html，点击画布内按钮即时唤起蓝色选框与右侧 Style Manager（完整呈现 Classes、Dimension、Typography、Flex 分组），并切换 Tablet 视口验证实时响应式重排！",
+      "ai_capabilities": "无内置模型，但极易与 LLM 组合实现「AI 生成 HTML/CSS → 载入 GrapesJS 画布可视化精修」的混合建站闭环。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "npm install grapesjs  # 或 git clone https://github.com/GrapesJS/grapesjs.git && pnpm install && pnpm start",
+      "license": "BSD-3-Clause",
+      "clone_difficulty": 3,
+      "design_value_score": 8.5,
+      "innovation_value_score": 8.5,
+      "popularity_score": 8,
+      "overall_score": 86,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "grapesjs.com/demo.html 完全免登录即可自由选中、拖拽、修改样式、切换多端视口与查看导出代码（仅在线 Demo 禁用图片上传）。",
+      "verified_interactions": "实测点选画布内 Hover me 按钮打开 Style Manager 核验 CSS 类与 Flexbox 等样式面板，再点击顶部 Tablet 按钮验证画布缩至 832×760 并触发导航栏响应式换行。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 20,
+          "reason": "成熟稳定的深色可视化建站 IDE 界面，样式检查与视口切换清晰高效"
+        },
+        "interaction_innovation": {
+          "score": 17,
+          "reason": "完整的实时 DOM 拖拽、所见即所得 CSS 样式面板与响应式断点击穿体验"
+        },
+        "demo_completeness": {
+          "score": 15,
+          "reason": "免登录直开完整生产级在线网页可视化构建器，零门槛实测全流程"
+        },
+        "ai_product_innovation": {
+          "score": 11,
+          "reason": "可视化建站开源基座，与 AI 代码生成结合可快速搭建自定义 Webflow"
+        },
+        "github_popularity": {
+          "score": 8,
+          "reason": "GitHub ★26,422 / ⑂4,653（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "BSD-3-Clause 协议极度友好，直接 npm 集成即可获得完整拖拽建站能力"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-13（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "🎞️ 交互动效",
+        "🤖 AI 产品",
+        "💻 Vibe Coding",
+        "🌐 完整网站",
+        "🧩 可复用组件",
+        "👀 在线体验",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 52
+    },
+    {
+      "rank": 39,
+      "name": "T3 Code",
+      "full_name": "pingdotgg/t3code",
+      "github_url": "https://github.com/pingdotgg/t3code",
+      "stars": 66726,
+      "forks": 11612,
+      "last_updated": "2026-11-20T00:00:00Z",
+      "category": "Vibe Coding / AI Coding",
+      "seed_origin": "Seed: Bolt.new",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: Bolt.new · Topic: vibe-coding (p1)",
+      "one_liner": "6.67 万星开源多编码智能体控制中心，以极简暗黑三栏工作台统一编排 Claude Code、Codex、Gemini 等并行子代理与 Git Worktree。",
+      "core_features": [
+        "暗黑三栏并行编码控制台：项目会话树（Working/Settled）、多子代理协作线程、Git Worktree/Diff/PR 侧栏",
+        "原生支持 @files、$skills、/commands 指令与实时 Lineage 并行子代理耗时追踪",
+        "一键 Commit / Push / PR 工作流与跨平台桌面客户端（支持 Stable / Nightly 通道）"
+      ],
+      "tech_stack": [
+        "TypeScript",
+        "React",
+        "Electron",
+        "Tailwind CSS",
+        "Git Worktree"
+      ],
+      "live_demo_url": "https://t3.codes/",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/t3code.png",
+      "ui_highlights": "极简线性暗黑工程美学：精细网格背景配多 Agent 悬浮图标，三栏工作台界面信息密度极高却保持令人惊叹的视觉秩序与克制对比度。",
+      "interaction_highlights": "实测官网支持无缝切换简体中文（/zh），进入下载页点击「Nightly 版」通道选项卡整页瞬间变换为紫色星空极光主题并同步更新终端安装指令。",
+      "ai_capabilities": "跨厂商编码智能体统一控制面，并发调度 Claude、Codex、Gemini 等多个子代理在隔离 Git Worktree 中协同编码与自动提交 PR。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/pingdotgg/t3code.git && cd t3code && bun install && bun dev",
+      "license": "MIT",
+      "clone_difficulty": 4,
+      "design_value_score": 9.5,
+      "innovation_value_score": 9.5,
+      "popularity_score": 9,
+      "overall_score": 86,
+      "verification_status": "Live Demo Verified (Auth/API Gate)",
+      "verification_date": "2026-11-20",
+      "access_limitations": "t3.codes 官网展示高清晰三栏工作台界面、支持多语言与 Release Channel 切换交互（无浏览器内在线编码沙盒）；实际操控本地编码代理需下载桌面端或克隆本地运行。",
+      "verified_interactions": "实测通过顶部菜单将语言切至简体中文（/zh），再进入 /zh/download 切换 Nightly 版选项卡验证极光主题切换与 CLI 命令实时变化后返回主界面截图。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 23,
+          "reason": "暗黑三栏多 Agent 控制台 UI 审美极佳，堪称当代 AI 研发工具设计样板"
+        },
+        "interaction_innovation": {
+          "score": 16,
+          "reason": "并发子代理 Lineage 追踪、Git Worktree 隔离与一键 PR 交互直击痛点"
+        },
+        "demo_completeness": {
+          "score": 9,
+          "reason": "官网界面展示高清且支持多语/通道交互，但实操需本地桌面端"
+        },
+        "ai_product_innovation": {
+          "score": 15,
+          "reason": "6.6 万星爆款开源多智能体编码控制面，代表 Vibe Coding 最新交互方向"
+        },
+        "github_popularity": {
+          "score": 9,
+          "reason": "GitHub ★66,726 / ⑂11,612（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 7,
+          "reason": "MIT 协议，多 Agent 会话状态栏与 Git Diff 侧栏设计极具借鉴价值"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-20（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🤖 AI 产品",
+        "💻 Vibe Coding",
+        "🌐 完整网站",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 48
+    },
+    {
+      "rank": 40,
+      "name": "Dify",
+      "full_name": "langgenius/dify",
+      "github_url": "https://github.com/langgenius/dify",
+      "stars": 161539,
+      "forks": 25538,
+      "last_updated": "2026-11-20T05:03:48Z",
+      "category": "AI 产品与应用",
+      "seed_origin": "Seed: LobeChat / LobeHub",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: LobeChat / LobeHub · AI Agent & Workflow Platform Benchmark",
+      "one_liner": "可视化 AI Agent 工作流与 RAG 应用编排平台，提供节点式 Workflow Studio 与全生命周期 LLMOps。",
+      "core_features": [
+        "节点式可视化 Workflow Studio（支持 Iteration、LLM、IF/ELSE、Tavily Search、变量聚合）",
+        "内置 RAG 知识库管道、Agent 工具调用与记忆配置",
+        "多模型接入、插件生态与一键发布/监控"
+      ],
+      "tech_stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Python",
+        "Docker",
+        "Vite"
+      ],
+      "live_demo_url": "https://dify.ai/",
+      "video_demo_url": "https://github.com/user-attachments/assets/dcd086d1-af0f-471b-ae52-1ad2fa040595",
+      "screenshot_path": "dashboard/screenshots/dify.png",
+      "ui_highlights": "明亮清爽的现代工程化视觉语言，深黑标题配高饱和科技蓝主色；Workflow Studio 画布采用清晰的节点卡片层级、颜色编码端口与实时变量检查面板。",
+      "interaction_highlights": "官网能力模块支持 Workflow/Agent/Knowledge Pipeline/Plugins/Publish 5 态选项卡平滑切换，节点拓扑预览清晰呈现分支与循环结构。",
+      "ai_capabilities": "全链路 LLM 编排、多模型路由、可视化 Agent 工具链与知识库检索增强（RAG），支持云端与自托管。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/langgenius/dify.git && cd dify/docker && cp .env.example .env && docker compose up -d",
+      "license": "Apache-2.0 (Dify Modified)",
+      "clone_difficulty": 5,
+      "design_value_score": 9,
+      "innovation_value_score": 10,
+      "popularity_score": 10,
+      "overall_score": 86,
+      "verification_status": "Live Demo Verified (Auth/API Gate)",
+      "verification_date": "2026-11-20",
+      "access_limitations": "官网 dify.ai 与 /workflows 页面可免登录浏览完整节点画布展示及交互选项卡；进入可编辑云端 Workflow Studio（cloud.dify.ai）需登录账号，或通过 Docker 本地自托管。",
+      "verified_interactions": "实测关闭 Cookie 横幅后切换 Workflow ↔ Agent 选项卡验证视图更新，并点击进入 /workflows 专页核验画布展示后返回主视图截图。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 22,
+          "reason": "高辨识度工作流画布信息架构与极佳的节点卡片可读性"
+        },
+        "interaction_innovation": {
+          "score": 17,
+          "reason": "可视化节点编排、分支变量聚合与即时预览体验成熟"
+        },
+        "demo_completeness": {
+          "score": 9,
+          "reason": "官网提供丰富交互选项卡与画布展示，但实时编辑器需登录云端或自托管"
+        },
+        "ai_product_innovation": {
+          "score": 15,
+          "reason": "开源 AI 工作流与 Agent 平台标杆，覆盖 RAG/插件/监控全栈"
+        },
+        "github_popularity": {
+          "score": 10,
+          "reason": "GitHub ★161,539 / ⑂25,538（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 6,
+          "reason": "前后端解耦与节点画布工程实践极佳，但全栈体量庞大复刻门槛高"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-20（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🤖 AI 产品",
+        "🌐 完整网站",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 48
+    },
+    {
+      "rank": 41,
+      "name": "OpenHands",
+      "full_name": "OpenHands/OpenHands",
+      "github_url": "https://github.com/OpenHands/OpenHands",
+      "stars": 93867,
+      "forks": 12565,
+      "last_updated": "2026-11-20T03:06:53Z",
+      "category": "Vibe Coding / AI Coding",
+      "seed_origin": "Seed: Bolt.new",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: Bolt.new · Topic: vibe-coding & AI Coding Agent",
+      "one_liner": "近 9.4 万星开源自主 AI 软件工程与 Agentic Development 平台，支持多后端模型、MCP 与自动化任务流水线。",
+      "core_features": [
+        "端到端自主 AI 编码工作台（对话驱动、仓库分组会话、终端/浏览器/代码编辑器协同）",
+        "内置 Customize 扩展中心（MCP Servers、Skills、Plugins 一站式接入 GitHub/Slack/Linear）",
+        "支持自由切换底层模型、安全沙盒运行时与团队级 Agent Control Plane"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Python",
+        "Docker",
+        "Framer Motion / Motion",
+        "Vite"
+      ],
+      "live_demo_url": "https://www.openhands.dev/",
+      "video_demo_url": "https://github.com/user-attachments/assets/cb6de6f5-ac30-4d04-a76a-b5c259f0c163",
+      "screenshot_path": "dashboard/screenshots/openhands.png",
+      "ui_highlights": "沉稳深色开发者平台视觉，右侧内嵌高仿桌面级 OpenHands 工作台交互视图，左侧仓库会话树与主对话执行步进卡片层次分明。",
+      "interaction_highlights": "实测在官网内嵌的交互式工作台中点击 Customize 切入 MCP Servers 集成面板，并点开 hello-world 仓库下的 Repo Testing 对话核验动作执行进度与总结流。",
+      "ai_capabilities": "全自主编码 Agent：自动阅读代码库、编写测试、修复 Bug、提交 PR、调度 MCP 工具并执行定时自动化工程任务。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "docker run -it --rm -p 3000:3000 ghcr.io/openhands/openhands:latest  # 详细配置见仓库 README",
+      "license": "MIT",
+      "clone_difficulty": 5,
+      "design_value_score": 8.5,
+      "innovation_value_score": 10,
+      "popularity_score": 9,
+      "overall_score": 86,
+      "verification_status": "Live Demo Verified (Auth/API Gate)",
+      "verification_date": "2026-11-20",
+      "access_limitations": "官网内嵌可交互点击的 OpenHands 工作台模拟界面（右下角存在跨源 HubSpot 聊天浮窗）；实际连接仓库运行沙盒编码需 Docker 自托管或注册云端账号。",
+      "verified_interactions": "实测在首屏内嵌工作台点击左侧 Customize 切换至 MCP Servers/Skills/Plugins 面板，再点击 hello-world 下的 Repo Testing 查看完整 2/2 步完成态对话流。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 21,
+          "reason": "专业深色 AI 研发工作台布局，会话树与执行步进反馈直观"
+        },
+        "interaction_innovation": {
+          "score": 17,
+          "reason": "官网直接内嵌可点选切换的 Agent 沙盒工作台原型"
+        },
+        "demo_completeness": {
+          "score": 10,
+          "reason": "免登录可操作交互式工作台模拟界面，真机执行需 Docker/云端"
+        },
+        "ai_product_innovation": {
+          "score": 15,
+          "reason": "开源自主 AI 软件工程赛道星标冠军，定义 Agentic Dev 架构"
+        },
+        "github_popularity": {
+          "score": 9,
+          "reason": "GitHub ★93,867 / ⑂12,565（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 7,
+          "reason": "MIT 协议，研究编码智能体 UI、沙盒调度与 MCP 集成的必看标杆"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-20（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "🎞️ 交互动效",
+        "🤖 AI 产品",
+        "💻 Vibe Coding",
+        "🌐 完整网站",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 48
+    },
+    {
+      "rank": 42,
+      "name": "Langfuse",
+      "full_name": "langfuse/langfuse",
+      "github_url": "https://github.com/langfuse/langfuse",
+      "stars": 37647,
+      "forks": 4271,
+      "last_updated": "2026-11-20T00:31:11Z",
+      "category": "AI 产品与应用",
+      "seed_origin": "Seed: LobeChat / LobeHub",
+      "is_designated_seed": false,
+      "discovery_source": "Step 1 Query: open source saas & AI Agent Observability Ecosystem",
+      "one_liner": "开源 AI 工程与 Agent 可观测性工作台，提供嵌套链路追踪、Prompt Playground、评测集与 AI Gateway。",
+      "core_features": [
+        "OpenTelemetry 原生 LLM/Agent 嵌套 Span 追踪、耗时与 Token 成本分析",
+        "可视化 Prompt 版本管理、交互式模型对比 Playground 与人工/自动标注",
+        "内置 5 个可体验示例 AI 应用（Q&A/语音/生图/情感分析/小游戏）直连追踪演示"
+      ],
+      "tech_stack": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Docker",
+        "PostgreSQL",
+        "LangChain / LangGraph"
+      ],
+      "live_demo_url": "https://langfuse.com/docs/demo",
+      "video_demo_url": "https://github.com/user-attachments/assets/0fad3dee-f3ad-423c-9f0d-7ccd0f26cc2d",
+      "screenshot_path": "dashboard/screenshots/langfuse.png",
+      "ui_highlights": "精密工程师风网格浅色界面配等宽字体数据排版；核心 Observability 视图以树状时间轴清晰拆解嵌套 Span、错误徽章、耗时条与精确美元成本。",
+      "interaction_highlights": "/docs/demo 提供 5 个内置 AI 应用选项卡实时切换交互，主站提供 7 大核心功能模块（Observability、Playground、Evaluation 等）即时切换预览。",
+      "ai_capabilities": "面向生产级 AI Agent 的全链路可观测、LLM-as-a-Judge 自动评测、数据集构建与多模型 Prompt 调优。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone --depth=1 https://github.com/langfuse/langfuse.git && cd langfuse && docker compose up",
+      "license": "MIT",
+      "clone_difficulty": 4,
+      "design_value_score": 8.5,
+      "innovation_value_score": 9,
+      "popularity_score": 8,
+      "overall_score": 85,
+      "verification_status": "Live Demo Verified (Auth/API Gate)",
+      "verification_date": "2026-11-20",
+      "access_limitations": "/docs/demo 的 5 个示例 AI 小应用与主站 7 面板界面预览均可免登录交互；进入完整云端示例项目控制台（cloud.langfuse.com/demo）需区域登录或自托管。",
+      "verified_interactions": "实测在 /docs/demo 依次切换 Q&A chatbot、Voice agent、Image generator、Sentiment、Rock paper scissors 5 个 Demo 选项卡，并在主站切换 Observability ↔ Playground 界面预览。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 21,
+          "reason": "高信息密度开发工具 UI 典范，复杂 Trace 树与成本数据一目了然"
+        },
+        "interaction_innovation": {
+          "score": 16,
+          "reason": "用 5 个实时小应用反向演示可观测链路，交互引导设计巧妙"
+        },
+        "demo_completeness": {
+          "score": 12,
+          "reason": "公开文档页直接内置 5 个可交互示例应用，仅云控制台需登录"
+        },
+        "ai_product_innovation": {
+          "score": 14,
+          "reason": "开源 LLMOps 与 Agent 评测事实标准，MIT 许可社区活跃"
+        },
+        "github_popularity": {
+          "score": 8,
+          "reason": "GitHub ★37,647 / ⑂4,271（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 7,
+          "reason": "MIT 协议 + Docker Compose 一键启动，高密度 B 端 AI 后台极佳范本"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-20（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "🤖 AI 产品",
+        "🌐 完整网站",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 49
+    },
+    {
+      "rank": 43,
+      "name": "Cloudflare VibeSDK",
+      "full_name": "cloudflare/vibesdk",
+      "github_url": "https://github.com/cloudflare/vibesdk",
+      "stars": 5480,
+      "forks": 1285,
+      "last_updated": "2026-10-22T01:20:01Z",
+      "category": "Vibe Coding / AI Coding",
+      "seed_origin": "Seed: Bolt.new",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: Bolt.new · Query: vibe coding / AI app builder platform",
+      "one_liner": "Cloudflare 官方开源的全栈 Vibe Coding 平台底座，教你从零搭建自己的「一句话生成并部署应用」AI 建站平台。",
+      "core_features": [
+        "完整开源的 Prompt-to-App 生成与实时隔离沙盒预览平台（基于 Cloudflare Workers & Sandboxes）",
+        "内置 2,000+ 社区生成应用画廊（支持 Recent / Popular / Trending / Starred 多维浏览）",
+        "支持上传参考图辅助生成、实时流式代码写入与一键边缘部署"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Cloudflare Workers",
+        "Vite",
+        "Framer Motion / Motion",
+        "Radix UI"
+      ],
+      "live_demo_url": "https://build.cloudflare.dev/",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/cloudflare_vibesdk.png",
+      "ui_highlights": "极简温暖的暖白与 Cloudflare 点阵橙视觉，居中「What should we BUILD today?」点阵字体标题配合圆角输入栏与三栏社区作品画廊，克制而有活力。",
+      "interaction_highlights": "实测进入 Discover 社区画廊切换 Trending 排序流畅浏览 2,024 个社区生成应用，返回首页在 Prompt 框输入需求即时点亮橙色发送按钮。",
+      "ai_capabilities": "端到端全栈 AI 应用生成、多模态截图参考、实时沙盒纠错修复与边缘云一键发布流水线。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/cloudflare/vibesdk.git && cd vibesdk && npm install && npm run dev",
+      "license": "MIT",
+      "clone_difficulty": 3,
+      "design_value_score": 8.5,
+      "innovation_value_score": 9.5,
+      "popularity_score": 6,
+      "overall_score": 84,
+      "verification_status": "Live Demo Verified (Auth/API Gate)",
+      "verification_date": "2026-11-20",
+      "access_limitations": "build.cloudflare.dev 可免登录浏览 2,024 个社区生成作品、切换筛选排序并在首页测试提示词输入；实际提交生成并保存构建需点击 Sign In。",
+      "verified_interactions": "实测点击侧栏 Discover 进入社区应用画廊并切换至 Trending 排序查看 20 张热门作品卡片，随后点击 New build 返回首页输入需求验证发送按钮即时激活。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 21,
+          "reason": "点阵橙色品牌字体 + 极简建站输入框与社区画廊视觉清爽现代"
+        },
+        "interaction_innovation": {
+          "score": 16,
+          "reason": "将 AI 建站入口与 2,000+ 社区作品发现流自然融为一体"
+        },
+        "demo_completeness": {
+          "score": 12,
+          "reason": "免登录可深度浏览社区画廊并操作界面，仅触发云端生成需登录"
+        },
+        "ai_product_innovation": {
+          "score": 15,
+          "reason": "大厂级完整开源「Vibe Coding 平台模板」，涵盖沙盒与边缘部署全栈"
+        },
+        "github_popularity": {
+          "score": 6,
+          "reason": "GitHub ★5,480 / ⑂1,285（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 8,
+          "reason": "MIT 协议，想自建专属 AI 建站 SaaS 产品的最高价值工程蓝本"
+        },
+        "recent_activity": {
+          "score": 6,
+          "reason": "最近推送 2026-10-22（近两个月持续维护）"
+        }
+      },
+      "inspiration_tags": [
+        "🎞️ 交互动效",
+        "💻 Vibe Coding",
+        "🌐 完整网站"
+      ],
+      "visual_inspiration_score": 49
+    },
+    {
+      "rank": 44,
+      "name": "AionUi",
+      "full_name": "iOfficeAI/AionUi",
+      "github_url": "https://github.com/iOfficeAI/AionUi",
+      "stars": 34395,
+      "forks": 3599,
+      "last_updated": "2026-11-05T05:31:20Z",
+      "category": "AI 产品与应用",
+      "seed_origin": "Seed: LobeChat / LobeHub",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: LobeChat / LobeHub · Query: ai assistant desktop (p1)",
+      "one_liner": "面向 Claude Code、Codex、Gemini CLI 等 20+ CLI Agent 的开源 24/7 多智能体协作可视化桌面/Web 界面。",
+      "core_features": [
+        "自动探测本机 20+ 主流 CLI Coding Agent，提供统一图形化工作台与技能市场",
+        "三栏式 Multi-Agent Cowork 协同视图（PM + Dev + QA 实时分工与产物预览）",
+        "支持定时任务、多助手角色卡片（PPT/Excel/UI 设计）与远程访问"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Electron",
+        "Electron / Tauri"
+      ],
+      "live_demo_url": "https://www.aionui.com/en",
+      "video_demo_url": "https://www.youtube.com/watch?v=vWxE6VO9TKo",
+      "screenshot_path": "dashboard/screenshots/aionui.png",
+      "ui_highlights": "浅色柔和薰衣草光晕背景配精致 macOS 桌面应用模拟框架，三栏多 Agent 协作视图中不同角色采用独立状态指示灯与文件产物卡片，层次清晰。",
+      "interaction_highlights": "官网自带可交互的模拟桌面工作台，支持中英无缝切换并点击 TEAM 预设切入「Website Redesign · 3 agents」三栏协作视图。",
+      "ai_capabilities": "将命令行型 AI Agent（Claude Code、Codex、Gemini CLI 等）编排为可视化的多角色协同团队，支持跨模型分工。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/iOfficeAI/AionUi.git && cd AionUi && npm install && npm run dev",
+      "license": "Apache-2.0",
+      "clone_difficulty": 3,
+      "design_value_score": 8.5,
+      "innovation_value_score": 9,
+      "popularity_score": 8,
+      "overall_score": 84,
+      "verification_status": "Live Demo Verified (Auth/API Gate)",
+      "verification_date": "2026-11-20",
+      "access_limitations": "官网提供可点击切换的模拟桌面工作台预览（部分预设项禁用）；真实驱动本地 CLI Agent 需下载桌面端或本地运行源码。",
+      "verified_interactions": "实测通过顶部菜单将语言从简体中文切换为 English，并点击模拟工作台左侧 TEAM 下的 Website Redesign 切入 PM/Dev/QA 三栏协同界面。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 21,
+          "reason": "把复杂多 Agent 协同状态浓缩进清晰直观的三栏协作界面"
+        },
+        "interaction_innovation": {
+          "score": 17,
+          "reason": "官网内置交互式产品模拟框，直观演示多 Agent 角色接力与产物预览"
+        },
+        "demo_completeness": {
+          "score": 10,
+          "reason": "官网具备可操作模拟界面，真实运行需本地桌面端及 CLI Agent"
+        },
+        "ai_product_innovation": {
+          "score": 14,
+          "reason": "精准切中 CLI Agent 图形化与多模型协同刚需，3.4 万星社区爆发"
+        },
+        "github_popularity": {
+          "score": 8,
+          "reason": "GitHub ★34,395 / ⑂3,599（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 7,
+          "reason": "Apache-2.0 协议 + React/Vite/Electron 栈，很适合作为多 Agent UI 蓝本"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-05（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "🎞️ 交互动效",
+        "🤖 AI 产品",
+        "🌐 完整网站",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 48
+    },
+    {
+      "rank": 45,
+      "name": "Open WebUI",
+      "full_name": "open-webui/open-webui",
+      "github_url": "https://github.com/open-webui/open-webui",
+      "stars": 159116,
+      "forks": 23119,
+      "last_updated": "2026-11-19T15:38:22Z",
+      "category": "AI 产品与应用",
+      "seed_origin": "Seed: LobeChat / LobeHub",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: LobeChat / LobeHub · Query: llm web ui & multi-model chat peer",
+      "one_liner": "最受欢迎的自托管多模态 AI 对话与本地模型工作台，原生支持 Ollama、OpenAI 兼容 API 与 Open Terminal。",
+      "core_features": [
+        "统一管理本地 Ollama 与多云 LLM 接口的现代化 Web 对话界面",
+        "内置 RAG 文档问答、工具调用、多模态输入及分屏 Open Terminal 能力",
+        "完善的权限管理、提示词库与 pip / uvx / Docker 极速部署"
+      ],
+      "tech_stack": [
+        "SvelteKit",
+        "TypeScript",
+        "Tailwind CSS",
+        "Python",
+        "Docker",
+        "Three.js",
+        "Svelte / SvelteKit"
+      ],
+      "live_demo_url": "https://openwebui.com/open-terminal",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/open_webui.png",
+      "ui_highlights": "官网采用极简杂志风留白排版与油画插画；Open WebUI 产品本体提供高精致度深色聊天工作台，左侧窄图标栏配主对话区与右侧实时终端/文件分屏。",
+      "interaction_highlights": "官网部署指引支持 pip/Docker 安装选项卡即时切换，产品端支持流式工具调用展示、Open Terminal 一键开关与分屏文件预览。",
+      "ai_capabilities": "支持本地离线大模型（Ollama）与全主流商业 API、函数调用、知识库 RAG、语音与图像多模态交互。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "pip install open-webui && open-webui serve  # 或 docker run -p 3000:8080 ghcr.io/open-webui/open-webui:main",
+      "license": "BSD-3-Clause",
+      "clone_difficulty": 4,
+      "design_value_score": 8.5,
+      "innovation_value_score": 9,
+      "popularity_score": 10,
+      "overall_score": 84,
+      "verification_status": "Live Demo Verified (Auth/API Gate)",
+      "verification_date": "2026-11-20",
+      "access_limitations": "openwebui.com 仅提供产品展示与社区门户（首页 hero 视频存在 ERR_ABORTED，已切至 /open-terminal 核验高清水印分屏 UI）；完整聊天工作台需本地自托管并配置 Ollama 或 API Key。",
+      "verified_interactions": "实测关闭 Cookie 提示、在 Get started 区块切换 pip → Docker 安装指令选项卡，并跳转 /open-terminal 核验聊天+终端分屏界面。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 21,
+          "reason": "经典高完成度深色 AI 工作台布局，兼顾对话效率与终端分屏美学"
+        },
+        "interaction_innovation": {
+          "score": 16,
+          "reason": "对话流与终端/预览分屏联动、模型热切换体验流畅"
+        },
+        "demo_completeness": {
+          "score": 9,
+          "reason": "官网可交互预览界面但无免部署在线沙盒，需本地运行或登录社区"
+        },
+        "ai_product_innovation": {
+          "score": 14,
+          "reason": "本地优先多模型 AI 工作台生态领导者，BSD-3-Clause 极度友好"
+        },
+        "github_popularity": {
+          "score": 10,
+          "reason": "GitHub ★159,116 / ⑂23,119（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 7,
+          "reason": "BSD-3-Clause 许可 + SvelteKit/Python 架构清晰，非常适合二次开发"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-19（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "🧊 3D / WebGL",
+        "🤖 AI 产品",
+        "🌐 完整网站",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 46
+    },
+    {
+      "rank": 46,
+      "name": "holaOS",
+      "full_name": "holaboss-ai/holaOS",
+      "github_url": "https://github.com/holaboss-ai/holaOS",
+      "stars": 11363,
+      "forks": 724,
+      "last_updated": "2026-11-15T17:59:58Z",
+      "category": "AI 产品与应用",
+      "seed_origin": "Seed: LobeChat / LobeHub",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: LobeChat / LobeHub · Cross-search ai agent workspace",
+      "one_liner": "开源 Agent-Native 企业协作工作空间与 HolaHub 社区，免登录可浏览可运行的多轮 Agent 配方、Skills 与 MCP 市场。",
+      "core_features": [
+        "三栏式 HolaHub 社区工作台：多轮 Agent Recipes 动态流、搜索栏、明暗切换与分类市场",
+        "内置插画风 Skills、100+ 企业应用集成（Notion / Figma / GitHub / draw.io）与 MCP Servers 目录",
+        "支持 BYOK 自带模型、安全沙盒运行时与自定义 App Builder SDK"
+      ],
+      "tech_stack": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Sandbox Runtime",
+        "MCP"
+      ],
+      "live_demo_url": "https://hub.holaboss.ai/",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/holaos.png",
+      "ui_highlights": "温暖清新的三栏社区工作台配合定制手绘插画徽标，多轮 Agent 配方卡片与弹出式对话线程弹窗阅读体验非常舒适。",
+      "interaction_highlights": "实测免登录在 hub.holaboss.ai 切换至 Marketplace 并点击 Apps 分类丝滑锚点定位，返回首页点开「Data Storyteller」4 轮完整 Agent 执行线程弹窗！",
+      "ai_capabilities": "多轮 Agent 配方沉淀与复用、企业系统连接器（100+ 集成）、沙盒工具执行与 MCP 生态。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/holaboss-ai/holaOS.git && cd holaOS && pnpm install && pnpm dev",
+      "license": "Apache-2.0 (Modified)",
+      "clone_difficulty": 4,
+      "design_value_score": 9,
+      "innovation_value_score": 9,
+      "popularity_score": 6,
+      "overall_score": 83,
+      "verification_status": "Live Demo Verified",
+      "verification_date": "2026-11-20",
+      "access_limitations": "hub.holaboss.ai 完整社区配方流、4 轮真实对话详情弹窗与 Skills/Apps/MCP 市场均免登录可浏览交互；仅发布与收藏配方需登录。",
+      "verified_interactions": "实测由 holaos.ai 进入 hub.holaboss.ai，点击侧栏 Marketplace 并筛选 Apps 列表，再返回首页点开 4 turns Read all 核验完整多轮 Agent 线程弹窗。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 21,
+          "reason": "温暖明快的社区工作台界面与定制插画市场卡片质感突出"
+        },
+        "interaction_innovation": {
+          "score": 16,
+          "reason": "将 Agent 多轮运行过程封装为可浏览、可复用的 Recipe 社区流"
+        },
+        "demo_completeness": {
+          "score": 13,
+          "reason": "免登录直达真实运行的 HolaHub Web 应用、市场与多轮线程查看"
+        },
+        "ai_product_innovation": {
+          "score": 13,
+          "reason": "融合 Agent 桌面工作台、沙盒与开放配方社区的创新生态"
+        },
+        "github_popularity": {
+          "score": 6,
+          "reason": "GitHub ★11,363 / ⑂724（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 7,
+          "reason": "Apache-2.0（修改版）TypeScript 全栈，社区配方型 AI 产品好范本"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-15（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🤖 AI 产品",
+        "🌐 完整网站",
+        "👀 在线体验"
+      ],
+      "visual_inspiration_score": 50
+    },
+    {
+      "rank": 47,
+      "name": "InsForge",
+      "full_name": "InsForge/InsForge",
+      "github_url": "https://github.com/InsForge/InsForge",
+      "stars": 13347,
+      "forks": 1252,
+      "last_updated": "2026-11-19T20:42:02Z",
+      "category": "AI 产品与应用",
+      "seed_origin": "Organic Discovery",
+      "is_designated_seed": false,
+      "discovery_source": "Step 1 Query: ai agent app (p1)",
+      "one_liner": "专为 Coding Agent 设计的开源全栈后端平台，首创 Human / Agent 双视图网站交互范式。",
+      "core_features": [
+        "为 Cursor / Claude Code / Codex 等编码智能体提供 Postgres、鉴权、存储、边缘函数与向量库",
+        "支持 Agent 安全预览分支（Preview Branches）与统一模型网关",
+        "官网提供极具创意的「HUMAN | AGENT」双模式实时切换视图"
+      ],
+      "tech_stack": [
+        "Next.js",
+        "TypeScript",
+        "Vite",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "live_demo_url": "https://insforge.dev/",
+      "video_demo_url": "https://github.com/user-attachments/assets/345efbc6-ca63-4189-bde0-12ef3bda561b",
+      "screenshot_path": "dashboard/screenshots/insforge.png",
+      "ui_highlights": "纯黑网格极客画布搭配薄荷绿点缀与像素风吉祥物，Bento 能力矩阵干净利落，在众多开发者工具中具有极强视觉辨识度。",
+      "interaction_highlights": "底部悬浮「HUMAN | AGENT」模式切换器极具巧思：切至 AGENT 模式后整站瞬间化身为机器可读的深色等宽 Markdown / llms.txt 概览并支持一键复制。",
+      "ai_capabilities": "面向 Agentic Coding 的全栈后端基建、Model Gateway、向量检索与安全沙盒分支管理。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/InsForge/InsForge.git && cd InsForge && npm install && npm run dev",
+      "license": "Apache-2.0",
+      "clone_difficulty": 3,
+      "design_value_score": 9,
+      "innovation_value_score": 9,
+      "popularity_score": 7,
+      "overall_score": 83,
+      "verification_status": "Live Demo Verified (Auth/API Gate)",
+      "verification_date": "2026-11-20",
+      "access_limitations": "官网全部交互展示、HUMAN/AGENT 双视图切换与 FAQ 均免登录体验；云端项目控制台需注册登录或自托管源码。",
+      "verified_interactions": "实测点击底部悬浮 View mode 由 HUMAN 切换至 AGENT 验证整站实时渲染为 Markdown 机器视图并切回，同时展开 FAQ 折叠项。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 22,
+          "reason": "纯黑网格 + 薄荷绿极客美学与像素吉祥物细节极具记忆点"
+        },
+        "interaction_innovation": {
+          "score": 17,
+          "reason": "HUMAN | AGENT 双态网站视图切换为 AI 时代 Web 设计提供绝佳范式"
+        },
+        "demo_completeness": {
+          "score": 9,
+          "reason": "官网交互范式极具启发但实际后端控制台需登录或本地部署"
+        },
+        "ai_product_innovation": {
+          "score": 14,
+          "reason": "精准定位 Agent-Native 后端基础设施，切中 AI Coding 核心痛点"
+        },
+        "github_popularity": {
+          "score": 7,
+          "reason": "GitHub ★13,347 / ⑂1,252（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 7,
+          "reason": "Apache-2.0 协议，全栈架构与双态前端设计极适合作为参考"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-19（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🤖 AI 产品",
+        "💻 Vibe Coding",
+        "🌐 完整网站"
+      ],
+      "visual_inspiration_score": 48
+    },
+    {
+      "rank": 48,
+      "name": "Cherry Studio",
+      "full_name": "CherryHQ/cherry-studio",
+      "github_url": "https://github.com/CherryHQ/cherry-studio",
+      "stars": 53674,
+      "forks": 5241,
+      "last_updated": "2026-11-20T06:30:39Z",
+      "category": "AI 产品与应用",
+      "seed_origin": "Seed: LobeChat / LobeHub",
+      "is_designated_seed": false,
+      "discovery_source": "Seed: LobeChat / LobeHub · Ecosystem peer Cherry Studio",
+      "one_liner": "5.3 万星全能开源多模型 AI 桌面工作站，聚合 50+ 厂商 300+ 模型、知识库、生图、MCP 与内联 Mermaid 图表。",
+      "core_features": [
+        "五合一工作站界面：Agent、AI Chat、AI Images、Knowledge Base 与 Providers 统一管理",
+        "原生支持 300+ 云端与本地 Ollama/LM Studio 模型、MCP、Skills、OCR 与 Mermaid 甘特图渲染",
+        "跨 macOS / Windows / Linux / 移动端覆盖，支持多助手预设与明暗双主题"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "Electron",
+        "Tailwind CSS",
+        "MCP",
+        "Framer Motion / Motion",
+        "Radix UI"
+      ],
+      "live_demo_url": "https://cherryai.com/",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/cherry_studio.png",
+      "ui_highlights": "细腻清透的原生级桌面工作站 UI，左侧助手与功能图标栏、对话内联 Mermaid 甘特图渲染与高度规整的多厂商模型配置面板质感极佳。",
+      "interaction_highlights": "官网内置 5 态 macOS 桌面工作站交互选项卡（Agent / AI Chat / AI Images / Knowledge Base / Providers），点击切换流畅预览各核心界面。",
+      "ai_capabilities": "统一接入 50+ 模型服务商、本地知识库 RAG、多模态图像生成、MCP 工具调用与多智能体对话。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/CherryHQ/cherry-studio.git && cd cherry-studio && yarn install && yarn dev",
+      "license": "AGPL-3.0",
+      "clone_difficulty": 4,
+      "design_value_score": 9,
+      "innovation_value_score": 9,
+      "popularity_score": 9,
+      "overall_score": 83,
+      "verification_status": "Live Demo Verified (Auth/API Gate)",
+      "verification_date": "2026-11-20",
+      "access_limitations": "cherryai.com 提供 5 态高分辨率桌面工作站交互选项卡预览；实际对话与模型调用需下载客户端或本地源码运行并配置模型 API/Ollama。",
+      "verified_interactions": "实测在 5 态工作站展板中依次点击 AI Chat（核验多助手聊天与 Mermaid 甘特图）及 Providers（核验 Model Provider/MCP/Skills/OCR 设置界面）。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 22,
+          "reason": "高完成度桌面 AI 工作站视觉设计，设置面板与对话排版均很精致"
+        },
+        "interaction_innovation": {
+          "score": 15,
+          "reason": "多模型/知识库/生图/MCP 一体化工作流整合顺畅"
+        },
+        "demo_completeness": {
+          "score": 9,
+          "reason": "官网提供 5 态高清交互预览选项卡，真机操作需安装桌面端"
+        },
+        "ai_product_innovation": {
+          "score": 14,
+          "reason": "LobeHub 生态最强开源桌面级竞品之一，覆盖 300+ 模型"
+        },
+        "github_popularity": {
+          "score": 9,
+          "reason": "GitHub ★53,674 / ⑂5,241（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 7,
+          "reason": "React + Electron 架构完善，多厂商适配层设计极具参考意义"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-20（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "🤖 AI 产品",
+        "🌐 完整网站",
+        "🔥 高热度"
+      ],
+      "visual_inspiration_score": 46
+    },
+    {
+      "rank": 49,
+      "name": "Bolt.new",
+      "full_name": "stackblitz/bolt.new",
+      "github_url": "https://github.com/stackblitz/bolt.new",
+      "stars": 16606,
+      "forks": 14844,
+      "last_updated": "2024-12-17T00:00:00Z",
+      "category": "Vibe Coding / AI Coding",
+      "seed_origin": "Seed: Bolt.new",
+      "is_designated_seed": true,
+      "discovery_source": "Designated Seed #3: stackblitz/bolt.new (Direct Audit)",
+      "one_liner": "开创浏览器 WebContainers 全栈 AI 建站范式的指定种子项目（MIT 开源 1.48 万次 Fork），一句话生成、运行并部署完整应用。",
+      "core_features": [
+        "首创基于 WebContainers 的浏览器内全栈 Node.js 环境 + AI 流式代码生成 + 实时预览",
+        "官网提供 Website / App / Prototype / Slides 四类意图快捷卡片与 Figma / GitHub 一键导入",
+        "MIT 开源代码衍生出庞大社区生态（14,844 Forks，含活跃社区续作 stackblitz-labs/bolt.diy）"
+      ],
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "Remix",
+        "WebContainers",
+        "Tailwind CSS",
+        "Framer Motion / Motion",
+        "Radix UI"
+      ],
+      "live_demo_url": "https://bolt.new/",
+      "video_demo_url": "Unknown",
+      "screenshot_path": "dashboard/screenshots/bolt_new.png",
+      "ui_highlights": "极具代表性的暗夜电光钴蓝氛围光晕主视觉，居中「What will you build today?」大标题配圆角沉浸式提示框与意图快捷卡片，已成为 AI 建站产品视觉原型。",
+      "interaction_highlights": "实测在 bolt.new 点击 Website 快捷卡片即时插入意图标签并聚焦输入框，输入需求后点亮蓝色 Build now 按钮（提交时弹出登录窗，已如实记录额度限制）。",
+      "ai_capabilities": "自然语言全栈前后端代码生成、错误自愈修复、Figma 设计稿导入转代码与一体化云端部署。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/stackblitz/bolt.new.git && cd bolt.new && pnpm install && pnpm run dev  # 活跃开源续作见 stackblitz-labs/bolt.diy",
+      "license": "MIT",
+      "clone_difficulty": 3,
+      "design_value_score": 9.5,
+      "innovation_value_score": 10,
+      "popularity_score": 7,
+      "overall_score": 81,
+      "verification_status": "Live Demo Verified (Auth/API Gate)",
+      "verification_date": "2026-11-20",
+      "access_limitations": "核验披露两项关键事实：(1) 官网 bolt.new 界面可免登录交互，但点击 Build now 提交生成会触发账号登录弹窗（Free 套餐含每日 300K / 每月 1M Tokens，Pro $25/月）；(2) 公开 GitHub 仓库 stackblitz/bolt.new 最近一次推送停留在 2024-12-17，社区活跃开源维护已延续至 stackblitz-labs/bolt.diy。",
+      "verified_interactions": "实测点击 Website 卡片验证蓝色边框激活与输入框意图芯片插入，输入设计需求验证 Build now 按钮点亮，点击后核验登录弹窗触发并关闭；另核查 /pricing 免费与 Pro 额度。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 22,
+          "reason": "电光蓝暗黑氛围光晕与沉浸式单框入口定义了一代 AI 建站产品审美"
+        },
+        "interaction_innovation": {
+          "score": 17,
+          "reason": "浏览器内 WebContainers 实时安装依赖+运行全栈预览交互具有里程碑意义"
+        },
+        "demo_completeness": {
+          "score": 10,
+          "reason": "官网可实测意图卡片与输入交互，但触发生成需登录账号（免费档有日/月 Token 上限）"
+        },
+        "ai_product_innovation": {
+          "score": 15,
+          "reason": "Vibe Coding 赛道开山标杆，MIT 源码获 1.48 万次 Fork 衍生整个生态"
+        },
+        "github_popularity": {
+          "score": 7,
+          "reason": "GitHub ★16,606 / ⑂14,844（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 7,
+          "reason": "MIT 协议源码极其经典（但需注意官方主仓自 2024-12 暂停更新，二开建议对照 bolt.diy）"
+        },
+        "recent_activity": {
+          "score": 3,
+          "reason": "最近推送 2024-12-17（公开仓提交停滞或进入稳定期，已如实扣减活跃分）"
+        }
+      },
+      "inspiration_tags": [
+        "✨ 炫酷 UI",
+        "🎞️ 交互动效",
+        "💻 Vibe Coding",
+        "🌐 完整网站"
+      ],
+      "visual_inspiration_score": 49
+    },
+    {
+      "rank": 50,
+      "name": "Windmill",
+      "full_name": "windmill-labs/windmill",
+      "github_url": "https://github.com/windmill-labs/windmill",
+      "stars": 18647,
+      "forks": 1168,
+      "last_updated": "2026-11-19T22:07:59Z",
+      "category": "AI 产品与应用",
+      "seed_origin": "Organic Discovery",
+      "is_designated_seed": false,
+      "discovery_source": "Step 1 Query: ai agent app (p1)",
+      "one_liner": "代码优先的开源工作流、内部应用与 AI Agent 编排平台，支持自动生成表单 UI 与高性能 DAG 调度。",
+      "core_features": [
+        "将 Python/TypeScript/Go/Bash 脚本秒变带自动生成 UI 的工作流与内部应用",
+        "可视化 DAG 分支工作流编排与实时单步执行追踪",
+        "支持 AI Agent 编排、Kafka/Webhook/Cron 触发器与极速自托管"
+      ],
+      "tech_stack": [
+        "Svelte",
+        "TypeScript",
+        "Tailwind CSS",
+        "Rust",
+        "Docker",
+        "Svelte / SvelteKit",
+        "Vite"
+      ],
+      "live_demo_url": "https://www.windmill.dev/",
+      "video_demo_url": "https://github.com/user-attachments/assets/d80de1d9-64de-4d89-aacd-6df23fa81fc4",
+      "screenshot_path": "dashboard/screenshots/windmill.png",
+      "ui_highlights": "清新高对比浅色开发者美学：等轴测分层架构图直观展示触发器/UI/流/脚本/Worker 五层模型，右侧代码+DAG 双联预览极具工程美感。",
+      "interaction_highlights": "实测官网内置真实可运行的 DAG 工作流模拟器：切换 Workflows 选项卡并点击 Run，节点逐级点亮绿色通过徽章并在 2.3s 输出结构化 JSON 结果。",
+      "ai_capabilities": "支持代码优先的 AI Agent 工作流节点、AI 辅助生成内部应用 UI 与自动化运维脚本。",
+      "supports_local_deploy": true,
+      "install_and_run_commands": "git clone https://github.com/windmill-labs/windmill.git && cd windmill && docker compose up -d",
+      "license": "Apache-2.0",
+      "clone_difficulty": 4,
+      "design_value_score": 8.5,
+      "innovation_value_score": 9,
+      "popularity_score": 7,
+      "overall_score": 81,
+      "verification_status": "Live Demo Verified (Auth/API Gate)",
+      "verification_date": "2026-11-20",
+      "access_limitations": "官网提供可真实触发步进动效的 DAG 运行模拟预览；创建与部署真实工作流需登录 Windmill Cloud 或 3 分钟 Docker 自托管。",
+      "verified_interactions": "实测在 Kinds of software 切换 Scripts → Workflows 展示 YAML/Python 与 DAG 视图，并点击 Run 观察 6 个节点逐级高亮完成并输出 JSON 结果。",
+      "score_breakdown": {
+        "ui_ux_design": {
+          "score": 21,
+          "reason": "极佳的等轴测系统架构图与代码/DAG 双栏联动视觉设计"
+        },
+        "interaction_innovation": {
+          "score": 17,
+          "reason": "官网内嵌一步式可运行 DAG 模拟器，直观展现执行状态与耗时"
+        },
+        "demo_completeness": {
+          "score": 10,
+          "reason": "免登录即可交互运行工作流模拟预览，完整编辑器需登录或自托管"
+        },
+        "ai_product_innovation": {
+          "score": 13,
+          "reason": "以脚本代码为源自动生成 UI 与工作流，兼顾开发控制力与 AI 编排"
+        },
+        "github_popularity": {
+          "score": 7,
+          "reason": "GitHub ★18,647 / ⑂1,168（视觉优先模型下热度权重降为 10%，避免纯 Star 挤压精品交互项目）"
+        },
+        "clone_learning_value": {
+          "score": 6,
+          "reason": "Svelte + Rust 高性能架构与自动表单生成设计极具工程参考价值"
+        },
+        "recent_activity": {
+          "score": 7,
+          "reason": "最近推送 2026-11-19（两周内高频维护）"
+        }
+      },
+      "inspiration_tags": [
+        "🎞️ 交互动效",
+        "🤖 AI 产品",
+        "🌐 完整网站"
+      ],
+      "visual_inspiration_score": 48
+    }
+  ]
+}

@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<title>Kimi 2026 · Attention Residuals 极简跨层注意力可视化</title>
+<style>
+  @font-face {
+    font-family: "FusionPixel";
+    src: url("./fonts/fusion-pixel-12px-mono-zh-hans.otf") format("opentype");
+    font-display: swap;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 100%; height: 100%; height: 100dvh;
+    background: #000000; color: #FFFFFF;
+    font-family: "PingFang SC", -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow: hidden; user-select: none; -webkit-user-select: none;
+    -webkit-font-smoothing: antialiased;
+  }
+  #shell {
+    position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh;
+    background: #030303; overflow: hidden;
+  }
+  #stage {
+    position: absolute; left: 50%; top: 50%;
+    width: 1080px; height: 1440px;
+    background: #000000; overflow: hidden;
+    transform-origin: center center;
+    will-change: transform;
+  }
+  #shell.framed #stage {
+    border: 1px solid #222222;
+    box-shadow: 0 32px 96px rgba(0,0,0,0.94);
+  }
+  .px { font-family: "FusionPixel", "PingFang SC", monospace; letter-spacing: 0.05em; }
+  .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, monospace; }
+
+  /* 3x Integer-Scaled Pixel Canvas (360x480 -> 1080x1440) */
+  #scene-cv {
+    position: absolute; inset: 0;
+    width: 1080px; height: 1440px;
+    image-rendering: pixelated; image-rendering: crisp-edges;
+    z-index: 2; cursor: pointer;
+  }
+
+  /* Minimal Kimi Header (Pure #000 / #FFF) */
+  .top-bar {
+    position: absolute; top: 54px; left: 68px; right: 68px;
+    display: flex; justify-content: space-between; align-items: center;
+    z-index: 12;
+  }
+  .brand {
+    display: flex; align-items: center; gap: 12px;
+    font-size: 18px; color: #7A7A7A;
+  }
+  .moon-ic {
+    width: 22px; height: 22px; background: #FFFFFF; position: relative;
+    clip-path: polygon(
+      4px 0, 18px 0, 18px 4px, 22px 4px, 22px 18px, 18px 18px, 18px 22px, 4px 22px,
+      4px 18px, 0 18px, 0 4px, 4px 4px
+    );
+  }
+  .moon-ic::after {
+    content: ""; position: absolute; right: 3px; top: 3px;
+    width: 8px; height: 16px; background: #000000;
+  }
+
+  /* Kimi Stepped-Pixel 2-State Switch */
+  #mode-switch {
+    display: flex; border: 1px solid #3C3C3C; background: #000000;
+    cursor: pointer; z-index: 20;
+  }
+  .sw-item {
+    padding: 8px 18px; font-size: 16px; color: #7A7A7A;
+  }
+  .sw-item.active {
+    background: #FFFFFF; color: #000000; font-weight: 700;
+  }
+
+  /* Single Clean Editorial Title (Generous Black Space!) */
+  .hero {
+    position: absolute; top: 144px; left: 68px; right: 68px;
+    z-index: 10; pointer-events: none;
+  }
+  .hero-kicker {
+    font-size: 15px; color: #6E6E6E; letter-spacing: 0.1em; margin-bottom: 12px;
+  }
+  .hero-title {
+    font-size: 50px; font-weight: 600; color: #FFFFFF;
+    letter-spacing: -0.02em; line-height: 1.18;
+  }
+  .hero-sub {
+    margin-top: 12px; font-size: 20px; color: #7A7A7A;
+  }
+
+  /* Layer Indices & Live Alpha Weights (Pure Floating Hairline Typography — Zero Boxes!) */
+  #layer-labels {
+    position: absolute; inset: 0; z-index: 10; pointer-events: none;
+  }
+  .l-row {
+    position: absolute; left: 68px; right: 68px; height: 34px;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 16px; color: #565656;
+  }
+  .l-row.lit { color: #FFFFFF; }
+  .l-left { display: flex; align-items: center; gap: 14px; }
+  .l-tag { font-size: 15px; color: #6E6E6E; }
+  .l-row.lit .l-tag {
+    background: #FFFFFF; color: #000000; padding: 2px 9px; font-weight: 700;
+  }
+  .l-right { display: flex; align-items: center; gap: 14px; }
+  .w-bar { width: 120px; height: 3px; background: #1E1E1E; position: relative; }
+  .w-fill { position: absolute; left: 0; top: 0; bottom: 0; background: #565656; }
+  .l-row.lit .w-fill { background: #FFFFFF; }
+  .w-num { width: 58px; text-align: right; font-variant-numeric: tabular-nums; }
+
+  /* Minimal Output Readout Flanking Bottom Bayer Moon */
+  #out-left {
+    position: absolute; left: 68px; bottom: 176px; z-index: 10; pointer-events: none;
+  }
+  #out-right {
+    position: absolute; right: 68px; bottom: 176px; z-index: 10; text-align: right; pointer-events: none;
+  }
+  .o-k { font-size: 14px; color: #686868; margin-bottom: 8px; letter-spacing: 0.08em; }
+  .o-v { font-size: 24px; color: #FFFFFF; font-weight: 600; }
+  .o-v.dim { color: #7A7A7A; }
+
+  /* Single Hairline Footer */
+  .foot {
+    position: absolute; left: 68px; right: 68px; bottom: 56px;
+    border-top: 1px solid #222222; padding-top: 18px;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 16px; color: #6E6E6E; z-index: 10;
+  }
+  #foot-eq { color: #D8D8D8; }
+
+  #cursor {
+    position: absolute; left: 0; top: 0; width: 40px; height: 40px;
+    z-index: 30; pointer-events: none; opacity: 0;
+  }
+  #click-ring {
+    position: absolute; width: 56px; height: 56px; margin: -28px 0 0 -28px;
+    border: 2px solid #FFFFFF; z-index: 29; pointer-events: none; opacity: 0;
+  }
+
+  /* Interactive Dock (Auto-hidden in 1080x1440 Video Render) */
+  #dock {
+    position: fixed; right: 18px; bottom: 18px; z-index: 50;
+    display: flex; gap: 7px; padding: 7px 10px;
+    background: rgba(8,8,8,0.92); border: 1px solid #2A2A2A;
+  }
+  #dock.hidden { display: none; }
+  .d-btn {
+    appearance: none; border: 1px solid #3A3A3A; background: #080808; color: #E2E2E2;
+    padding: 5px 10px; font-size: 12px; white-space: nowrap; cursor: pointer;
+    font-family: "FusionPixel", monospace;
+  }
+  .d-btn.active { background: #FFFFFF; color: #000000; border-color: #FFFFFF; }
+  @media (max-width: 640px) {
+    #dock { left: 50%; right: auto; transform: translateX(-50%); bottom: max(10px, env(safe-area-inset-bottom)); }
+  }
+</style>
+</head>
+<body>
+  <div id="shell">
+    <div id="stage">
+      <canvas id="scene-cv" width="360" height="480"></canvas>
+
+      <header class="top-bar px">
+        <div class="brand">
+          <div class="moon-ic"></div>
+          <span style="color:#FFFFFF;">KIMI</span>
+          <span style="color:#3E3E3E;">/</span>
+          <span style="color:#B8B8B8;">ATTNRES</span>
+          <span style="color:#525252;">arXiv:2603.15031</span>
+        </div>
+        <div id="mode-switch">
+          <div id="sw-old" class="sw-item active">固定残差</div>
+          <div id="sw-new" class="sw-item">Block AttnRes</div>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-kicker px">MOONSHOT AI · 深度跨层注意力残差</div>
+        <h1 id="hero-title" class="hero-title">固定残差会让早期特征被稀释</h1>
+        <p id="hero-sub" class="hero-sub">深层等权累加每一层，源头信号越传越糊</p>
+      </section>
+
+      <div id="layer-labels" class="px"></div>
+
+      <div id="out-left">
+        <div class="o-k px">L24 OUTPUT CLARITY</div>
+        <div id="out-clarity" class="o-v dim">信号稀释 · 模糊</div>
+      </div>
+
+      <div id="out-right">
+        <div class="o-k px">SOURCE RETENTION</div>
+        <div id="out-alpha" class="o-v dim mono">α₁ = 0.12</div>
+      </div>
+
+      <footer class="foot px">
+        <span id="foot-eq" class="mono">x_L = x_0 + Σ 1.0 · f_i</span>
+        <span id="foot-note">传统 PreNorm 等权残差</span>
+      </footer>
+
+      <div id="click-ring"></div>
+      <svg id="cursor" viewBox="0 0 24 24" shape-rendering="crispEdges">
+        <path d="M2 2 L2 19 L7 14 L11 22 L14 20 L10 13 L18 13 Z" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+      </svg>
+    </div>
+  </div>
+
+  <div id="dock">
+    <button id="b-demo" class="d-btn active" type="button">自动演示</button>
+    <button id="b-toggle" class="d-btn" type="button">切换 AttnRes</button>
+    <button id="b-hint" class="d-btn" type="button">点击任意层块改路由</button>
+  </div>
+
+  <script>
+    const DUR = 14.5;
+    const shell = document.getElementById("shell");
+    const stage = document.getElementById("stage");
+    const dock = document.getElementById("dock");
+    let scale = 1;
+
+    function fit() {
+      const r = shell.getBoundingClientRect();
+      const vw = Math.round(Math.min(r.width || innerWidth, document.documentElement.clientWidth || innerWidth));
+      const vh = Math.round(Math.min(r.height || innerHeight, document.documentElement.clientHeight || innerHeight));
+      const exact = (vw === 1080 && vh === 1440);
+      const wide = (!exact && vw >= 720 && vw / vh > 0.82);
+      const mob = (!exact && vw <= 640);
+      shell.classList.toggle("framed", wide);
+      dock.classList.toggle("hidden", exact || window.__controlled);
+      const padX = wide ? 36 : 0;
+      const padTop = wide ? 22 : (mob ? 8 : 0);
+      const padBot = wide ? 22 : (mob ? 52 : 0);
+      scale = exact ? 1 : Math.min((vw - padX) / 1080, (vh - padTop - padBot) / 1440);
+      stage.style.transform = `translate(-50%, calc(-50% + ${(padTop - padBot) / 2}px)) scale(${scale.toFixed(6)})`;
+    }
+    fit();
+    window.addEventListener("resize", fit);
+    if (typeof ResizeObserver !== "undefined") new ResizeObserver(fit).observe(shell);
+
+    const B8 = [
+      [0,32,8,40,2,34,10,42],[48,16,56,24,50,18,58,26],
+      [12,44,4,36,14,46,6,38],[60,28,52,20,62,30,54,22],
+      [3,35,11,43,1,33,9,41],[51,19,59,27,49,17,57,25],
+      [15,47,7,39,13,45,5,37],[63,31,55,23,61,29,53,21]
+    ];
+
+    const cv = document.getElementById("scene-cv");
+    const ctx = cv.getContext("2d", { alpha: false });
+    const W = 360, H = 480;
+    const img = ctx.createImageData(W, H);
+    const buf = new Uint32Array(img.data.buffer);
+
+    const BLOCKS = [
+      { id: "B01", name: "早期特征 · 约束源", y: 128 },
+      { id: "B02", name: "语法结构", y: 158 },
+      { id: "B03", name: "语义对齐", y: 188 },
+      { id: "B04", name: "长程上下文", y: 218 },
+      { id: "B05", name: "逻辑推演", y: 248 },
+      { id: "B06", name: "细节校验", y: 278 },
+      { id: "B07", name: "表征聚合", y: 308 },
+      { id: "B08", name: "L24 输出层", y: 338 }
+    ];
+
+    // Build floating minimal hairline labels aligned to exact pixel wafer Y coords
+    const labelsWrap = document.getElementById("layer-labels");
+    const rowRefs = BLOCKS.map((b, i) => {
+      const row = document.createElement("div");
+      row.className = "l-row";
+      row.style.top = `${b.y * 3 - 17}px`;
+      row.innerHTML = `
+        <div class="l-left">
+          <span class="mono">${b.id}</span>
+          <span class="l-tag">${b.name}</span>
+        </div>
+        <div class="l-right">
+          <div class="w-bar"><div class="w-fill"></div></div>
+          <span class="w-num mono">0.12</span>
+        </div>`;
+      labelsWrap.appendChild(row);
+      return {
+        row,
+        fill: row.querySelector(".w-fill"),
+        num: row.querySelector(".w-num")
+      };
+    });
+
+    const swOld = document.getElementById("sw-old");
+    const swNew = document.getElementById("sw-new");
+    const heroTitle = document.getElementById("hero-title");
+    const heroSub = document.getElementById("hero-sub");
+    const outClarity = document.getElementById("out-clarity");
+    const outAlpha = document.getElementById("out-alpha");
+    const footEq = document.getElementById("foot-eq");
+    const footNote = document.getElementById("foot-note");
+    const cursorEl = document.getElementById("cursor");
+    const clickRing = document.getElementById("click-ring");
+    const bDemo = document.getElementById("b-demo");
+    const bToggle = document.getElementById("b-toggle");
+
+    const STARS = Array.from({ length: 110 }, (_, i) => ({
+      x: (((Math.sin(i * 17.3 + 1.1) * 43758.5) % 1 + 1) % 1) * W,
+      y: (((Math.cos(i * 53.7 + 2.9) * 23421.6) % 1 + 1) % 1) * H,
+      b: 32 + (i % 6) * 14
+    }));
+
+    function clamp01(v) { return v < 0 ? 0 : (v > 1 ? 1 : v); }
+    function easeInOut(x) { const t = clamp01(x); return t < 0.5 ? 4*t*t*t : 1 - Math.pow(-2*t+2, 3)/2; }
+    function hash(n) { return ((Math.sin(n * 127.1 + 311.7) * 43758.5453) % 1 + 1) % 1; }
+
+    function plot(x, y, g) {
+      const ix = x | 0, iy = y | 0;
+      if (ix >= 0 && ix < W && iy >= 0 && iy < H) {
+        const c = g < 0 ? 0 : (g > 255 ? 255 : (g | 0));
+        buf[iy * W + ix] = (255 << 24) | (c << 16) | (c << 8) | c;
+      }
+    }
+
+    function plotLine(x0, y0, x1, y1, g, step = 1) {
+      const dx = x1 - x0, dy = y1 - y0;
+      const len = Math.max(1, Math.hypot(dx, dy));
+      for (let s = 0; s <= len; s += step) {
+        plot(x0 + dx * (s / len), y0 + dy * (s / len), g);
+      }
+    }
+
+    // Draw floating isometric pixel wafer (diamond slab) representing each Transformer Block
+    function drawWafer(cx, cy, rx, ry, lum, fillDither, seed) {
+      // Diamond vertices: top, right, bottom, left
+      const gBorder = Math.round(45 + lum * 210);
+      plotLine(cx, cy - ry, cx + rx, cy, gBorder);
+      plotLine(cx + rx, cy, cx, cy + ry, gBorder);
+      plotLine(cx, cy + ry, cx - rx, cy, gBorder);
+      plotLine(cx - rx, cy, cx, cy - ry, gBorder);
+
+      // Subtle Bayer dither fill inside wafer proportional to its live weight lum
+      if (fillDither > 0.04) {
+        for (let py = Math.floor(cy - ry + 1); py <= Math.ceil(cy + ry - 1); py++) {
+          const br = B8[py & 7];
+          const fracY = Math.abs(py - cy) / ry;
+          const halfW = rx * (1 - fracY);
+          for (let px = Math.ceil(cx - halfW + 1); px <= Math.floor(cx + halfW - 1); px++) {
+            const thr = (br[px & 7] + 0.5) / 64;
+            if (fillDither > thr) {
+              const c = Math.round(70 + lum * 185);
+              plot(px, py, c);
+            }
+          }
+        }
+      }
+    }
+
+    // Draw Bottom 3D Bayer Lunar Signal (Diluted Low-Contrast Foggy Noise -> Razor-Sharp Crisp Moon!)
+    function drawOutputMoon(cx, cy, R, clarity, t) {
+      const lx = 0.55, ly = -0.25, lz = 0.79;
+      const spin = t * 0.45;
+      const cs = Math.cos(spin), sn = Math.sin(spin);
+      const frameSeed = Math.floor(t * 20);
+
+      for (let py = Math.floor(cy - R - 2); py <= Math.ceil(cy + R + 2); py++) {
+        const br = B8[py & 7];
+        for (let px = Math.floor(cx - R - 2); px <= Math.ceil(cx + R + 2); px++) {
+          const nx = (px - cx) / R, ny = (py - cy) / R, r2 = nx * nx + ny * ny;
+          if (r2 > 1) continue;
+          const nz = Math.sqrt(1 - r2);
+          const ndotl = nx * lx + ny * ly + nz * lz;
+
+          // When clarity is low (Fixed Residual dilution), signal is corrupted by dim foggy gray noise!
+          const noise = hash(px * 19 + py * 37 + frameSeed * 13);
+          if (r2 > 0.92 && ndotl > 0.05) {
+            const rimG = Math.round(68 + clarity * 187);
+            plot(px, py, rimG);
+            continue;
+          }
+          const rx = nx * cs + nz * sn, rz = -nx * sn + nz * cs;
+          let h = 0.62 + Math.sin(rx * 2.7 + 0.3) * Math.cos(ny * 2.5) * Math.cos(rz * 2.4) * 0.28;
+          const c1 = (rx - 0.28) ** 2 + (ny + 0.16) ** 2 + (rz - 0.88) ** 2;
+          if (c1 < 0.16) h += c1 > 0.10 ? 0.26 : -0.24;
+
+          const cleanLum = Math.max(0.04, Math.min(1, h * (0.06 + Math.max(0, ndotl) * 1.12) + Math.pow(1 - nz, 3) * 0.16));
+          const dilutedLum = 0.18 + noise * 0.24;
+          const lum = dilutedLum * (1 - clarity) + cleanLum * clarity;
+          const thr = (br[px & 7] + 0.5) / 64;
+
+          if (lum > thr) {
+            const bright = Math.round(84 + clarity * 171);
+            plot(px, py, bright);
+          } else {
+            plot(px, py, 6);
+          }
+        }
+      }
+    }
+
+    // Interactive State
+    let mode = "demo"; // "demo" | "free"
+    let freeAttn = true;
+    let freeTarget = 0; // 0..6
+
+    function renderAt(rawT) {
+      const t = ((rawT % DUR) + DUR) % DUR;
+
+      // Determine AttnRes strength (0 = Fixed Residual, 1 = Block AttnRes) & Target Anchor Layer (0 = B01, 3 = B04)
+      let attnU = 0;
+      let targetIdx = 0;
+      let curOp = 0, curX = 540, curY = 720, curScale = 1.0;
+      let ringOp = 0, ringScale = 0.5, rx = 0, ry = 0;
+
+      if (mode === "free" && !window.__controlled) {
+        attnU = freeAttn ? 1 : 0;
+        targetIdx = freeTarget;
+      } else {
+        // 14.5s Storyboard:
+        // 0.0 - 3.9s: Fixed Residual (uniform dilution down B01 -> B08, bottom Bayer moon foggy gray)
+        // 3.9 - 4.8s: Cursor clicks [Block AttnRes] top-right switch at 4.35s!
+        // 4.8 - 8.2s: White skip-arc leaps B08 -> B01 (α1 = 0.82), Bayer Moon snaps razor-crisp white!
+        // 8.2 - 11.4s: Cursor clicks B04 (长程上下文) at 8.75s -> skip-arc dynamically re-routes B08 -> B04!
+        // 11.4 - 13.6s: Cursor clicks B01 at 11.85s -> snaps cleanly back to B01!
+        // 13.6 - 14.5s: Smooth reset fade back to 0.0s!
+        if (t < 4.35) {
+          attnU = 0; targetIdx = 0;
+        } else if (t < 5.00) {
+          attnU = easeInOut((t - 4.35) / 0.65); targetIdx = 0;
+        } else if (t < 13.65) {
+          attnU = 1;
+          targetIdx = (t >= 8.75 && t < 11.85) ? 3 : 0;
+        } else {
+          attnU = 1 - easeInOut((t - 13.65) / 0.85);
+          targetIdx = 0;
+        }
+
+        // Cursor choreography
+        const swX = 918, swY = 74;
+        const b4X = 540, b4Y = BLOCKS[3].y * 3;
+        const b1X = 540, b1Y = BLOCKS[0].y * 3;
+
+        if (t >= 3.65 && t < 5.05) {
+          curOp = t < 3.90 ? (t - 3.65) / 0.25 : (t > 4.75 ? 1 - (t - 4.75) / 0.30 : 0.999);
+          const u = easeInOut((t - 3.65) / 0.60);
+          curX = 760 + (swX - 760) * u; curY = 230 + (swY - 230) * u;
+          if (Math.abs(t - 4.35) < 0.09) curScale = 0.84;
+          if (t >= 4.35 && t < 4.75) {
+            const ru = (t - 4.35) / 0.40;
+            ringOp = 1 - ru; ringScale = 0.4 + ru * 1.1; rx = swX; ry = swY;
+          }
+        } else if (t >= 8.05 && t < 12.50) {
+          curOp = t < 8.30 ? (t - 8.05) / 0.25 : (t > 12.20 ? 1 - (t - 12.20) / 0.30 : 0.999);
+          if (t < 11.10) {
+            const u = easeInOut((t - 8.05) / 0.62);
+            curX = 680 + (b4X - 680) * u; curY = 820 + (b4Y - 820) * u;
+            if (Math.abs(t - 8.75) < 0.09) curScale = 0.84;
+            if (t >= 8.75 && t < 9.15) {
+              const ru = (t - 8.75) / 0.40;
+              ringOp = 1 - ru; ringScale = 0.4 + ru * 1.1; rx = b4X; ry = b4Y;
+            }
+          } else {
+            const u = easeInOut((t - 11.10) / 0.68);
+            curX = b4X + (b1X - b4X) * u; curY = b4Y + (b1Y - b4Y) * u;
+            if (Math.abs(t - 11.85) < 0.09) curScale = 0.84;
+            if (t >= 11.85 && t < 12.25) {
+              const ru = (t - 11.85) / 0.40;
+              ringOp = 1 - ru; ringScale = 0.4 + ru * 1.1; rx = b1X; ry = b1Y;
+            }
+          }
+        }
+      }
+
+      buf.fill(0xFF000000);
+      for (let i = 0; i < STARS.length; i++) {
+        const s = STARS[i];
+        plot(s.x, s.y, s.b);
+      }
+
+      const cx = 180;
+      // Central faint vertical depth spine (B01 -> B08 -> Output Moon)
+      plotLine(cx, BLOCKS[0].y, cx, 384, 42, 2);
+
+      // Compute normalized Softmax weights per block
+      const weights = BLOCKS.map((_, i) => {
+        if (i === 7) return 1.0; // Output query layer
+        const uniform = 0.14;
+        const attnW = (i === targetIdx) ? 0.82 : 0.03;
+        return uniform * (1 - attnU) + attnW * attnU;
+      });
+
+      // In Fixed Residual mode, show a dim slow sequential drop pulse losing brightness downward
+      if (attnU < 0.5) {
+        const dropU = (t * 0.55) % 1;
+        const py = BLOCKS[0].y + (BLOCKS[7].y - BLOCKS[0].y) * dropU;
+        const fadeG = Math.round((1 - dropU * 0.82) * 210);
+        for (let dx = -2; dx <= 2; dx++) for (let dy = -2; dy <= 2; dy++) plot(cx + dx, py + dy, fadeG);
+      }
+
+      // Draw 8 Floating Isometric Pixel Wafers (Back to Front)
+      for (let i = 0; i < BLOCKS.length; i++) {
+        const b = BLOCKS[i];
+        const isOut = (i === 7);
+        const isTarget = (i === targetIdx && attnU > 0.25);
+        const lum = isOut ? 0.92 : (isTarget ? 0.98 * attnU + 0.25 * (1 - attnU) : (0.14 + (1 - attnU) * (1 - i / 8) * 0.28));
+        const fill = isOut ? 0.72 : (isTarget ? 0.65 * attnU : (1 - attnU) * 0.18 * (1 - i / 9));
+        drawWafer(cx, b.y, 44, 11, lum, fill, i);
+
+        // Update floating typography row
+        const ref = rowRefs[i];
+        const lit = isOut || isTarget;
+        ref.row.classList.toggle("lit", lit);
+        if (isOut) {
+          ref.fill.style.width = "100%";
+          ref.num.textContent = "QUERY";
+        } else {
+          const w = weights[i];
+          ref.fill.style.width = `${Math.round(w * 100)}%`;
+          ref.num.textContent = w.toFixed(2);
+        }
+      }
+
+      // Sculptural Pure-White Cross-Layer Skip Arc (B08 -> Target Block) when AttnRes active!
+      if (attnU > 0.04) {
+        const sy = BLOCKS[7].y;
+        const ey = BLOCKS[targetIdx].y;
+        const sx = cx + 45;
+        const ex = cx + 45;
+        const bulge = 28 + (7 - targetIdx) * 5;
+        const arcG = Math.round(attnU * 255);
+
+        // Draw crisp 2px pixel Bezier arc
+        const steps = 120;
+        for (let s = 0; s <= steps; s++) {
+          const u = s / steps, m = 1 - u;
+          const ax = m*m*sx + 2*m*u*(cx + 45 + bulge) + u*u*ex;
+          const ay = m*m*sy + 2*m*u*((sy + ey) / 2) + u*u*ey;
+          plot(ax, ay, arcG);
+          plot(ax + 1, ay, Math.round(arcG * 0.65));
+        }
+
+        // Endpoint hollow square □ on Target Block
+        for (let d = -2; d <= 2; d++) {
+          plot(ex + d, ey - 2, arcG); plot(ex + d, ey + 2, arcG);
+          plot(ex - 2, ey + d, arcG); plot(ex + 2, ey + d, arcG);
+        }
+
+        // Two bright traveling telemetry pulses climbing from B08 -> Target!
+        for (const offset of [0, 0.5]) {
+          const pu = ((t * 0.95 + offset) % 1);
+          const m = 1 - pu;
+          const px = m*m*sx + 2*m*pu*(cx + 45 + bulge) + pu*pu*ex;
+          const py = m*m*sy + 2*m*pu*((sy + ey) / 2) + pu*pu*ey;
+          for (let dx = -2; dx <= 2; dx++) for (let dy = -2; dy <= 2; dy++) {
+            if (Math.abs(dx) + Math.abs(dy) <= 2) plot(px + dx, py + dy, arcG);
+          }
+        }
+      }
+
+      // Bottom Output 3D Bayer Lunar Signal (Clarity = 0.08 diluted -> 1.0 razor-sharp AttnRes!)
+      drawOutputMoon(cx, 408, 30, attnU, t);
+
+      ctx.putImageData(img, 0, 0);
+
+      // Update Minimal Monochrome Text States
+      const isAttn = attnU > 0.45;
+      swOld.classList.toggle("active", !isAttn);
+      swNew.classList.toggle("active", isAttn);
+
+      if (!isAttn) {
+        heroTitle.textContent = "固定残差会让早期特征被稀释";
+        heroSub.textContent = "深层等权累加每一层，源头信号越传越糊";
+        outClarity.textContent = "信号稀释 · 模糊";
+        outClarity.className = "o-v dim";
+        outAlpha.textContent = `α₁ = ${weights[0].toFixed(2)}`;
+        outAlpha.className = "o-v dim mono";
+        footEq.textContent = "x_L = x_0 + Σ 1.0 · f_i";
+        footNote.textContent = "传统 PreNorm 固定等权残差";
+      } else {
+        const tgt = BLOCKS[targetIdx];
+        heroTitle.textContent = "Kimi AttnRes 直接跨层抓回特征";
+        heroSub.textContent = `L24 动态以 α = 0.82 跨层锚回 ${tgt.id}（${tgt.name}）`;
+        outClarity.textContent = "✓ 源头信号高清锁回";
+        outClarity.className = "o-v";
+        outAlpha.textContent = `α${targetIdx + 1} = 0.82`;
+        outAlpha.className = "o-v mono";
+        footEq.textContent = "h_l = Σ Softmax(q_l · k_i) · v_i";
+        footNote.textContent = `Kimi Block AttnRes · 实时路由至 ${tgt.id}`;
+      }
+
+      cursorEl.style.opacity = Math.max(0, Math.min(0.999, curOp)).toFixed(3);
+      cursorEl.style.transform = `translate(${curX.toFixed(1)}px, ${curY.toFixed(1)}px) scale(${curScale})`;
+      clickRing.style.opacity = Math.max(0, Math.min(0.999, ringOp)).toFixed(3);
+      clickRing.style.left = `${rx.toFixed(1)}px`;
+      clickRing.style.top = `${ry.toFixed(1)}px`;
+      clickRing.style.transform = `scale(${ringScale.toFixed(3)})`;
+    }
+
+    // Direct Interactivity: Click Switch or Any Wafer Layer!
+    function enterFree() {
+      mode = "free";
+      bDemo.classList.remove("active");
+      bToggle.classList.toggle("active", freeAttn);
+    }
+    document.getElementById("mode-switch").addEventListener("click", () => {
+      if (window.__controlled) return;
+      freeAttn = !freeAttn;
+      enterFree();
+    });
+    cv.addEventListener("click", (e) => {
+      if (window.__controlled) return;
+      const r = stage.getBoundingClientRect();
+      const sy = ((e.clientY - r.top) / scale) / 3;
+      let best = -1, bestD = 18;
+      for (let i = 0; i < 7; i++) {
+        const d = Math.abs(sy - BLOCKS[i].y);
+        if (d < bestD) { bestD = d; best = i; }
+      }
+      if (best >= 0) {
+        freeAttn = true;
+        freeTarget = best;
+        enterFree();
+      }
+    });
+    bDemo.addEventListener("click", () => {
+      mode = "demo";
+      bDemo.classList.add("active");
+      bToggle.classList.remove("active");
+    });
+    bToggle.addEventListener("click", () => {
+      freeAttn = !freeAttn;
+      enterFree();
+    });
+
+    window.__controlled = false;
+    window.__setTime = function(sec) {
+      window.__controlled = true;
+      mode = "demo";
+      fit();
+      renderAt(sec);
+    };
+
+    const t0 = performance.now();
+    function loop(now) {
+      if (!window.__controlled) {
+        renderAt((now - t0) / 1000);
+        requestAnimationFrame(loop);
+      }
+    }
+    renderAt(0);
+    requestAnimationFrame(loop);
+  </script>
+</body>
+</html>

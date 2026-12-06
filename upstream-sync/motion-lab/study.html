@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workbench — Motion Lab</title>
+  <meta name="description" content="Interactive Motion Lab workbench for tuning live CSS transition duration, easing curves, slow-motion speed, and reduced-motion behavior." />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="stylesheet" href="./assets/fonts/fonts.css?v=2.1.0" />
+  <link rel="stylesheet" href="./assets/css/design-system.css?v=2.1.0" />
+  <link rel="stylesheet" href="./assets/css/studies.css?v=2.1.0" />
+  <link rel="stylesheet" href="./assets/css/studies/wave1b-group-a.css?v=2.1.0" />
+  <link rel="stylesheet" href="./assets/css/studies/wave1b-group-b.css?v=2.1.0" />
+  <link rel="stylesheet" href="./assets/css/studies/wave1c-group-a.css?v=2.1.0" />
+  <link rel="stylesheet" href="./assets/css/studies/wave1c-group-b.css?v=2.1.0" />
+  <link rel="stylesheet" href="./assets/css/studies/phase06b-upload-studies.css?v=2.2.0" />
+  <link rel="stylesheet" href="./assets/css/studies/phase06b-commerce-studies.css?v=2.2.0" />
+  <link rel="stylesheet" href="./assets/css/studies/phase07b-resource-studies.css?v=2.3.0" />
+  <link rel="stylesheet" href="./assets/css/components.css?v=2.1.0" />
+</head>
+<body>
+  <header class="ml-header">
+    <div class="ml-container ml-header-inner">
+      <a class="ml-brand" href="./index.html" aria-label="Motion Lab Home">
+        <span class="ml-brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M4.5 18.5C10.5 18.5 9.5 5.5 19.5 5.5" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="4.5" cy="18.5" r="2" fill="#5E8BFF"/>
+            <circle cx="19.5" cy="5.5" r="2" fill="#FFFFFF"/>
+          </svg>
+        </span>
+        <span>Motion Lab</span>
+        <span class="ml-brand-tag">v2.1</span>
+      </a>
+
+      <nav class="ml-nav" aria-label="Primary navigation">
+        <a class="ml-nav-link" href="./index.html">Studies</a>
+        <a class="ml-nav-link" href="./components.html">Components</a>
+        <a class="ml-nav-link" href="./study.html?id=adaptive-card" aria-current="page">Workbench</a>
+        <a class="ml-nav-link" href="./tokens.html">Curve Lab</a>
+        <a class="ml-nav-link" href="./ai.html">Skill &amp; MCP</a>
+        <a class="ml-nav-link" href="./about.html">About</a>
+      </nav>
+
+      <div class="ml-header-actions">
+        <button type="button" class="ml-icon-btn" data-theme-toggle aria-label="Switch theme">
+          <span data-theme-label>Dark</span>
+        </button>
+        <button type="button" class="ml-icon-btn ml-menu-btn" data-mobile-menu-btn aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <path d="M3 6h14M3 10h14M3 14h14"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="ml-mobile-nav" data-mobile-nav aria-label="Mobile navigation">
+    <a class="ml-nav-link" href="./index.html">Studies</a>
+    <a class="ml-nav-link" href="./components.html">Components</a>
+    <a class="ml-nav-link" href="./study.html?id=adaptive-card" aria-current="page">Workbench</a>
+    <a class="ml-nav-link" href="./tokens.html">Curve Lab</a>
+    <a class="ml-nav-link" href="./ai.html">Skill &amp; MCP</a>
+    <a class="ml-nav-link" href="./about.html">About</a>
+  </nav>
+
+  <main class="ml-main">
+    <div class="ml-container">
+      <div class="ml-breadcrumb">
+        <a class="ml-back-link" href="./index.html">← All Studies</a>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a class="ml-back-link" id="prev-study" href="./study.html?id=hover-cluster">← Previous</a>
+          <a class="ml-back-link" id="next-study" href="./study.html?id=origin-menu">Next →</a>
+        </div>
+      </div>
+
+      <div class="ml-study-header">
+        <div>
+          <span class="ml-badge" id="study-category">Surfaces</span>
+          <h1 id="study-title">Loading study…</h1>
+          <p id="study-tagline"></p>
+        </div>
+        <button type="button" class="ml-btn ml-btn-primary" id="btn-replay">Trigger / Replay</button>
+      </div>
+
+      <div class="ml-workbench">
+        <div class="ml-workbench-stage-card">
+          <div class="ml-stage-bar">
+            <div class="ml-stage-bar-group" role="group" aria-label="Playback speed">
+              <span class="ml-card-spec">Speed:</span>
+              <button type="button" class="ml-speed-btn" data-speed="1" aria-pressed="true">1×</button>
+              <button type="button" class="ml-speed-btn" data-speed="2" aria-pressed="false">0.5×</button>
+              <button type="button" class="ml-speed-btn" data-speed="4" aria-pressed="false">0.25×</button>
+            </div>
+            <div class="ml-stage-bar-group">
+              <button type="button" class="ml-speed-btn" id="btn-reduced-motion" aria-pressed="false">Reduced Motion</button>
+            </div>
+          </div>
+
+          <div class="ml-workbench-stage" id="study-stage"></div>
+
+          <div class="ml-stage-hint">
+            <span id="study-hint"></span>
+            <span id="study-triggers" style="font-family:var(--ml-font-mono);"></span>
+          </div>
+        </div>
+
+        <aside class="ml-panel" aria-label="Motion parameters and telemetry">
+          <div class="ml-panel-head">
+            <h2>Live Parameters</h2>
+            <button type="button" class="ml-speed-btn" id="btn-reset-controls">Reset</button>
+          </div>
+
+          <div id="study-controls" style="display:flex;flex-direction:column;gap:14px;"></div>
+
+          <div class="ml-bezier-box">
+            <svg class="ml-bezier-svg" id="bezier-svg" viewBox="0 0 88 88" aria-label="Cubic bezier curve plot"></svg>
+            <div>
+              <div style="font-size:12px;font-weight:600;margin-bottom:4px;">Active Easing Curve</div>
+              <div class="ml-bezier-info" id="bezier-text"></div>
+            </div>
+          </div>
+
+          <div>
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;flex-wrap:wrap;">
+              <span style="font-size:12.5px;font-weight:600;">Active CSS Variables</span>
+              <div class="ml-comp-btn-group">
+                <button type="button" class="ml-mini-btn" id="btn-copy-css">Copy CSS</button>
+                <button type="button" class="ml-mini-btn" id="btn-copy-source" hidden>Copy Source</button>
+                <button type="button" class="ml-mini-btn is-accent" id="btn-copy-ai">Copy for AI</button>
+              </div>
+            </div>
+            <pre class="ml-code-block" id="study-tokens-code"></pre>
+          </div>
+
+          <div>
+            <div style="font-size:12.5px;font-weight:600;margin-bottom:6px;">Design Rationale</div>
+            <p id="study-notes" style="margin:0;font-size:13px;color:var(--ml-ink-secondary);"></p>
+          </div>
+
+          <div id="study-usage-box" hidden style="gap:10px;">
+            <div>
+              <div style="font-size:12px;font-weight:600;margin-bottom:4px;color:var(--ml-ink);">Use When</div>
+              <ul id="study-use-when" style="margin:0;padding-left:16px;font-size:12.5px;color:var(--ml-ink-secondary);line-height:1.55;"></ul>
+            </div>
+            <div>
+              <div style="font-size:12px;font-weight:600;margin-bottom:4px;color:var(--ml-ink);">Avoid When</div>
+              <ul id="study-avoid-when" style="margin:0;padding-left:16px;font-size:12.5px;color:var(--ml-ink-secondary);line-height:1.55;"></ul>
+            </div>
+          </div>
+
+          <details id="study-source-box" hidden>
+            <summary style="font-size:12.5px;font-weight:600;cursor:pointer;color:var(--ml-ink);">Standalone Source Code</summary>
+            <pre class="ml-code-block" id="study-source-code" style="margin-top:8px;max-height:220px;overflow:auto;"></pre>
+          </details>
+
+          <div>
+            <div style="font-size:12.5px;font-weight:600;margin-bottom:6px;">Interaction Telemetry</div>
+            <div class="ml-event-log" id="study-log" aria-live="polite"></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="ml-footer">
+    <div class="ml-container ml-footer-inner">
+      <div><strong>Motion Lab v2.0</strong> — Interactive UI Motion Workbench.</div>
+      <div>
+        <a href="./llms.txt">llms.txt</a> ·
+        <a href="./registry.json">registry.json</a> ·
+        <a href="./ai.html">Skill &amp; MCP</a> ·
+        <a href="./about.html">Licenses</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/app.js?v=2.1.0"></script>
+  <script src="./assets/js/studies/registry.js?v=2.1.0"></script>
+  <script src="./assets/js/studies/surfaces.js?v=2.1.0"></script>
+  <script src="./assets/js/studies/navigation.js?v=2.1.0"></script>
+  <script src="./assets/js/studies/feedback.js?v=2.1.0"></script>
+  <script src="./assets/js/studies/micro-motion.js?v=2.1.0"></script>
+  <script src="./assets/js/studies/layout-and-flow.js?v=2.1.0"></script>
+  <script src="./assets/js/studies/contextual-and-live.js?v=2.1.0"></script>
+  <script src="./assets/js/studies/streaming-and-reading.js?v=2.1.0"></script>
+  <script src="./assets/js/studies/artifact-and-continuity.js?v=2.1.0"></script>
+  <script src="./assets/js/studies/upload-workflows.js?v=2.2.0"></script>
+  <script src="./assets/js/studies/commerce-interactions.js?v=2.2.0"></script>
+  <script src="./assets/js/studies/resource-workflows.js?v=2.3.0"></script>
+  <script src="./assets/js/study-page.js?v=2.1.0"></script>
+</body>
+</html>
